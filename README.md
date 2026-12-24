@@ -1,14 +1,6 @@
 # Scientific Reasoning Post-Training Lab
 
-## Public consulting demonstrator
-
-This repository is a public prototype illustrating the approach for my confidential internal consulting projects. It is intended to demonstrate methodology, engineering practice and evaluation discipline. It is not a release of a client implementation.
-
-**Demonstrated approach:** Comparing adaptation objectives, verifiable evaluation and failure analysis before recommending a model-training approach.
-
-All reported measurements belong to the public synthetic experiments in this repository. They are not client results, production performance or evidence of deployment. Client identities, data, requirements, proprietary code and commercial outcomes are not disclosed. The prototype preserves its measured failures and limitations so that the approach can be reviewed independently.
-
-See [consulting context and scope](docs/consulting_context.md).
+Independent research on original synthetic data.
 
 [![tests](https://github.com/Mioulin/scientific-reasoning-post-training-lab/actions/workflows/tests.yml/badge.svg)](https://github.com/Mioulin/scientific-reasoning-post-training-lab/actions/workflows/tests.yml)
 
@@ -48,16 +40,19 @@ found identical text and correctness across 1,152 repeated predictions.
 
 ## Measured results
 
-| Policy | Primary test (120) | Reserved final (120) |
-|---|---:|---:|
-| Baseline | 12.5% | 15.8% |
-| SFT | 40.8% | 24.2% |
-| SFT + DPO, beta .1 | 50.0% | 35.0% |
-| SFT + DPO, beta .5 | 50.0% | 32.5% |
+**Post-training did not teach this model to calculate.** Strict accuracy rose, but the gains came from
+output format and from task families whose correct answer is always the same.
 
-These are strict structured-answer accuracies. Numerical accuracy is only 10% for
-DPO on the primary split and 0% for all policies on final. Gains are concentrated in
-formatting and selected abstention/claim tasks; broad scientific reliability is not established.
+| Policy | Numerical, primary (60) | Numerical, final (60) | Strict overall, primary (120) | Strict overall, final (120) |
+|---|---:|---:|---:|---:|
+| Baseline | 0.0% | 0.0% | 12.5% | 15.8% |
+| SFT | 6.7% | 0.0% | 40.8% | 24.2% |
+| SFT + DPO, beta .1 | 10.0% | 0.0% | 50.0% | 35.0% |
+| SFT + DPO, beta .5 | 10.0% | 0.0% | 50.0% | 32.5% |
+
+On the primary split, DPO (beta .1) scores 100% on `missing`, `missing_variance`, `causality` and
+`extrapolation`. Each of these families has a single constant answer. The overall figure should not be
+read as scientific reasoning ability.
 
 Reward preference accuracy: **86.7% primary / 87.5% final**. 
 
