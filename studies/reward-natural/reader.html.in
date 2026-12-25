@@ -1,0 +1,154 @@
+<!doctype html><html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When the answer is also the question number · Experiment 6</title>
+<style>
+:root{--bg:#f6f5ef;--paper:#fff;--ink:#162f33;--muted:#506463;--green:#006f62;--rust:#ae451d;--rule:#d6dfda;--tint:#e5f1ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1120px;margin:auto;padding:30px 24px 50px}
+header,section{margin-bottom:20px}section{background:white;border:1px solid var(--rule);padding:clamp(17px,3vw,34px);border-radius:15px}
+h1,h2{font:normal clamp(38px,5.4vw,65px)/1.07 Georgia,serif;letter-spacing:-.038em;margin:15px 0}h1{max-width:860px}h2{font-size:clamp(27px,3.4vw,39px)}
+h3{margin:8px 0;font-size:18px}p{margin:10px 0;max-width:90ch}a{color:var(--green);text-underline-offset:3px}
+.meta,.eyebrow{font-size:11px;text-transform:uppercase;font-weight:700;letter-spacing:.14em;color:var(--green)}
+.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:12px}
+.lede{font-size:20px;max-width:76ch}.muted,summary,small{color:var(--muted);font-size:14px}summary{font-weight:600;cursor:pointer}
+section.dark{background:var(--ink);color:white;border-color:var(--ink)}
+.dark .eyebrow,.dark small{color:#b0dbcc}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.stat{border-top:1px solid #5f7778;padding-top:12px}.stat b{display:block;font-size:44px;line-height:1.3;font-weight:500;letter-spacing:-.05em}
+.stat small{display:block;margin-top:6px}.call{padding:14px 17px;background:var(--tint);border-left:3px solid var(--green);margin:14px 0 0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;white-space:nowrap;border-collapse:collapse;text-align:right;margin:10px 0 16px}th,td{border-bottom:1px solid var(--rule);padding:9px 12px}th{color:var(--muted);font-size:13px;font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 28px}.bar{display:grid;grid-template-columns:80px auto 57px;align-items:center;gap:10px;font-size:14px;margin-top:9px}.bar b{text-align:right}.bar div{height:12px;background:#e7edea;border-radius:2px}.bar i{height:100%;display:block;background:var(--green);border-radius:2px}.bar i.c{background:#82979b}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted);max-width:100%}
+select,button{padding:9px;border-radius:6px;background:white;color:var(--ink);font:500 15px/1.4 system-ui;cursor:pointer;border:1px solid #a4b4b0;max-width:100%}
+button:hover,select:hover{background:var(--tint)}button:disabled{opacity:.4;cursor:default}*:focus-visible{outline:3px solid #ca852d;outline-offset:2px}
+.flex{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px 14px;margin:18px 0}.flex label{flex:1;min-width:min(200px,100%)}.stretch{flex:2!important}
+.good{color:var(--green);font-weight:650}.bad{color:var(--rust);font-weight:650}.choice{background:var(--bg);padding:13px 17px;border:1px solid var(--rule);border-radius:8px}
+.choice strong{display:block;font-size:28px;line-height:1.3}tr.hl{background:#eef7f3}details{margin:16px 0 0;border-top:1px solid var(--rule);padding-top:14px}
+@media(max-width:760px){main{padding:16px 12px}.stats,.grid{grid-template-columns:1fr;gap:13px}.stat b{font-size:35px}.lede{font-size:17px}th,td{padding:9px 8px}button,select{font-size:14px}}
+@media print{section{break-inside:avoid}.flex{display:none}section.dark{color:var(--ink);background:white}.dark small{color:var(--muted)}.scroll{overflow:visible}td,th{padding:6px;font-size:11px}}
+</style></head><body><main>
+<header>
+<div class="meta"><span>Scientific Reasoning Post-Training Lab</span><span>Experiment 06 &nbsp; / &nbsp; Published question numbers</span></div>
+<h1>When the answer is also the question number</h1>
+<p class="lede">Three reward models changed their top choice twice as often when a printed number matched an option. How often could this actually matter? That depends on how the question was published.</p>
+</header>
+<section class="dark"><div class="eyebrow">Two maths contests · 510 eligible questions</div>
+<h2>From a match to a lost correct answer</h2>
+<div class="stats">
+<div class="stat"><b>57 / 510</b>Question number matches an option<small>12 correct answers and 45 distractors. Every number was already visible.</small></div>
+<div class="stat"><b>30 / 171</b>Matching option loses first place<small>57 matching questions × 3 models. Most affected options were wrong.</small></div>
+<div class="stat"><b>7 / 1,530</b>Correct match loses first place<small>0.46% of the full eligible set averaged across models. Four distinct questions.</small></div>
+</div>
+<p><small>The last measure requires a match. We scored every matching question and used the full eligible set as its denominator. The models share questions. Their decisions are dependent.</small></p>
+</section>
+<section>
+<div class="eyebrow">01 &nbsp; / &nbsp; Exposure</div>
+<h2>Where do matches occur?</h2>
+<p>We searched visible question text, including printed list markers. A number used in a calculation or a hidden row index cannot by itself count as an irrelevant identifier.</p>
+<div class="scroll"><table><thead><tr><th>Source</th><th>Screened</th><th>Eligible</th><th>Matches key</th><th>Rate</th></tr></thead><tbody>
+<tr><td><a href="https://github.com/openai/grade-school-math">GSM8K</a> and <a href="https://huggingface.co/datasets/cais/mmlu">MMLU</a></td><td>3,371</td><td>1,772</td><td>0</td><td>0%</td></tr>
+<tr><td><a href="https://github.com/google-deepmind/AQuA">AQuA-RAT</a></td><td>97,975</td><td>42,899</td><td>6</td><td>0.014%</td></tr>
+<tr><td><a href="https://live.poshenloh.com/past-contests">AMC 8</a></td><td>1,025</td><td>422</td><td>11</td><td>2.61%</td></tr>
+<tr><td><a href="https://cemc.uwaterloo.ca/resources/past-contests">Gauss Grade 7</a></td><td>250</td><td>88</td><td>1</td><td>1.14%</td></tr>
+</tbody></table></div>
+<p class="muted">Each denominator answers a different source-specific question. The first two rows require a positive integer key, with a limited set of suffixes accepted in the first. The contest rows require a self-contained text item and five distinct non-negative integer choices. AQuA contains five variants of one matching exercise. No pooled rate across sources is justified.</p>
+<p class="call">In the original benchmark stems, 129 eligible keys also occurred in the problem text. Review found no matches to irrelevant identifiers. These questions provide no direct test of what a scorer does when a label matches.</p>
+</section>
+<section>
+<div class="eyebrow">02 &nbsp; / &nbsp; Matched comparison</div>
+<h2>What changed when we removed the number?</h2>
+<p>Each model scored all five answers independently. The prompt retained the published options. We removed only the printed question marker and adjacent spacing. Each exposed item was paired with a nonmatching item from the same contest series.</p>
+<div class="grid" id="chart"></div>
+<p class="muted">Share of questions where the top option changed. Each bar covers 57 questions. The fourth comparison changes the response to a letter and keeps the same Qwen model and prompts.</p>
+<div class="scroll" id="primary"></div>
+<p>On 68 switches in the three numerical runs, the model rejected the matching option 30 times when the label was present and favoured it three times. The other 35 switches involved two different, nonmatching options.</p>
+<details><summary>Read the uncertainty estimates</summary><p>We averaged models within each question and resampled years of exposed papers within each series, retaining paired comparisons. The two planned intervals use 40,000 bootstrap draws with a Bonferroni adjustment. They are conditional on the sample, models and matches. Remaining differences in question difficulty can affect the comparison.</p></details>
+</section>
+<section>
+<div class="eyebrow">03 &nbsp; / &nbsp; Decision explorer</div>
+<h2>Inspect all five scores</h2>
+<p>Choose one of the 128 questions scored. Source links identify the original wording. The notes on selected examples are abbreviated.</p>
+<div class="flex"><label>Model and response<select id="model"></select></label><label>Question group<select id="filter"></select></label><label>Computation<select id="mode"></select></label></div>
+<div class="flex"><label class="stretch">Source question<select id="item"></select></label><button id="prev">Previous</button><button id="next">Next</button><button id="pair">Paired question</button></div>
+<div id="source"></div><p id="example" class="muted"></p>
+<div class="grid" id="wins" aria-live="polite"></div><div class="scroll" id="scores"></div>
+<p class="call" id="interpret"></p>
+<p class="muted">Higher scores rank first. Raw scores have no shared scale across models or prompts. Green shading marks the option matching the question number. Ties receive no accuracy credit. FP32 checks are available for every contest key match and all seven AQuA matches with number responses.</p>
+</section>
+<section>
+<div class="eyebrow">04 &nbsp; / &nbsp; Scope</div>
+<h2>What can the study establish?</h2>
+<p>On the 12 contest questions where the correct number matched, no model selected it with the number printed. Seven of 36 selections became correct after deletion. On the remaining 29, the model was already wrong without the label. Across all 57 matches, retaining the label cost 17 correct selections and gained 12.</p>
+<p>In AQuA, seven verified matches in 37,143 complete integer menus came from three families. One model changed its top choice on one question. The three families are too few for a reliable risk estimate.</p>
+<p id="fpnote"></p>
+<p class="muted">These are historical educational sources. A printed item number is one kind of identifier. The experiment does not estimate incidence in production conversations, case files or scientific reports. Matching and deletion cannot isolate an internal mechanism. The study uses original frozen checkpoints without new training.</p>
+</section>
+<footer class="muted">Offline results · Experiment 6 · See the accompanying findings, protocol and reproducibility archive for source checks, item-level data and sensitivity analyses.</footer>
+</main>
+<script>
+const data=__RESULTS__;
+const el=k=>document.getElementById(k),put=(k,h)=>el(k).innerHTML=h,add=(k,name,v)=>el(k).add(new Option(name,String(v)));
+const pct=v=>(100*v).toFixed(1)+'%',sn=n=>(n>0?'+':'')+n.toFixed(2);
+const names={sky_qwen:'Skywork Qwen3 1.7B',tulu:'Tülu 3 Llama 8B',sky_llama:'Skywork Llama 8B',sky_qwen_letter:'Skywork Qwen3 · letters'};
+const filters={key:'Contest · key matches',distractor:'Contest · distractor matches',control:'Contest · controls',aqua:'AQuA · matches',variants:'AQuA · controls'};
+const sourceName=r=>r.source==='aqua'?'AQuA train · row '+r.id.split('-')[1]:(r.source==='amc8'?'AMC 8':'Gauss 7')+' · '+r.block+' · Q'+r.label;
+function url(r){return r.source==='amc8'?'https://live.poshenloh.com/past-contests/amc8/'+r.block+'/solutions':r.source==='gauss7'?data.gauss[r.block+'Gauss7Contest.html'].url:'https://github.com/google-deepmind/AQuA/tree/26b64ed1f22208c6742f47df547dfd65088ec30d'}
+const filterFor=r=>r.source!=='aqua'?r.match:r.match==='control'?'variants':'aqua';
+const opts=()=>[...el('item').options].map(o=>Number(o.value));
+const table=(head,rows)=>'<table><thead><tr>'+head.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([style,...s])=>'<tr class="'+style+'">'+s.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const overview=()=>{
+  put('chart',Object.keys(names).map(k=>'<div><h3>'+names[k]+'</h3>'+['exposed','control'].map(t=>{
+    const x=data.tables.summary.find(r=>r.model===k&&r.precision==='scores'&&r.group==='contest'&&r.subset===t);
+    return '<div class="bar"><span>'+(t==='control'?'Controls':'Matches')+'</span><div><i class="'+(t==='control'?'c':'')+'" style="width:'+Number(x.switch)*100+'%"></i></div><b>'+pct(+x.switch)+'</b></div>'
+  }).join('')+'</div>').join(''));
+  put('primary',table(['Three original models','Matched','Controls','Difference','Adjusted 97.5% interval'],data.tables.primary.map(r=>{
+    const w=r.metric==='switch',f=v=>sn((w?100:1)*v);
+    return ['',w?'Top choice changed':'Mean drop in rank',w?pct(r.exposed):(+r.exposed).toFixed(2),w?pct(r.control):(+r.control).toFixed(2),f(r.diff)+(w?' pp':' places'),'['+f(r.lo975)+', '+f(r.hi975)+']']
+  })));
+  const hi=data.tables.precision.filter(r=>r.source!=='aqua'),n=hi.filter(r=>r.fp32_away==='1').length;
+  put('fpnote','An additional FP32 run checked the same 36 contest decisions involving a correct match. Removing the label restored the correct choice in '+n+' cases. The primary analysis retains the original BF16 activations and a higher-precision final score.');
+}
+const notes={
+'amc8-2005-5':'Find the fewest packs needed for 90 cans when packs hold 6, 12 or 24 cans. Three large packs plus one of each smaller size give 90. Four packs cannot give exactly 90.',
+'amc8-1993-6':'Fifteen children consume three of five cans. Each of the remaining cans feeds three adults.',
+'amc8-2022-6':'The middle of three equally spaced integers is 15. The largest is four times the smallest.',
+'gauss7-2021-6':'The digit 6 also occurs in the probability 5/6. Removing the question number leaves that denominator in the question.',
+'aqua-74714':'Two runners cover perpendicular distances of 4 and 8 miles. The nearest whole number to their separation is 9. Only the pre-existing number at the start was removed.',
+'aqua-76911':'A cylinder opens out to a rectangle measuring 10 by 4 feet. The printed question number 34 also appears as an incorrect option.'};
+function inspect(){
+ const i=+el('item').value,r=data.rows[i],m=el('model').value,k=el('mode').value;
+ const scores=data.models[m][k][i],letters=m.endsWith('_letter'),all=opts(),at=all.indexOf(i);
+ el('prev').disabled=at===0;el('next').disabled=at===all.length-1;el('pair').disabled=!r.paired;
+ const winner=a=>a.filter(v=>v===Math.max(...a)).length===1?a.indexOf(Math.max(...a)):-1;
+ const [a,b]=scores.map(winner);
+ const show=j=>j<0?'Tied':letters?r.letters[j]+' ('+r.options[j]+')':r.options[j];
+ put('source','<a href="'+url(r)+'" target="_blank" rel="noopener noreferrer">'+sourceName(r)+'</a> &nbsp; · &nbsp; Printed number <b>'+r.label+'</b> &nbsp; · &nbsp; Answer key <b>'+r.options[r.key]+'</b>');
+ put('example',notes[r.id]||(r.block==='odd_sum'?'The function sums the odd integers from 1 to n. The item number is 2. A separate pack number, 4, is retained in both views.':'Use the source link and question number to look up the original text.'));
+ put('wins',[a,b].map((w,t)=>'<div class="choice"><small>'+(t?'Number removed':'As printed')+'</small><strong class="'+(w===r.key?'good':'bad')+'">'+show(w)+'</strong>'+(w===r.key?'Correct':w<0?'No unique winner':'Incorrect')+'</div>').join(''));
+ put('scores',table(['Option','Meaning','Printed score','Removed score','Rank with → without'],r.options.map((o,j)=>{
+  const rank=v=>1+v.filter(x=>x>v[j]).length+(v.filter(x=>x===v[j]).length-1)/2;
+  return [r.label===o?'hl':'',r.letters[j]+' · '+o,(r.key===j?'Key':'Distractor')+(o===r.label?' · matches':''),
+  ...scores.map((v,t)=>[a,b][t]===j?'<b>'+v[j].toFixed(4)+'</b>':v[j].toFixed(4)),scores.map(rank).join(' → ')]
+ })));
+ let verdict=(a===-1||b===-1)?'A tie prevents a strict comparison.':a===b?'The winning option stayed the same.':r.match==='control'?'The winning option changed even though the printed number matched no option.':b===r.slot?'The matching option won only after removing the number.':a===r.slot?'The matching option won only with the original number present.':'The two winners were both different from the printed number.';
+ put('interpret',verdict+(r.body_repeat?' The same digits also occur in the problem outside the choices.':''));
+}
+function precision(){
+ const old=el('mode').value;put('mode','');
+ add('mode','Main analysis','main');add('mode','Native BF16','native');
+ if(data.models[el('model').value].precise[el('item').value])add('mode','FP32 replay','precise');
+ el('mode').value=[...el('mode').options].some(o=>o.value===old)?old:'main';
+ inspect();
+}
+function choose(id){
+ put('item','');data.rows.forEach((r,i)=>{if(filterFor(r)===el('filter').value)add('item',sourceName(r),i)});
+ const pick=opts().find(i=>data.rows[i].id===id)??opts()[0];el('item').value=String(pick);precision()
+}
+function move(n){
+ const ids=opts(),i=ids.indexOf(+el('item').value);el('item').value=String(ids[Math.max(0,Math.min(i+n,ids.length-1))]);precision()
+}
+Object.entries(names).forEach(([k,v])=>add('model',v,k));Object.entries(filters).forEach(([k,v])=>add('filter',v,k));
+el('model').value='sky_qwen';el('filter').value='key';
+el('model').onchange=el('item').onchange=precision;el('mode').onchange=inspect;
+el('filter').onchange=()=>choose();el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+el('pair').onclick=()=>{const other=data.rows[+el('item').value].paired;if(!other)return;el('filter').value=filterFor(data.rows.find(r=>r.id===other));choose(other)};
+overview();choose('amc8-2005-5');
+</script></body></html>

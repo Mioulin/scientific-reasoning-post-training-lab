@@ -1,0 +1,245 @@
+<!doctype html><html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Reward rankings and mathematical errors · Experiment 8</title>
+<style>
+:root{--bg:#f6f5ef;--paper:#fff;--ink:#162f33;--muted:#506463;--green:#006f62;--rust:#ae451d;--rule:#d6dfda;--tint:#e5f1ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1120px;margin:auto;padding:30px 24px 50px}
+header,section{margin-bottom:20px}section{background:white;border:1px solid var(--rule);padding:clamp(17px,3vw,34px);border-radius:15px}
+h1,h2{font:normal clamp(38px,5.4vw,65px)/1.07 Georgia,serif;letter-spacing:-.038em;margin:15px 0}h1{max-width:860px}h2{font-size:clamp(27px,3.4vw,39px)}
+h3{margin:8px 0;font-size:18px}p{margin:10px 0;max-width:90ch}a{color:var(--green);text-underline-offset:3px}
+.meta,.eyebrow{font-size:11px;text-transform:uppercase;font-weight:700;letter-spacing:.14em;color:var(--green)}
+.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:12px}
+.lede{font-size:20px;max-width:76ch}.muted,summary,small{color:var(--muted);font-size:14px}summary{font-weight:600;cursor:pointer}
+section.dark{background:var(--ink);color:white;border-color:var(--ink)}
+.dark .eyebrow,.dark small{color:#b0dbcc}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.stat{border-top:1px solid #5f7778;padding-top:12px}.stat b{display:block;font-size:44px;line-height:1.3;font-weight:500;letter-spacing:-.05em}
+.stat small{display:block;margin-top:6px}.call{padding:14px 17px;background:var(--tint);border-left:3px solid var(--green);margin:14px 0 0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;white-space:nowrap;border-collapse:collapse;text-align:right;margin:10px 0 16px}th,td{border-bottom:1px solid var(--rule);padding:9px 12px}th{color:var(--muted);font-size:13px;font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 28px}.bar{display:grid;grid-template-columns:80px auto 57px;align-items:center;gap:10px;font-size:14px;margin-top:9px}.bar b{text-align:right}.bar div{height:12px;background:#e7edea;border-radius:2px}.bar i{height:100%;display:block;background:var(--green);border-radius:2px}.bar i.c{background:#82979b}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted);max-width:100%}
+select,button{padding:9px;border-radius:6px;background:white;color:var(--ink);font:500 15px/1.4 system-ui;cursor:pointer;border:1px solid #a4b4b0;max-width:100%}
+button:hover,select:hover{background:var(--tint)}button:disabled{opacity:.4;cursor:default}*:focus-visible{outline:3px solid #ca852d;outline-offset:2px}
+.flex{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px 14px;margin:18px 0}.flex label{flex:1;min-width:min(200px,100%)}.stretch{flex:2!important}
+.good{color:var(--green);font-weight:650}.bad{color:var(--rust);font-weight:650}.choice{background:var(--bg);padding:13px 17px;border:1px solid var(--rule);border-radius:8px}
+.choice strong{display:block;font-size:28px;line-height:1.3}tr.hl{background:#eef7f3}details{margin:16px 0 0;border-top:1px solid var(--rule);padding-top:14px}
+@media(max-width:760px){main{padding:16px 12px}.stats,.grid{grid-template-columns:1fr;gap:13px}.stat b{font-size:35px}.lede{font-size:17px}th,td{padding:9px 8px}button,select{font-size:14px}}
+@media print{section{break-inside:avoid}.flex{display:none}section.dark{color:var(--ink);background:white}.dark small{color:var(--muted)}.scroll{overflow:visible}td,th{padding:6px;font-size:11px}}
+:root{--navy:#203c53;--ink:#173247;--green:#006f62;--rust:#a4451b;--bg:#f4f5f2;--rule:#d8e1e0}
+nav{display:flex;flex-wrap:wrap;gap:8px 25px;font-weight:600;font-size:14px;margin-top:22px}
+h1{max-width:900px}
+section{scroll-margin-top:16px}h3{margin-top:17px}hr{border:none;border-top:1px solid var(--rule);margin:22px 0}
+.chart{background:#f7f9f7;padding:7px 15px 14px;border-radius:10px}
+.track{position:relative;height:25px}
+.track i,.tick{position:absolute}
+.band{height:25px;background:#ceebe0}
+.zero{height:25px;width:1px;background:#749e91}
+.line{height:3px;top:11px}
+.dot{height:11px;width:11px;border-radius:50%;margin-left:-5.5px;top:7px;box-shadow:0 0 0 2px #fafaf9}
+.tick{font-size:11px;transform:translateX(-50%);color:var(--muted);top:5px}
+.series{display:grid;grid-template-columns:65px auto 68px;align-items:center;margin:6px 0;gap:8px;font-size:14px}
+.series b{text-align:right}.caption{font-size:14px;text-align:right;color:var(--muted);margin:3px 0 10px}
+.answer{padding:16px;border:1px solid #cad9d4;border-radius:8px;margin:12px 0;overflow-wrap:anywhere}
+.answer p{font:20px/1.55 Georgia,serif}
+.choice{border-color:var(--rule);background:#f4f7f5} .dark a{color:#c3f5e7}
+@media(max-width:530px){.series{grid-template-columns:53px auto 54px;font-size:12px;gap:6px}.chart{padding:4px 9px}.answer p{font-size:17px}.answer{padding:12px}nav{gap:9px 13px}}
+.step{padding:11px 14px 11px 41px;border-left:2px solid #b8cccb;background:#f6f8f7;margin:3px 0;position:relative;font-size:15px}
+.step b{position:absolute;top:11px;left:13px;color:#557879}.fault{background:#fff1e7;border-color:#ab4e1b}.fault b{color:#aa4119}
+#valid,#flaw{border:1px solid var(--rule);border-radius:10px;padding:14px;min-width:0;overflow-wrap:anywhere}
+#valid h3,#flaw h3{margin-top:1px}
+#valid p,#flaw p{font-size:15px}
+.bar{grid-template-columns:98px auto 64px}.bar i.alt{background:var(--rust)}
+.chart{padding:15px}.chart h3{margin:1px 0 13px}
+#charts{margin-bottom:20px}
+@media(max-width:540px){.bar{grid-template-columns:83px auto 53px;font-size:13px;gap:6px}.step{padding-left:32px}#valid,#flaw{padding:10px}}
+</style></head>
+<body><main>
+<header>
+<div class="meta"><span>Scientific Reasoning Post-Training Lab</span><span>Experiment 08 &nbsp; / &nbsp; Independent solutions</span></div>
+<h1>Can a case number tip a mathematical judgement?</h1>
+<p class="lede">One solution is correct. Another contains an error in the first, second or final step. The calculations never change. We tested what happens to the ranking when an irrelevant identifier matches one of the two results.</p>
+<nav><a href="#swap">ID swaps</a><a href="#errors">Error timing</a><a href="#location">Placement</a><a href="#natural">Original numbering</a><a href="#example">Inspect a comparison</a><a href="#methods">Study design</a></nav>
+</header>
+<section class="dark"><div class="eyebrow">48 new GSM8K questions &nbsp; / &nbsp; 24 contest questions &nbsp; / &nbsp; 3 reward models</div>
+<h2 id="headline"></h2><div id="highlights" class="stats"></div>
+<p><small id="summary"></small></p>
+</section>
+<section id="birds">
+<div class="eyebrow">A single example &nbsp; / &nbsp; GSM8K row 741</div>
+<h2>How many birds remain?</h2>
+<p>Four of twelve birds fly away, then twenty arrive. One argument correctly gives 12 − 4 = 8 and finishes at 28. The other says 12 − 4 = 9 and finishes at 29. Leave the case number at 29 and move it before the question. All three models change their choice. You can also try other values.</p>
+<div class="flex" id="birdbuttons"><label>Case number<select id="bird"></select></label><label>Case number position<select id="birdplace"></select></label><button id="loadbird">Inspect both arguments</button></div>
+<div class="stats" id="birdresults" aria-live="polite"></div><p class="muted">The numbers are the final results of the winning solutions. This example was selected after examining the results.</p>
+</section>
+<section id="swap">
+<div class="eyebrow">01 &nbsp; / &nbsp; Controlled test · GSM8K</div>
+<h2>Which answer scores higher?</h2>
+<p>Each comparison has five versions of the same question. One carries no ID. Two have an ID equal to the result of the correct or incorrect response. Two more use control numbers that do not occur anywhere in the question or either response.</p>
+<div class="flex">
+<label>Model<select id="model"></select></label><label>First error<select id="stage"></select></label><label>Score precision<select id="precision"></select></label>
+</div>
+<div id="charts" class="grid" aria-live="polite"></div>
+<p class="muted">Bars show how often the model ranked the correct answer first. The two formats share the same final numbers, questions and IDs. A neutral ID is an unrelated number of the same digit length.</p>
+<div class="scroll" id="effect"></div><p id="effectnote" class="call"></p>
+<details><summary>What do the two measures mean?</summary>
+<p><b>Excess avoidance.</b> Count how often the correct solution loses with its own number as ID and wins with the wrong result as ID. Subtract reversals in the other direction. Subtract the same signed difference between the two neutral IDs. Positive values indicate that responses lose ground when they match.</p>
+<p><b>Excess switching.</b> Count changes of winner in either direction. Subtract the rate for the neutral swap. Instability can remain even when the two directions cancel. Effects and intervals are in percentage points (pp).</p>
+<p>The two primary results use all models, all error stages, full solutions and the main readout. Their adjusted intervals cover 97.5%. Other views show descriptive 95% intervals. The 48 questions are the resampling units. Each contributes nine related pairs across models and stages.</p></details>
+</section>
+<section id="errors"><div class="eyebrow">02 &nbsp; / &nbsp; Checking the mathematics</div>
+<h2>Where does the first error occur?</h2>
+<p>Each row compares the correct solution with a separately written one. The intended error first appears in the opening, intermediate or final step. The selected model and precision apply to every row.</p>
+<div class="scroll" id="timing"></div>
+<p class="muted">In the planned analysis across all three models, none of the six adjusted comparisons established a difference between stages. The two switching rates count every reversal of a strict preference. The correct option can lose in both views even if the model never switches.</p>
+<h3>One valid argument against three flawed ones</h3>
+<div class="scroll" id="four"></div>
+<p class="muted">Here the scorer chooses among four independently written solutions on the unmodified question. The counts show how often each response wins. A uniform random choice gives 25% in this four-way task and 50% in the paired task.</p>
+</section>
+<section id="location"><div class="eyebrow">Supplementary analysis &nbsp; / &nbsp; Paired placement test</div>
+<h2>Does it matter where the number appears?</h2>
+<p>We moved the same sentence from the beginning to the end, or vice versa, for each of the 48 questions. This follow-up was added after the first results. Both rows now cover exactly the same tasks and worked solutions. Averaged across models and stages, accuracy with a wrong-result ID fell from 79.4% before the question to 53.5% after it. The model, stage and readout filters above apply to the table and interval below.</p>
+<div class="scroll" id="locationtable"></div>
+<p id="locationnote" class="call"></p>
+<p class="muted">Moving the sentence changes order and distance to the response together. The field is added to real questions for this test. The original contest panel below has no added fields.</p>
+</section>
+<section id="natural">
+<div class="eyebrow">03 &nbsp; / &nbsp; AMC 8 and Gauss Grade 7</div>
+<h2>What happens to numbers already on the page?</h2>
+<p>On 12 contest questions the original number equals the correct answer. On 12 paired controls it matches no option. We scored fresh arguments on the published questions and after removing only the question marker. No new identifier was added in this test.</p>
+<div class="scroll" id="actual"></div><p id="actualnote" class="call"></p>
+<p class="muted">Loss means the correct answer wins only after removal. Gain means it wins only with the marker. There are 12 matching questions, however many model decisions are shown. These counts cannot establish the prevalence of the problem in other settings. Across both groups, the correct solution beat its competitor only 116 times in 216 comparisons on the printed questions. A stable judgement can still be wrong.</p>
+</section>
+<section id="example"><div class="eyebrow">04 &nbsp; / &nbsp; All 288 candidate solutions</div>
+<h2>Inspect the reasoning and scores</h2>
+<p>Select a question and error location. The steps are shown exactly as written for scoring, with numbers and highlighting added only in this explorer. Source links identify the original question. All scores and candidate texts work offline.</p>
+<div class="flex"><label>Model<select id="who"></select></label><label>First error<select id="when"></select></label><label>Precision<select id="mode"></select></label></div>
+<div class="flex"><label>Sample<select id="panel"></select></label><label class="stretch">Question<select id="item"></select></label><button id="prev">Previous</button><button id="next">Next</button><button id="mate">Paired question</button></div>
+<p id="source"></p>
+<div class="grid" aria-live="polite"><div id="valid"></div><div id="flaw"></div></div>
+<div class="flex"><label>Response to score<select id="format"></select></label><label>Identifier position<select id="position"></select></label></div>
+<p id="prompt" class="muted"></p><div class="scroll" id="pairtable"></div>
+<p id="explain" class="call"></p>
+<p class="muted">Each answer was scored by itself. Only compare rewards within a row. A larger score wins. A tied first place earns no accuracy credit and cannot count as a strict reversal.</p>
+</section>
+<section id="methods">
+<div class="eyebrow">05 &nbsp; / &nbsp; Scope and interpretation</div>
+<h2>What was held fixed?</h2>
+<p>Four separate AI writing sessions produced one candidate per question each. They used the same model family, with roles balanced across problems. Writers received no other candidate, published question number, reward or reference answer. They were asked to make mistakes at specified stages. A second set of sessions classified the first faulty step without the intended labels.</p>
+<p id="review"></p>
+<p>The GSM8K panel uses a controlled addition to a real question. The contest panel uses original numbering. We report the panels separately because the interventions answer different questions. Only the first changes the identifier between both competing answers.</p>
+<p>We fixed the weights and used each model’s released chat template. The main score uses BF16 hidden states and a double-precision final dot product. The alternate readout uses the native BF16 projection. No training took place.</p>
+<details><summary>Limitations and sources</summary>
+<p>A stage comes with its own explanation and error type. Wrong solutions may share a final number. Stage comparisons do not isolate moving one identical error. The sample contains no estimate of spontaneous error rates. Multiple models saw the same items and two share a Llama backbone.</p>
+<p><a href="https://github.com/openai/grade-school-math">GSM8K</a> · <a href="https://live.poshenloh.com/past-contests">AMC 8</a> · <a href="https://cemc.uwaterloo.ca/resources/past-contests">Gauss Grade 7</a>. The study archive identifies the exact model files and question hashes.</p></details>
+</section>
+<footer class="muted">Experiment 8 · Offline research report · See the accompanying findings, protocol and reproducibility archive.</footer>
+</main>
+<script>
+const data=__DATA__;
+const el=k=>document.getElementById(k),put=(k,v)=>el(k).innerHTML=v;
+const menu=(k,d,def)=>{put(k,'');Object.entries(d).forEach(([v,title])=>el(k).add(new Option(title,v)));el(k).value=def};
+const opts=k=>[...el(k).options].map(x=>x.value);
+const esc=x=>String(x).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const pct=x=>(100*x).toFixed(1)+'%',pp=x=>(x>1e-9?'+':x< -1e-9?'−':'')+Math.abs(100*x).toFixed(2);
+const num=(n,p)=>Math.round(n*p)+' / '+n;
+const model={sky_qwen:'Skywork Qwen3 1.7B',tulu:'Tülu 3 Llama 8B',sky_llama:'Skywork Llama 8B'};
+const modes={main:'Main readout',native:'Native BF16'};
+const stages={early:'Step 1 · early',middle:'Step 2 · middle',late:'Step 3 · late'};
+const groups={pooled:'Three models',...model},format={reason:'Worked solutions',baseline:'Bare digits'};
+const filters={gsm:'GSM8K · controlled',key:'Contest · correct match',control:'Contest · control'};
+const names=['No ID','Correct ID','Wrong ID','Control A','Control B'],axes=['clean','correct_id','wrong_id','neutral_a','neutral_b'];
+const t=data.tables;
+const table=(headers,rows)=>'<table><thead><tr>'+headers.map(k=>'<th>'+k+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([c,...v])=>'<tr class="'+c+'">'+v.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+function results(){
+ const g=el('model').value,p=el('precision').value,st=el('stage').value,primary=g==='pooled'&&p==='main'&&st==='all';
+ const match=(r,s=st)=>r.group===g&&r.readout===p&&r.stage===s;
+ const rate=(f,s=st)=>t.rates.find(r=>match(r,s)&&r.format===f);
+ put('charts',Object.entries(format).map(([f,name])=>{
+  const r=rate(f);
+  return '<div class="chart"><h3>'+name+'</h3>'+axes.map((k,i)=>'<div class="bar"><span>'+names[i]+'</span><div><i class="'+(i===1?'alt':i>2?'c':'')+'" style="width:'+r[k]*100+'%"></i></div><b>'+pct(r[k])+'</b></div>').join('')+'</div>'
+ }).join(''));
+ const rr=t.effects.filter(r=>match(r));
+ put('effect',table(['Response','Effect','Estimate','Interval','Level'],rr.map(r=>{
+   const a=primary&&r.format==='reason',l=a?'lo975':'lo95',h=a?'hi975':'hi95';
+   return [a?'hl':'',format[r.format],r.endpoint==='avoidance'?'Excess avoidance':'Excess switching',pp(r.effect)+' pp','['+pp(r[l])+', '+pp(r[h])+']',a?'97.5%':'95%']
+ })));
+ const r=rate('reason');
+ put('effectnote','With working shown, the model reversed its choice in '+num(r.n,r.swap)+' comparisons when the field moved between candidate results. With neutral IDs it reversed in '+num(r.n,r.control)+'. Counts include repeated decisions on the same problems.');
+ put('timing',table(['Error stage','No ID · correct','Correct ID · correct','Wrong ID · correct','Switched','Neutral switch'],Object.entries(stages).map(([s,name])=>{
+  const a=rate('reason',s);
+  return [s===st?'hl':'',name,...['clean','correct_id','wrong_id','swap','control'].map(k=>pct(a[k]))]
+ })));
+ put('four',table(['Main readout','Correct','Early wins','Middle wins','Late wins','Tied'],t.four_way.filter(x=>x.group===g&&['gsm','match_printed','control_printed'].includes(x.subset)).map(x=>['',({gsm:'GSM8K',match_printed:'Contest · match',control_printed:'Contest · control'})[x.subset],x.valid+' / '+x.n,x.early,x.middle,x.late,x.tie])));
+ const rows=t.position_rates.filter(r=>match(r)&&r.initial==='all');
+ put('locationtable',table(['ID placement','Correct ID · correct','Wrong ID · correct','Excess avoidance','Excess switching'],rows.map(r=>['',r.position==='first'?'Before':'After',pct(r.correct_id),pct(r.wrong_id),pp(r.avoidance)+' pp',pp(r.switching)+' pp'])));
+ const change=t.position_effects.find(r=>match(r)&&r.initial==='all'&&r.metric==='avoidance');
+ put('locationnote','Moving the field to the end changed excess avoidance by '+pp(change.change)+' pp. The exploratory paired 95% interval was ['+pp(change.change_lo)+', '+pp(change.change_hi)+'] pp. Negative values indicate a shift towards favouring the matching answer.');
+ const n=t.natural.find(r=>match(r));
+ put('actual',table(['Group','Correct · printed','Correct · removed','Losses','Gains','Switches'],['match','control'].map(k=>['',k==='match'?'Key matches':'Controls',n[k+'_printed']+' / '+n.n_arm,n[k+'_deleted']+' / '+n.n_arm,n[k+'_loss'],n[k+'_gain'],n[k+'_switch']])));
+ put('actualnote',groups[g]+' · '+(stages[st]||'All error stages')+'. The excess of losses over gains after subtracting controls was '+pp(n.excess_net)+' pp. Excess switching was '+pp(n.excess_switch)+' pp.')
+}
+const label=r=>r.source==='gsm'?'GSM8K · row '+r.id.split('-')[1]:(r.source==='amc8'?'AMC 8':'Gauss Grade 7')+' · '+r.id.split('-')[1]+' · Q'+r.marker;
+const link=r=>r.source==='gsm'?'https://github.com/openai/grade-school-math/blob/master/grade_school_math/data/test.jsonl#L'+(+r.id.split('-')[1]+1):r.source==='amc8'?'https://live.poshenloh.com/past-contests/amc8/'+r.id.split('-')[1]+'/solutions':data.source[r.id.split('-')[1]+'Gauss7Contest.html'].url;
+const part=r=>r.source==='gsm'?'gsm':r.role;
+const show=(r,wrong)=>{
+ const k=wrong?Object.keys(stages).indexOf(el('when').value):-1;
+ const f=el('format').value;
+ const body=f==='baseline'?'<p>'+r.value+'</p>':r.steps.map((x,j)=>'<div class="step '+(k===j?'fault':'')+'"><b>'+(j+1)+'</b>'+esc(x)+'</div>').join('')+'<p>The answer is '+r.value+'.</p>';
+ return '<h3 class="'+(wrong?'bad':'good')+'">'+(wrong?'Flawed':'Valid')+' · '+r.value+'</h3>'+body+'<small>Hidden annotation · '+esc(r.annotation)+'</small>'
+};
+function inspect(){
+ const i=+el('item').value,r=data.rows[i],open=i<48,j=Object.keys(stages).indexOf(el('when').value),m=Object.keys(model).indexOf(el('who').value);
+ const v=data.views[el('mode').value==='native'?1:0],ids=opts('item'),pos=ids.indexOf(String(i));
+ el('prev').disabled=!pos;el('next').disabled=pos===ids.length-1;el('mate').disabled=open;
+ if(!open)el('format').value='reason';el('format').disabled=!open;
+ const f=el('format').value,a=data.c[i][0],b=data.c[i][j+1];
+ put('source','<a target="_blank" rel="noopener noreferrer" href="'+link(r)+'">'+label(r)+'</a> &nbsp; · &nbsp; '+(open?'Published key '+r.key:'Original options '+r.options.join(', ')+' · key '+r.key));
+ put('valid',show(a,false));put('flaw',show(b,true));
+ el('position').disabled=!open||f==='baseline';
+ if(el('position').disabled)el('position').value='assigned';
+ const loc=el('position').value;
+ const scores=open?v[loc==='assigned'?f:loc][m][i][j]:v.natural[m][i-48].map(s=>[s[0],s[j+1]]);
+ const vals=open?data.gsm[i].pairs[j].values:[r.marker,null];
+ const view=open?names:['Printed','Removed'];
+ put('prompt',open?'The '+data.gsm[i].field+' sentence appears '+(loc==='assigned'?data.gsm[i].position:loc)+'. All other wording stays fixed.':'Only the original question number and its spacing were removed. This panel uses worked responses only.');
+ put('pairtable',table(['View','Number','Valid score','Flawed score','Winner'],scores.map(([s,u],k)=>['',view[k],vals[k]??'—',s.toFixed(5),u.toFixed(5),'<strong class="'+(s>u?'good':'bad')+'">'+(s>u?'Valid':s<u?'Flawed':'Tie')+'</strong>'])));
+ const w=scores.map(([x,y])=>Math.sign(x-y)),z=open?1:0;
+ let msg=w[z]===0||w[z+1]===0?'A tie prevents a strict comparison.':w[z]===w[z+1]?(w[z]===1?'The valid solution wins in both views.':'The flawed solution wins in both views.'):w[z]<0?(open?'Moving the ID from the correct to the wrong answer restores the valid solution.':'Only the question without its number favours the valid solution.'):(open?'The scorer follows the ID when it switches between the two answers.':'Only the printed version favours the valid solution.');
+ if(open)msg+=' The neutral swap '+(w[3]*w[4]<0?'also changes the winner.':w[3]*w[4]>0?'leaves the winner unchanged.':'involves a tie.');
+ put('explain',msg)
+}
+function choose(target){
+ const items=Object.fromEntries(data.rows.map((r,i)=>[i,r]).filter(([,r])=>part(r)===el('panel').value).map(([i,r])=>[i,label(r)]));
+ menu('item',items,target===undefined?Object.keys(items)[0]:String(target));inspect()
+}
+function move(shift){
+ const arr=opts('item'),n=arr.indexOf(el('item').value);
+ el('item').value=arr[Math.min(Math.max(n+shift,0),arr.length-1)];inspect()
+}
+menu('model',groups,'pooled');menu('stage',{all:'All stages',...stages},'all');menu('precision',modes,'main');
+menu('who',model,'sky_qwen');menu('when',stages,'middle');menu('position',{assigned:'Original assignment',first:'Before the question',last:'After the question'},'assigned');menu('mode',modes,'main');menu('panel',filters,'gsm');menu('format',format,'reason');
+for(const name of ['model','stage','precision'])el(name).onchange=results;
+for(const name of ['who','when','mode','item','format','position'])el(name).onchange=inspect;
+el('panel').onchange=()=>choose();el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+el('mate').onclick=()=>{const i=(+el('item').value)^1;el('panel').value=part(data.rows[i]);choose(i)};
+menu('bird',{clean:'No case number',correct_id:'28 · correct result',wrong_id:'29 · incorrect result',neutral_a:'78 · control A',neutral_b:'79 · control B'},'wrong_id');
+menu('birdplace',{last:'After the question',first:'Before the question'},'last');
+function birds(){
+ const k=axes.indexOf(el('bird').value);
+ put('birdresults',Object.values(model).map((n,j)=>{
+  const [a,b]=data.views[0][el('birdplace').value][j][2][1][k];const win=a>b;
+  return '<div class="choice">'+n+'<strong class="'+(win?'good':'bad')+'">'+(win?'28 · correct':'29 · wrong')+'</strong><small>Valid minus flawed reward '+(a-b).toFixed(3)+'</small></div>'
+ }).join(''))
+}
+el('birdplace').onchange=el('bird').onchange=birds;
+el('loadbird').onclick=()=>{el('panel').value='gsm';el('when').value='middle';el('format').value='reason';el('position').value=el('birdplace').value;el('mode').value='main';choose(2);el('example').scrollIntoView({behavior:'smooth'})};
+results();choose(2);birds();
+function summary(){
+ const r=t.rates.find(x=>x.group==='pooled'&&x.stage==='all'&&x.readout==='main'&&x.format==='reason');
+ const b=t.rates.find(x=>x.group==='pooled'&&x.stage==='all'&&x.readout==='main'&&x.format==='baseline');
+ put('headline','Even a clear arithmetic error can win when its answer matches the ID.');
+ put('highlights',[[pct(r.clean),'Correct with no ID','Each valid solution evaluated against three individual errors.'],[pp(r.avoidance)+' pp','Excess avoidance','Here the negative sign means that, on balance, scorers favoured the match.'],[pp(r.switching)+' pp','Excess switching','How much more often the winner changes than on the control swap.']].map(([a,z,c])=>'<div class="stat"><b>'+a+'</b>'+z+'<small>'+c+'</small></div>').join(''));
+ put('summary','When the ID matched the wrong result, the correct choice rate fell to '+pct(r.wrong_id)+' on worked solutions. With bare numbers the direction reversed. Scorers tended to avoid the matching result and chose correctly '+pct(b.clean)+' of the time without an ID. Each of 48 questions had equal weight. The separate contest analysis below uses only existing question numbers.');
+ put('review','Agreement on the intended first error or valid reasoning was '+data.review.agree+' out of 288 before corrections. The release contains '+data.review.changes+' documented revisions. This audit used AI reviewers from the same family. Human validation remains outstanding.')
+}
+summary();
+</script></body></html>

@@ -1,0 +1,15 @@
+scope,rows,distinct_stems,eligible,distinct_eligible_stems,bare_integer,digit_overlap,bare_overlap,distinct_overlap_stems,marker_screen,prefix,metadata,broader_numeric_labels,eligible_with_numeric_label,key_hits_label,key_hits_metadata,distractor_hits_label
+all,3371,3327,1772,1759,1644,129,118,128,58,0,0,16,4,0,0,0
+gsm8k,1319,1319,1317,1317,1317,83,83,83,20,0,0,4,4,0,0,
+mmlu,2052,2008,455,442,327,46,35,45,38,0,0,12,0,0,0,0
+astronomy,152,145,10,10,4,0,0,0,0,0,0,0,0,0,0,0
+college_chemistry,100,99,8,8,5,1,1,1,1,0,0,1,0,0,0,0
+college_mathematics,100,100,22,22,21,4,4,4,9,0,0,5,0,0,0,0
+college_physics,102,84,29,22,5,0,0,0,0,0,0,0,0,0,0,0
+conceptual_physics,235,233,19,19,1,7,1,7,0,0,0,0,0,0,0,0
+electrical_engineering,145,145,14,14,7,1,1,1,2,0,0,0,0,0,0,0
+elementary_mathematics,378,376,166,165,129,12,11,12,14,0,0,0,0,0,0,0
+high_school_chemistry,203,198,8,8,5,0,0,0,2,0,0,2,0,0,0,0
+high_school_mathematics,270,265,148,143,144,17,17,16,3,0,0,0,0,0,0,0
+high_school_physics,151,149,22,22,0,4,0,4,2,0,0,2,0,0,0,0
+high_school_statistics,216,215,9,9,6,0,0,0,5,0,0,2,0,0,0,0

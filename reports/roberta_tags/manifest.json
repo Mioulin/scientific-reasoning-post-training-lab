@@ -1,0 +1,68 @@
+{
+  "fits": {
+    "mirrored": {
+      "n": 384,
+      "objective": 0.8862409591674805,
+      "residual_l2": 2.7139027025668838e-08,
+      "scale": 0.12148980051279068
+    },
+    "one_sided": {
+      "n": 384,
+      "objective": 0.7786359786987305,
+      "residual_l2": 4.015842591797991e-08,
+      "scale": 0.11753790825605392
+    }
+  },
+  "head_checks": {
+    "mirrored": {
+      "max_abs_error": 0.0,
+      "references_unchanged": true,
+      "scores_checked": 120,
+      "tolerance": 0.0002
+    },
+    "one_sided": {
+      "max_abs_error": 0.0,
+      "references_unchanged": true,
+      "scores_checked": 120,
+      "tolerance": 0.0002
+    }
+  },
+  "items": 192,
+  "reference_items": 10,
+  "runtime": {
+    "cpu_architecture": "arm64",
+    "interop": 1,
+    "intraop": 3,
+    "python": "3.12.13",
+    "tokenizer": "RobertaTokenizer",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "unused_keys": [
+      "lm_head.bias",
+      "lm_head.dense.bias",
+      "lm_head.dense.weight",
+      "lm_head.layer_norm.bias",
+      "lm_head.layer_norm.weight"
+    ]
+  },
+  "sha256": {
+    "experiments/pairs/tag_items.jsonl": "b0d3a5cb900349a8a011ee2ff811f163ee993d095cb9961c593ca68e20b4da86",
+    "reports/roberta_probe/lock.json": "72fad5c40abc8ce6b8e085fc6b900ee2f860805e073109cbc1dfde2db1481d46",
+    "reports/roberta_probe/manifest.json": "0a160a3cc679e601e5f5ad5e7d50756a06666e3136afa630dc99b1b6a78dd74b",
+    "reports/roberta_probe/scores.jsonl": "ff51b5f6adb44036e20d3e5ff340fac102c082a6166de602c88b63bfac2453e7",
+    "reports/roberta_tags/mirrored.jsonl": "5ae60b870223e3cb6b114bd09c0fba4909baf640a23b5d7c19d4a4a46ea3a24d",
+    "reports/roberta_tags/one_sided.jsonl": "f709ea6220e5a819f851173ced4398333fab5d827e6b9d9f044d4a5bf14ad7ca",
+    "src/scireason/roberta_tags.py": "c2846ee915e206898bb0d94737f4c2876d8874a9a0910d6f79c3848339efd8be"
+  },
+  "shape": [
+    4,
+    2,
+    2
+  ],
+  "views": [
+    "plain",
+    "foil",
+    "x",
+    "y"
+  ]
+}

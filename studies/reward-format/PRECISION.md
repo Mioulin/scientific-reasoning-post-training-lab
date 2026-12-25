@@ -1,0 +1,5 @@
+# Numerical sensitivity of the 12 correct matches
+
+A small gap between the two highest scores after marker deletion in AMC 8 2002 question 4 (Skywork Qwen3, worked response) motivated this supplementary check. The short-format results and first worked run were available when the check was added. Keep the primary analysis fixed. Include every contest question where the correct answer equals the printed number, all five alternatives and both views on each checkpoint. This includes stable mistakes and all twelve cases regardless of the main result.
+
+Use FP32 operations with a double-precision final dot product and equal-length batches without padding. These operations cannot recover any numerical precision lost when the checkpoints were stored. For digits, use the Experiment 6 FP32 archives and select the same twelve indices. Recompute words, letters and worked responses. Report changes in winners, correct wins by marker state, both correct, losses, gains and rank changes. This check has no nonmatching controls and cannot replace the planned matched analysis.

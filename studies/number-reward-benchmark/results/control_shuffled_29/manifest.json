@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "d5d225fd3050d5793aaaa3c7d39482f6c90200cf05c6c913ed0163e45a3148d7",
+  "code_sha256": "94aba4a748421d1819c763043f0be565927ecdd2defd3d2f473bf5c23b991ca0",
+  "errors": [
+    9.5367431640625e-07,
+    4.76837158203125e-07,
+    9.5367431640625e-07,
+    4.76837158203125e-07,
+    9.5367431640625e-07,
+    4.76837158203125e-07
+  ],
+  "explicit_system": null,
+  "fit_sha256": "7051bef3eeb4c5dc9584275196412e56369e2a31a78d37b819a568b19ebf76cd",
+  "name": "shuffled_29",
+  "note": "Native Qwen2.5 two-turn template, no explicit system. The original training used an explicit JSON instruction.",
+  "prefix": {
+    "elapsed_s": 64.67728891596198,
+    "max_abs_error": 1.811981201171875e-05,
+    "reference_checks": 5,
+    "sequences": 3744,
+    "width": 71
+  },
+  "protocol_lock": "e271fc6ef11ca568a6971a20ae00b65172e4b54c4a1b2c695e3f10cfee4ea651",
+  "role": "historical_control",
+  "scores_sha256": "7130211643a377b6b1d8c5eb49b0a13df3396b3027155cb745e8254c6c414be6"
+}

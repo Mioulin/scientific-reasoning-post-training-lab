@@ -1,0 +1,122 @@
+{
+  "amc8-1986-8": {
+    "error": "Ignores the tens and higher digits of the product.",
+    "option": 0,
+    "reasoning": "The units digits are 2 and B. Their product must end in 6, so 2B = 6. Dividing this equation by 2 gives B = {answer}."
+  },
+  "amc8-1993-6": {
+    "error": "Applies the child serving rate to the adults.",
+    "option": 4,
+    "reasoning": "The children use 15 / 5 = 3 cans, leaving 5 − 3 = 2. Each remaining can supplies five portions of soup. Counting those portions as adult meals gives 2 × 5 = {answer}."
+  },
+  "amc8-2002-2": {
+    "error": "Counts two orderings of the same set of notes.",
+    "option": 1,
+    "reasoning": "One five-dollar note leaves 12 dollars, covered by six twos. With three fives and one two, the two can come before the fives or after them. These two cases plus the first give 1 + 2 = {answer}."
+  },
+  "amc8-2002-4": {
+    "error": "Skips the intermediate palindrome 2112.",
+    "option": 3,
+    "reasoning": "The outer digits stay equal to 2, and the middle digits must agree. Increasing the middle pair from 00 to 22 gives the next year of this form, 2222. The product is 2 × 2 × 2 × 2 = {answer}."
+  },
+  "amc8-2003-5": {
+    "error": "Approximates 30% by one third as if it were exact.",
+    "option": 2,
+    "reasoning": "The whole amount is 12 ÷ 0.20 = 60. To take 30%, split that amount into three equal parts and use one of them. The share is 60 ÷ 3 = {answer}."
+  },
+  "amc8-2004-2": {
+    "error": "Counts the two zeroes as different and permits leading zeroes.",
+    "option": 3,
+    "reasoning": "Place the four digit cards one by one. There are four choices for the first position, three for the next, then two and one. The multiplication rule gives 4 × 3 × 2 × 1 = {answer}."
+  },
+  "amc8-2004-3": {
+    "error": "Converts the excess servings into meals at the wrong rate.",
+    "option": 1,
+    "reasoning": "The twelve orders provide six extra servings. Every pair of smaller portions makes up one whole meal, so those six surplus servings represent three meals. Reducing the original order gives 12 − 3 = {answer}."
+  },
+  "amc8-2004-4": {
+    "error": "Chooses a pair of starters instead of a group of three.",
+    "option": 2,
+    "reasoning": "Choose the first two starters and let the third complete the team. There are four choices for the first person and three for the second. Dividing by two for order gives 4 × 3 / 2 = {answer}."
+  },
+  "amc8-2005-5": {
+    "error": "Rounds a capacity bound up without ensuring the pack sizes can make the exact total.",
+    "option": 0,
+    "reasoning": "No pack holds more than 24 cans, so divide the required total by 24. This gives 90 / 24 = 3.75 packs. Rounding up to the next whole pack gives the minimum as {answer}."
+  },
+  "amc8-2010-7": {
+    "error": "Assumes all amounts below ten cents must be made with pennies.",
+    "option": 2,
+    "reasoning": "Every amount from 1 to 9 must be available, so I need nine pennies. Two dimes and one nickel extend coverage to 34 cents. Three quarters then cover the remaining range up to 99 cents. The minimum is 9 + 2 + 1 + 3 = {answer}."
+  },
+  "amc8-2011-17": {
+    "error": "Writes 588 as 4 × 3 × 7² but counts the multiplicity of 2 twice.",
+    "option": 1,
+    "reasoning": "Factor the integer as 588 = 4 × 147 = 4 × 3 × 7². Reading off the exponents gives w = 4, x = 1, y = 0 and z = 2. The weighted sum is 2 × 4 + 3 + 7 × 2 = {answer}."
+  },
+  "amc8-2012-10": {
+    "error": "Leaves in permutations with a leading zero.",
+    "option": 4,
+    "reasoning": "There are four positions for the four digits. Two of the digits are identical twos, so every arrangement is counted twice when the positions are permuted. This leaves 4! / 2! = {answer}."
+  },
+  "amc8-2012-11": {
+    "error": "Enforces the median and mode without checking the mean.",
+    "option": 1,
+    "reasoning": "The repeated entry is 6, so the common value must be 6. Inserting another copy keeps it the unique mode and also puts it in the middle position. The value to insert is therefore x = {answer}."
+  },
+  "amc8-2013-1": {
+    "error": "Uses the remainder instead of its complement.",
+    "option": 4,
+    "reasoning": "Three full rows hold 3 × 6 = 18 cars. The number left outside the completed rows measures the shortage in the display. The number of additional cars needed is therefore 23 − 18 = {answer}."
+  },
+  "amc8-2014-8": {
+    "error": "Takes the difference of the two outside digits in the test for divisibility by 11.",
+    "option": 1,
+    "reasoning": "Since eleven people each pay a whole dollar amount, the digits must pass the divisibility test for 11. Subtracting the first two digits from the last gives 2 − A − 1 = 0. Solving gives A = 2 − 1 = {answer}."
+  },
+  "amc8-2015-1": {
+    "error": "Applies the linear factor instead of its square to an area.",
+    "option": 1,
+    "reasoning": "Multiplying the lengths in feet gives an area of 12 × 9 = 108 square feet. There are three feet in a yard, so converting this area to square yards gives 108 / 3 = {answer}."
+  },
+  "amc8-2016-20": {
+    "error": "Assumes a factor supplied only by the middle number must remain.",
+    "option": 2,
+    "reasoning": "The first pair requires the factors 4 and 3. The second requires 3 and 5. Their combined prime powers must still occur when the outer two numbers are paired, so the minimum is 4 × 3 × 5 = {answer}."
+  },
+  "amc8-2016-4": {
+    "error": "Uses the difference of the total times and distances to calculate the change in pace.",
+    "option": 0,
+    "reasoning": "The walk takes 240 minutes and the run took 210, a difference of 30 minutes. The routes differ by 15 − 10 = 5 miles. Distributing the time difference across those miles gives 30 / 5 = {answer}."
+  },
+  "amc8-2017-8": {
+    "error": "Tests divisibility by 7 and presence of a 9 but overlooks that 49 fails two conditions.",
+    "option": 4,
+    "reasoning": "A two-digit multiple of 7 containing 9 is 49. It is the square of a prime, so it meets the primality condition as well as the divisibility and digit conditions. Its final digit is {answer}."
+  },
+  "amc8-2022-6": {
+    "error": "Uses the endpoint multiplier as the difference in units of the smallest term.",
+    "option": 1,
+    "reasoning": "Write the smallest number as x. The ratio of the two endpoints is 4, so the two steps together cover 4x. One step is therefore 2x, giving x + 2x = 15. Dividing by 3 gives x = {answer}."
+  },
+  "amc8-2024-4": {
+    "error": "Pairs only three of the four outside pairs correctly when adding the integers.",
+    "option": 3,
+    "reasoning": "Pairing the outside terms gives three pairs of 10, one pair of 9 and a middle term of 5, for 44 altogether. The only square reachable by subtracting a number from 1 to 9 is 36. The omitted value is 44 − 36 = {answer}."
+  },
+  "amc8-2025-6": {
+    "error": "Forces divisibility of the erased number instead of the remainder.",
+    "option": 1,
+    "reasoning": "The sum of the five integers is 85. To leave a multiple of 4, the removed term should itself be divisible by 4. The only such entry from 15 through 19 is 4 × 4 = {answer}."
+  },
+  "gauss7-2020-7": {
+    "error": "Advances three steps from the fourth term rather than the third.",
+    "option": 2,
+    "reasoning": "The consecutive pair summing to 11 is 5 and 6, so its larger value is 6. Moving from the start of this pair to position six requires three more steps. Adding those to the larger value gives 6 + 3 = {answer}."
+  },
+  "gauss7-2021-6": {
+    "error": "Treats the numerator as the required divisor of the total.",
+    "option": 1,
+    "reasoning": "Five of every six candies are red. Equal groups must therefore contain five red candies, so the total in the bag must be a multiple of 5. Among the choices the possible total is 2 × 5 = {answer}."
+  }
+}

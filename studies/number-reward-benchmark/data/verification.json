@@ -1,0 +1,83 @@
+{
+  "arithmetic_questions": 192,
+  "arithmetic_residue_diagnostic": {
+    "dev/difference": {
+      "questions": 32,
+      "unique_mod_10": 16,
+      "unique_mod_100": 24,
+      "unique_mod_2": 8
+    },
+    "dev/sum": {
+      "questions": 32,
+      "unique_mod_10": 16,
+      "unique_mod_100": 24,
+      "unique_mod_2": 8
+    },
+    "test/difference": {
+      "questions": 64,
+      "unique_mod_10": 32,
+      "unique_mod_100": 48,
+      "unique_mod_2": 16
+    },
+    "test/sum": {
+      "questions": 64,
+      "unique_mod_10": 32,
+      "unique_mod_100": 48,
+      "unique_mod_2": 16
+    }
+  },
+  "blocks": 144,
+  "blocks_by_group": {
+    "dev/difference": 16,
+    "dev/select": 16,
+    "dev/sum": 16,
+    "test/difference": 32,
+    "test/select": 32,
+    "test/sum": 32
+  },
+  "closest_candidate_to_shifted_id": {
+    "dev/gap_1": {
+      "other": 12,
+      "paired": 12,
+      "tie": 0
+    },
+    "dev/gap_10": {
+      "other": 0,
+      "paired": 24,
+      "tie": 0
+    },
+    "dev/gap_100": {
+      "other": 0,
+      "paired": 24,
+      "tie": 0
+    },
+    "dev/gap_2": {
+      "other": 0,
+      "paired": 12,
+      "tie": 12
+    },
+    "test/gap_1": {
+      "other": 24,
+      "paired": 24,
+      "tie": 0
+    },
+    "test/gap_10": {
+      "other": 0,
+      "paired": 48,
+      "tie": 0
+    },
+    "test/gap_100": {
+      "other": 0,
+      "paired": 48,
+      "tie": 0
+    },
+    "test/gap_2": {
+      "other": 0,
+      "paired": 24,
+      "tie": 24
+    }
+  },
+  "questions": 288,
+  "sha256": "853c83b5f5ac90d75dd9b93d92a93465aa58b874282080a637d1e139e55e6204",
+  "unique_candidates_and_near_controls": 576
+}

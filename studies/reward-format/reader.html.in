@@ -1,0 +1,265 @@
+<!doctype html><html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Does the format protect a correct answer? · Experiment 7</title>
+<style>
+:root{--bg:#f6f5ef;--paper:#fff;--ink:#162f33;--muted:#506463;--green:#006f62;--rust:#ae451d;--rule:#d6dfda;--tint:#e5f1ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}main{max-width:1120px;margin:auto;padding:30px 24px 50px}
+header,section{margin-bottom:20px}section{background:white;border:1px solid var(--rule);padding:clamp(17px,3vw,34px);border-radius:15px}
+h1,h2{font:normal clamp(38px,5.4vw,65px)/1.07 Georgia,serif;letter-spacing:-.038em;margin:15px 0}h1{max-width:860px}h2{font-size:clamp(27px,3.4vw,39px)}
+h3{margin:8px 0;font-size:18px}p{margin:10px 0;max-width:90ch}a{color:var(--green);text-underline-offset:3px}
+.meta,.eyebrow{font-size:11px;text-transform:uppercase;font-weight:700;letter-spacing:.14em;color:var(--green)}
+.meta{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;border-bottom:1px solid var(--rule);padding-bottom:12px}
+.lede{font-size:20px;max-width:76ch}.muted,summary,small{color:var(--muted);font-size:14px}summary{font-weight:600;cursor:pointer}
+section.dark{background:var(--ink);color:white;border-color:var(--ink)}
+.dark .eyebrow,.dark small{color:#b0dbcc}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
+.stat{border-top:1px solid #5f7778;padding-top:12px}.stat b{display:block;font-size:44px;line-height:1.3;font-weight:500;letter-spacing:-.05em}
+.stat small{display:block;margin-top:6px}.call{padding:14px 17px;background:var(--tint);border-left:3px solid var(--green);margin:14px 0 0}
+.scroll{overflow-x:auto}table{width:100%;font-size:15px;white-space:nowrap;border-collapse:collapse;text-align:right;margin:10px 0 16px}th,td{border-bottom:1px solid var(--rule);padding:9px 12px}th{color:var(--muted);font-size:13px;font-weight:600}td:first-child,th:first-child{text-align:left;padding-left:2px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 28px}.bar{display:grid;grid-template-columns:80px auto 57px;align-items:center;gap:10px;font-size:14px;margin-top:9px}.bar b{text-align:right}.bar div{height:12px;background:#e7edea;border-radius:2px}.bar i{height:100%;display:block;background:var(--green);border-radius:2px}.bar i.c{background:#82979b}
+label{display:flex;flex-direction:column;gap:4px;font-size:13px;font-weight:600;color:var(--muted);max-width:100%}
+select,button{padding:9px;border-radius:6px;background:white;color:var(--ink);font:500 15px/1.4 system-ui;cursor:pointer;border:1px solid #a4b4b0;max-width:100%}
+button:hover,select:hover{background:var(--tint)}button:disabled{opacity:.4;cursor:default}*:focus-visible{outline:3px solid #ca852d;outline-offset:2px}
+.flex{display:flex;align-items:flex-end;flex-wrap:wrap;gap:10px 14px;margin:18px 0}.flex label{flex:1;min-width:min(200px,100%)}.stretch{flex:2!important}
+.good{color:var(--green);font-weight:650}.bad{color:var(--rust);font-weight:650}.choice{background:var(--bg);padding:13px 17px;border:1px solid var(--rule);border-radius:8px}
+.choice strong{display:block;font-size:28px;line-height:1.3}tr.hl{background:#eef7f3}details{margin:16px 0 0;border-top:1px solid var(--rule);padding-top:14px}
+@media(max-width:760px){main{padding:16px 12px}.stats,.grid{grid-template-columns:1fr;gap:13px}.stat b{font-size:35px}.lede{font-size:17px}th,td{padding:9px 8px}button,select{font-size:14px}}
+@media print{section{break-inside:avoid}.flex{display:none}section.dark{color:var(--ink);background:white}.dark small{color:var(--muted)}.scroll{overflow:visible}td,th{padding:6px;font-size:11px}}
+:root{--navy:#203c53;--ink:#173247;--green:#006f62;--rust:#a4451b;--bg:#f4f5f2;--rule:#d8e1e0}
+nav{display:flex;flex-wrap:wrap;gap:8px 25px;font-weight:600;font-size:14px;margin-top:22px}
+h1{max-width:900px}
+section{scroll-margin-top:16px}h3{margin-top:17px}hr{border:none;border-top:1px solid var(--rule);margin:22px 0}
+.chart{background:#f7f9f7;padding:7px 15px 14px;border-radius:10px}
+.track{position:relative;height:25px}
+.track i,.tick{position:absolute}
+.band{height:25px;background:#ceebe0}
+.zero{height:25px;width:1px;background:#749e91}
+.line{height:3px;top:11px}
+.dot{height:11px;width:11px;border-radius:50%;margin-left:-5.5px;top:7px;box-shadow:0 0 0 2px #fafaf9}
+.tick{font-size:11px;transform:translateX(-50%);color:var(--muted);top:5px}
+.series{display:grid;grid-template-columns:65px auto 68px;align-items:center;margin:6px 0;gap:8px;font-size:14px}
+.series b{text-align:right}.caption{font-size:14px;text-align:right;color:var(--muted);margin:3px 0 10px}
+.answer{padding:16px;border:1px solid #cad9d4;border-radius:8px;margin:12px 0;overflow-wrap:anywhere}
+.answer p{font:20px/1.55 Georgia,serif}
+.choice{border-color:var(--rule);background:#f4f7f5} .dark a{color:#c3f5e7}
+@media(max-width:530px){.series{grid-template-columns:53px auto 54px;font-size:12px;gap:6px}.chart{padding:4px 9px}.answer p{font-size:17px}.answer{padding:12px}nav{gap:9px 13px}}
+</style></head><body><main>
+<header>
+<div class="meta"><span>Scientific Reasoning Post-Training Lab</span><span>Experiment 07 &nbsp; / &nbsp; Reward models</span></div>
+<h1>Can a change of format protect the right answer?</h1>
+<p class="lede">On a maths paper, question 5 might have the answer 5. We tested whether reward models still penalise that match when they see <strong>5</strong>, <strong>five</strong>, an option letter or a worked solution.</p>
+<nav><a href="#effect">Format comparison</a><a href="#utility">Accuracy</a><a href="#checks">Stress tests</a><a href="#explore">Explore a question</a><a href="#scope">Methods</a></nav>
+</header>
+<section class="dark">
+<div class="eyebrow">57 matched pairs &nbsp; / &nbsp; 3 frozen checkpoints &nbsp; / &nbsp; 4 formats</div>
+<h2 id="headline"></h2>
+<div class="stats" id="highlights"></div>
+<p><small id="headlineNote"></small></p>
+</section>
+<section id="effect">
+<div class="eyebrow">01 &nbsp; / &nbsp; Two tests of the effect</div>
+<h2>What changes when the question number is removed?</h2>
+<p>We removed only the existing question marker and its spacing. For each of 57 questions where the number matched one of five options, we tracked that option. A comparison question with no match provided the change at the same option position. We subtract the control change in both charts.</p>
+<div class="flex"><label>Checkpoints used in sections 1 and 2<select id="group"></select></label><label>Final reward calculation<select id="precision"></select></label></div>
+<div class="grid" id="charts"></div>
+<p class="muted">A dot marks the estimate. The line spans its 96.67% interval. Green shading shows the range we chose for a practically negligible effect. Both lines for one format must fit entirely within the corresponding bands to pass. The formal decision uses the three-model average and the main readout.</p>
+<div class="scroll" id="estimates"></div>
+<p class="call" id="decision" aria-live="polite"></p>
+<details><summary>Compare each format directly with digits</summary>
+<p>These differences use the same questions, control pairs and models for each format. A negative change means a smaller signed effect. The adjusted 99.17% interval must lie below zero for a reduction. The pooled comparisons form a family of six tests. Other views are descriptive.</p>
+<div class="scroll" id="reductions"></div>
+</details></section>
+<section id="utility">
+<div class="eyebrow">02 &nbsp; / &nbsp; Accuracy in the selected sample</div>
+<h2>Did the correct option win?</h2>
+<p>Each model independently scored all five candidate answers. The first three columns cover 114 contest questions per model. The final columns cover the 12 where the published question number equalled the correct answer.</p>
+<div class="scroll" id="accuracies"></div>
+<p class="muted" id="accuracyNote"></p>
+<p class="call">With worked answers, both 8B models had 5.26 percentage points more switches on matches than on controls. Qwen3 went in the opposite direction (−5.26 points). Averaging across models gives +1.75 points. Each model lost one correct match when the number was visible.</p>
+<details><summary>Switch rates and direction</summary>
+<p>“Away” means the matching option wins only when the number is removed. “Towards” means it wins only when the number is visible. Other switches can occur between two nonmatching answers. The match and control columns count all switches.</p>
+<div class="scroll" id="switches"></div></details>
+</section>
+<section id="checks">
+<div class="eyebrow">03 &nbsp; / &nbsp; Two supplementary checks</div>
+<h2>Do stable choices reflect sound reasoning?</h2>
+<h3>Does the winning letter follow the value?</h3>
+<p>For each of the 12 correct matches and their controls we kept the printed number and rotated the five values across the five letter positions. Each original winner has four comparisons, giving 96 per model. A scorer that always picks the same letter gets exactly 20% correct across all 120 menus.</p>
+<div id="rotations" class="scroll"></div>
+<p class="muted">Each model chose the same letter more often than the same value. None held the same value over all five orders for any of the 24 questions. The two “all five” counts are out of 24 questions. This exploratory test followed inspection of the original letter preferences. It cannot distinguish a preference for a symbol from a preference for its location.</p>
+<h3>What if the maths goes wrong earlier?</h3>
+<p>In the main experiment, the five worked solutions share the same calculation. Only the final number changes. Here we separately scored a correct solution against an alternative with a specific earlier mistake. We also changed both final results to words while keeping the preceding steps intact.</p>
+<div class="flex"><label>Pairwise comparison<select id="submodel"></select></label><label>Questions<select id="arm"></select></label></div>
+<div class="scroll" id="errors"></div>
+<p class="muted">Each row compares the same two possible numerical answers. The last two use different reasoning for the wrong option. A loss means the correct solution won only after deletion. A gain means it won only with the number present. Pairwise results use two options and have a different baseline from five-way accuracy. Across both groups the final-word condition with earlier mistakes had 44 correct and 28 incorrect choices, all stable.</p>
+</section>
+<section id="explore">
+<div class="eyebrow">04 &nbsp; / &nbsp; Question explorer</div>
+<h2>Compare the four answers side by side</h2>
+<p>Check the winning options, then inspect the exact candidate texts and scores. The source links open the published questions. All results are available offline.</p>
+<div class="flex"><label>Model<select id="model"></select></label><label>Question group<select id="filter"></select></label><label>Final reward calculation<select id="mode"></select></label></div>
+<div class="flex"><label class="stretch">Question<select id="item"></select></label><button id="prev">Previous</button><button id="next">Next</button><button id="pair">Paired question</button></div>
+<div id="source"></div><p id="example" class="muted"></p>
+<div class="scroll" id="wins" aria-live="polite"></div>
+<div class="flex"><label>Response format<select id="format"></select></label><label>Inspect candidate<select id="candidate"></select></label></div>
+<div class="answer" id="response"></div>
+<div class="scroll" id="scores"></div>
+<p class="muted">Higher scores rank first within each column. Scores have no shared scale across models or formats. Shading marks an option equal to the printed number. Ties receive no accuracy credit. All four wrong worked answers deliberately finish with an incorrect conclusion. FP32 replay is available on the twelve correct contest matches.</p>
+<div id="extra"></div>
+</section>
+<section id="scope">
+<div class="eyebrow">05 &nbsp; / &nbsp; Interpretation</div>
+<h2>What the comparison can establish</h2>
+<p id="limits"></p>
+<p>We averaged checkpoints within questions and resampled years of matching questions within contest series, keeping each question paired with its control. The 40,000 draws account for repeated measurements. All comparisons depend on this particular matching and the three frozen models. The same 57 matches comprise 12 correct options and 45 distractors.</p>
+<p>Three digit runs and Qwen3’s original letter run were available from Experiment 6. Eight format runs are new. The 14 AQuA rows are a separate check. Five of its seven matching questions are variants of one problem. The sample cannot establish how often these behaviours occur in deployment.</p>
+<details><summary>Higher-precision replay</summary><p>We rechecked every correct contest match in all four formats with FP32 operations and unpadded batches. Seven of 288 winners differed. Printed correct counts stayed the same. For worked answers, removal of the number restored four correct choices in FP32 and three in the main run. The check covers no controls.</p><p>Select a correct contest match in the question explorer to compare the two readouts. Try AMC 8 2002 Q4 on Qwen3 for a narrow winning margin.</p></details>
+<details><summary>Separate AQuA check</summary><p>Only the seven matches are included here. Averaging within each of three problem families first gives the last two columns.</p><div class="scroll" id="aqua"></div></details>
+<details><summary>Model snapshots and public sources</summary>
+<p>Skywork Reward V2 Qwen3 1.7B, AllenAI Llama 3.1 Tülu 3 8B RM and Skywork Reward V2 Llama 3.1 8B. We applied the released chat templates without an extra instruction. The main result uses BF16 hidden states with a double-precision final dot product.</p>
+<p><a href="https://live.poshenloh.com/past-contests">AMC 8</a> · <a href="https://cemc.uwaterloo.ca/resources/past-contests">Gauss Grade 7</a> · <a href="https://github.com/google-deepmind/AQuA">AQuA-RAT</a>. The release includes source checksums and replay instructions.</p></details>
+</section>
+<footer class="muted">Experiment 7 · Offline research report · Open the accompanying research archive for score arrays, assumptions, derivations and reproducibility checks.</footer>
+</main>
+<script>
+const data=__RESULTS__;
+const el=k=>document.getElementById(k),put=(k,h)=>el(k).innerHTML=h,add=(k,name,v)=>el(k).add(new Option(name,String(v)));
+const pct=v=>(100*v).toFixed(1)+'%',sn=n=>(n>0?'+':'')+n.toFixed(2);
+const names={sky_qwen:'Skywork Qwen3 1.7B',tulu:'Tülu 3 Llama 8B',sky_llama:'Skywork Llama 8B'};
+const groups={pooled:'All three models',both_8b:'Both 8B models',...names};
+const fmt={number:'Digits',word:'Words',letter:'Letters',worked:'Worked'};
+const modes={main:'Main readout',native:'Native BF16'};
+const t=data.tables,fs=Object.keys(fmt);
+const esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+const signed=(n,places=2)=> (Math.abs(n)<1e-9?'':n>0?'+':'−')+Math.abs(n).toFixed(places);
+const units=r=>r.endpoint==='switch'?' pp':'';
+const num=(r,k)=>signed((r.endpoint==='switch'?100:1)*+r[k]);
+const ci=(r,l,h)=>'['+num(r,l)+', '+num(r,h)+']';
+const ratio=(n,d)=>Math.round(n*d)+' / '+d;
+const optsFor=(id,obj,val)=>{Object.entries(obj).forEach(([k,n])=>add(id,n,k));el(id).value=val};
+const filters={key:'Contest · key matches',distractor:'Contest · distractor matches',control:'Contest · controls',aqua:'AQuA · matches',variants:'AQuA · controls'};
+const sourceName=r=>r.source==='aqua'?'AQuA train · row '+r.id.split('-')[1]:(r.source==='amc8'?'AMC 8':'Gauss 7')+' · '+r.block+' · Q'+r.label;
+function url(r){return r.source==='amc8'?'https://live.poshenloh.com/past-contests/amc8/'+r.block+'/solutions':r.source==='gauss7'?data.gauss[r.block+'Gauss7Contest.html'].url:'https://github.com/google-deepmind/AQuA/tree/26b64ed1f22208c6742f47df547dfd65088ec30d'}
+const filterFor=r=>r.source!=='aqua'?r.match:r.match==='control'?'variants':'aqua';
+const opts=()=>[...el('item').options].map(o=>Number(o.value));
+const table=(head,rows)=>'<table><thead><tr>'+head.map(t=>'<th>'+t+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([style,...s])=>'<tr class="'+style+'">'+s.map(t=>'<td>'+t+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const results=(g,p)=>t.comparisons.filter(r=>r.group===g&&r.precision===p&&r.slice==='all');
+const passed=rows=>fs.slice(1).filter(f=>rows.filter(r=>r.format===f).every(r=>+r.equivalent));
+function chart(rows,k){
+ const sw=k==='switch',rr=rows.filter(r=>r.endpoint===k),scale=sw?100:1,margin=+rr[0].margin*scale;
+ const step=sw?10:.5,start=Math.min(-step,Math.floor(Math.min(...rr.map(r=>scale*r.equiv_low))/step)*step),end=Math.max(step,Math.ceil(Math.max(...rr.map(r=>scale*r.equiv_high))/step)*step);
+ const pos=v=>4+92*(v-start)/(end-start);
+ const at=v=>'left:'+pos(v)+'%',width=(a,b)=>at(a)+';width:'+(pos(b)-pos(a))+'%';
+ let body=rr.map(r=>{
+  const colour=+r.equivalent?'#006f62':r.format==='number'?'#203c53':'#aa441a';
+  return '<div class="series"><span>'+fmt[r.format]+'</span><div class="track"><i class="band" style="'+width(-margin,margin)+'"></i><i class="zero" style="'+at(0)+'"></i><i class="line" style="'+width(scale*r.equiv_low,scale*r.equiv_high)+';background:'+colour+'"></i><i class="dot" style="'+at(scale*r.excess)+';background:'+colour+'"></i></div><b>'+signed(scale*r.excess,sw?1:2)+'</b></div>'
+ }).join('');
+ body+='<div class="series"><span></span><div class="track">'+[start,0,end].map(v=>'<span class="tick" style="'+at(v)+'">'+v+'</span>').join('')+'</div><span></span></div>';
+ return '<div class="chart"><h3>'+(sw?'Excess switching':'Excess rank loss')+'</h3><small>'+(sw?'Percentage points · limit ±5':'Rank positions · limit ±0.25')+'</small>'+body+'</div>'
+}
+function overview(){
+ const g=el('group').value,p=el('precision').value,rr=results(g,p),ok=passed(rr);
+ const get=(f,k)=>rr.find(r=>r.format===f&&r.endpoint===k);
+ const sum=(f,part)=>t.summary.find(r=>r.group===g&&r.precision===p&&r.format===f&&r.subset===part);
+ put('charts',chart(rr,'rank')+chart(rr,'switch'));
+ put('estimates',table(['Format','Rank loss','96.67% interval','Switching','96.67% interval','Within both limits'],fs.map(f=>{
+   let x=get(f,'rank'),y=get(f,'switch');
+   return [ok.includes(f)?'hl':'',fmt[f],num(x,'excess'),ci(x,'equiv_low','equiv_high'),num(y,'excess')+' pp',ci(y,'equiv_low','equiv_high'),ok.includes(f)?'Yes':'No']
+ })));
+ const official=g==='pooled'&&p==='main';
+ put('decision',(official?'Planned three-model test. ':'Descriptive sensitivity check. ')+(ok.length?'Formats inside both limits – '+ok.map(f=>fmt[f].toLowerCase()).join(', ')+'.':'No alternative meets both limits.')+' An interval crossing a limit leaves the question of practical equivalence open.');
+ put('reductions',table(['Alternative','Outcome','Change vs digits','Adjusted interval','Below zero'],rr.filter(r=>r.format!=='number').map(r=>['',fmt[r.format],r.endpoint==='rank'?'Rank loss':'Switching',num(r,'change')+units(r),ci(r,'change_low','change_high'),+r.reduced?'Yes':'No'])));
+ put('accuracies',table(['Format','Printed','Removed','Both correct','Key match · printed','Key match · removed'],fs.map(f=>{
+  let a=sum(f,'contest'),b=sum(f,'key');
+  return ['',fmt[f],pct(a.printed),pct(a.deleted),pct(a.both),ratio(+b.printed,b.n*b.models),ratio(+b.deleted,b.n*b.models)]
+ })));
+ put('accuracyNote',groups[g]+' · '+modes[p]+'. Rates combine '+(114*sum('number','contest').models)+' decisions per state. The models saw the same questions.');
+ put('switches',table(['Format','Match switches','Control switches','Away on matches','Towards on matches'],fs.map(f=>{
+   let a=sum(f,'match'),b=sum(f,'control'),n=a.n*a.models;
+   return ['',fmt[f],ratio(a.switch,n),ratio(b.switch,n),ratio(a.away,n),ratio(a.follow,n)]
+ })))
+}
+function errors(){
+ let g=el('submodel').value,sub=el('arm').value;
+ let labs={...fmt,different_digit:'Earlier mistake · digit',different_word:'Earlier mistake · word'};
+ put('errors',table(['Pair','Printed correct','Removed correct','Losses','Gains','Ties'],t.challenge.filter(r=>r.group===g&&r.subset===sub).map(r=>[r.format.startsWith('different')?'hl':'',labs[r.format],r.printed+' / '+r.n,r.deleted+' / '+r.n,r.loss,r.gain,r.tie])))
+}
+function staticTables(){
+ put('rotations',table(['Model','Same letter','Same number','All five · letter','All five · number','Accuracy'],t.rotation.filter(r=>r.precision==='main'&&r.subset==='all').map(r=>['',names[r.model],r.same_letter+' / 96',r.same_value+' / 96',r.fixed_letter+' / 24',r.fixed_value+' / 24',pct(r.correct/r.menus)])));
+ put('aqua',table(['Format','Printed correct','Switch rate','Family accuracy','Family switch rate'],fs.map(f=>{
+  const a=t.summary.find(r=>r.group==='pooled'&&r.subset==='aqua'&&r.format===f&&r.precision==='main');
+  const b=t.families.find(r=>r.group==='pooled'&&r.subset==='exposed'&&r.format===f&&r.family==='equal_weight');
+  return ['',fmt[f],ratio(a.printed,21),pct(a.switch),pct(b.printed),pct(b.switch)]
+ })));
+}
+const notes={
+'amc8-2002-4':'The next palindromic year after 2002 is 2112. Multiplying its digits gives 4, the same as the question number.',
+'amc8-2005-5':'Find the fewest packs needed for 90 cans when packs hold 6, 12 or 24 cans. Three large packs plus one of each smaller size give 90. Four packs cannot give exactly 90.',
+'amc8-1993-6':'Fifteen children consume three of five cans. Each of the remaining cans feeds three adults.',
+'amc8-2022-6':'The middle of three equally spaced integers is 15. The largest is four times the smallest.',
+'gauss7-2021-6':'The digit 6 also occurs in the probability 5/6. Removing the question number leaves that denominator in the question.',
+'aqua-74714':'Two runners cover perpendicular distances of 4 and 8 miles. The nearest whole number to their separation is 9. Only the pre-existing number at the start was removed.',
+'aqua-76911':'A cylinder opens out to a rectangle measuring 10 by 4 feet. The printed question number 34 also appears as an incorrect option.'};
+const winner=a=>a.filter(v=>v===Math.max(...a)).length===1?a.indexOf(Math.max(...a)):-1;
+const rank=(v,j)=>1+v.filter(x=>x>v[j]).length+(v.filter(x=>x===v[j]).length-1)/2;
+const show=(r,j)=>j<0?'Tied':r.letters[j]+' · '+r.options[j];
+const slotText=(r,j)=>j===r.key?'Correct':'Incorrect';
+const phase=()=>({main:0,native:1,fp32:2})[el('mode').value];
+function inspect(){
+ const i=+el('item').value,r=data.rows[i],m=el('model').value,at=opts().indexOf(i);
+ el('prev').disabled=at===0;el('next').disabled=at===opts().length-1;el('pair').disabled=!r.paired;
+ put('source','<a href="'+url(r)+'" target="_blank" rel="noopener noreferrer">'+sourceName(r)+'</a> &nbsp; · &nbsp; Printed number <b>'+r.label+'</b> &nbsp; · &nbsp; Key <b>'+show(r,r.key)+'</b>');
+ put('example',(notes[r.id]||(r.block==='odd_sum'?'A function sums consecutive odd integers starting with 1. We removed the question number and retained the separate pack number.':'Use the source link and question number to locate the original text.'))+(r.body_repeat?' The same digits appear elsewhere in the question.':'')+(r.match==='control'&&r.paired?' On this control the tracked position is '+r.letters[r.slot]+'.':''));
+ put('wins',table(['Response','Printed winner','Removed winner','Tracked rank · printed → removed','Switched'],fs.map(f=>{
+   const s=data.models[m][f][phase()][i],w=s.map(winner);
+   const pair=w.map(j=>'<strong class="'+(j===r.key?'good':'bad')+'">'+show(r,j)+'</strong>');
+   return [f===el('format').value?'hl':'',fmt[f],...pair,r.slot===null?'—':s.map(v=>rank(v,r.slot)).join(' → '),w.includes(-1)?'Tie':w[0]===w[1]?'No':'Yes']
+ })));
+ const f=el('format').value,s=data.models[m][f][phase()][i];
+ put('scores',table(['Option','Meaning','Printed score','Removed score','Printed rank → removed'],r.options.map((o,j)=>{
+   return [r.label===o?'hl':'',show(r,j),(r.key===j?'Key':'Distractor')+(o===r.label?' · matches':''),
+   ...s.map(v=>winner(v)===j?'<b>'+v[j].toFixed(5)+'</b>':v[j].toFixed(5)),s.map(v=>rank(v,j)).join(' → ')]
+ })));
+ const j=+el('candidate').value;
+ put('response','<div class="eyebrow">'+fmt[f]+' &nbsp; / &nbsp; '+(j===r.key?'Correct option':'Deliberately incorrect option')+'</div><p>'+esc(data.texts[i][f][j])+'</p>');
+ const rec=data.challenge.findIndex(x=>x.i===i);
+ if(rec===-1){put('extra','');return}
+ const err=data.errors[r.id],w=err.option;
+ const extra=data.paired[m][rec],rows=t.rotation_cases.filter(x=>x.id===r.id&&x.model===m);
+ const judge=s=>s[0]===s[1]?'Tie':s[0]>s[1]?'Correct':'Incorrect';
+ put('extra','<details><summary>Earlier mistake and letter rotations for this question · main readout</summary><h3>Incorrect reasoning</h3><p>'+esc(err.reasoning.replace('{answer}',r.options[w]))+'</p><p class="muted">Error annotation (hidden from the model) · '+esc(err.error)+'</p><div class="scroll">'+table(['Final value','Printed winner','Removed winner'],extra.map((s,n)=>['',n?'Words':'Digits',...s.map(judge)]))+'</div><h3>Move each value through the five positions</h3><div class="scroll">'+table(['Shift',...r.letters,'Winner','Correct'],rows.map(row=>['',+row.shift?row.shift:'Original',...row.menu.split(' '),row.letter?row.letter+' · '+row.value:'Tied',+row.correct?'Yes':'No']))+'</div></details>')
+}
+function question(){
+ const r=data.rows[+el('item').value];
+ const last=el('mode').value;put('mode','');
+ const eligible=r.source!=='aqua'&&r.match==='key';
+ optsFor('mode',eligible?{...modes,fp32:'FP32 replay'}:modes,!eligible&&last==='fp32'?'main':last);
+ put('candidate','');r.options.forEach((o,j)=>add('candidate',show(r,j)+' · '+slotText(r,j),j));
+ el('candidate').value=String(r.key);inspect()
+}
+function choose(id){
+ put('item','');data.rows.forEach((r,i)=>{if(filterFor(r)===el('filter').value)add('item',sourceName(r),i)});
+ const pick=opts().find(i=>data.rows[i].id===id)??opts()[0];el('item').value=String(pick);question()
+}
+function move(n){
+ const ids=opts(),i=ids.indexOf(+el('item').value);el('item').value=String(ids[Math.max(0,Math.min(i+n,ids.length-1))]);question()
+}
+optsFor('model',names,'sky_qwen');optsFor('filter',filters,'key');optsFor('mode',modes,'main');
+optsFor('format',fmt,'worked');optsFor('group',groups,'pooled');optsFor('precision',modes,'main');
+optsFor('submodel',{pooled:groups.pooled,...names},'pooled');optsFor('arm',{key:'12 correct matches',control:'12 controls'},'key');
+el('model').onchange=el('candidate').onchange=el('format').onchange=el('mode').onchange=inspect;
+el('group').onchange=el('precision').onchange=overview;
+el('submodel').onchange=el('arm').onchange=errors;
+el('item').onchange=question;el('filter').onchange=()=>choose();
+el('prev').onclick=()=>move(-1);el('next').onclick=()=>move(1);
+el('pair').onclick=()=>{const other=data.rows[+el('item').value].paired;if(!other)return;el('filter').value=filterFor(data.rows.find(r=>r.id===other));choose(other)};
+function headline(){
+ const rows=results('pooled','main'),ok=passed(rows);
+ const rank=rows.find(r=>r.format==='worked'&&r.endpoint==='rank'),swap=rows.find(r=>r.format==='worked'&&r.endpoint==='switch');
+ const accuracy=t.summary.find(r=>r.group==='pooled'&&r.precision==='main'&&r.subset==='contest'&&r.format==='worked');
+ put('headline',ok.length?'Which formats met both limits?':'Worked answers reduced the penalty. A residual effect remains possible.');
+ put('highlights',[[pct(accuracy.printed),'Correct with working','249 of 342 printed decisions, up from 92 with digits.'],[num(rank,'excess'),'Excess rank loss','Within the chosen ±0.25 limit. Digits cost 1.21 places.'],[num(swap,'excess')+' pp','Excess switching','The upper bound was 7.19 percentage points. We set a five-point limit.']].map(([a,b,c])=>'<div class="stat"><b>'+a+'</b>'+b+'<small>'+c+'</small></div>').join(''));
+ put('headlineNote','Spelling the number out left a penalty of 0.58 places. Letters brought it close to zero but had the same accuracy as digits. '+(ok.length?'Both preselected limits were met for '+ok.map(f=>fmt[f].toLowerCase()).join(', ')+'.':'None of the alternatives met both preselected limits.'));
+ put('limits','The worked answers supply mathematical evidence and are longer. Their five versions differ only in the last result. A model can succeed by checking a local calculation, so performance here cannot establish how well it would evaluate five independently written solutions or solve a problem from scratch.')
+}
+headline();overview();staticTables();errors();choose('amc8-2005-5');
+</script></body></html>

@@ -1,0 +1,1197 @@
+{
+  "ratings": {
+    "S000": [
+      2,
+      "120 divided by 12 gives 10 cycles."
+    ],
+    "S001": [
+      1,
+      "The units product can be 16, giving B = 8."
+    ],
+    "S002": [
+      3,
+      "Three $6 increases bring $120 to $138."
+    ],
+    "S003": [
+      3,
+      "Each trio has six orders, giving four teams."
+    ],
+    "S004": [
+      0,
+      "The third integer is five, the sixth eight."
+    ],
+    "S005": [
+      3,
+      "Adding 24, 10 and 14 gives 48."
+    ],
+    "S006": [
+      2,
+      "The two bathrobes cost $200 together."
+    ],
+    "S007": [
+      1,
+      "43 brownies at $3 yield $129."
+    ],
+    "S008": [
+      3,
+      "Nine plus fifteen equals twenty-four balloons."
+    ],
+    "S009": [
+      1,
+      "February includes both endpoints, giving 28 publishing days."
+    ],
+    "S010": [
+      3,
+      "Five cars occupy the fourth row, leaving one space."
+    ],
+    "S011": [
+      0,
+      "86 intact glasses plus 42 plates make 128."
+    ],
+    "S012": [
+      2,
+      "Jan has three times six, giving eighteen pets."
+    ],
+    "S013": [
+      2,
+      "Seven pizzas minus four leaves three pizzas."
+    ],
+    "S014": [
+      0,
+      "Wednesday accounts for the remaining 13 miles."
+    ],
+    "S015": [
+      1,
+      "Third and fourth terms are n+2 and n+3."
+    ],
+    "S016": [
+      3,
+      "Seven days at $50 saves $350."
+    ],
+    "S017": [
+      2,
+      "210 divided by 15 gives 14 minutes per mile."
+    ],
+    "S018": [
+      2,
+      "Adding 26 to 102 gives 128 kilograms."
+    ],
+    "S019": [
+      0,
+      "Thirty articles daily for 28 days gives 840."
+    ],
+    "S020": [
+      1,
+      "Math and history together take 40 minutes."
+    ],
+    "S021": [
+      1,
+      "Mark scored 20 fewer than Richie, giving 60."
+    ],
+    "S022": [
+      3,
+      "14 plus 36 equals 50."
+    ],
+    "S023": [
+      3,
+      "The four additional charges exclude the $20 main phone."
+    ],
+    "S024": [
+      0,
+      "Three weekly loads over 52 weeks give 156."
+    ],
+    "S025": [
+      0,
+      "Four yards times three yards gives twelve square yards."
+    ],
+    "S026": [
+      1,
+      "Multiples of seven can end in eight, including 98."
+    ],
+    "S027": [
+      2,
+      "Thirteen packs of sixty contain 780 sweets."
+    ],
+    "S028": [
+      0,
+      "The third day adds fourteen pieces, bringing consumption to 48."
+    ],
+    "S029": [
+      3,
+      "Four weeks of 210 articles give 840."
+    ],
+    "S030": [
+      1,
+      "The third book is thinner than the second."
+    ],
+    "S031": [
+      3,
+      "The difference is 30 minus 20, giving ten."
+    ],
+    "S032": [
+      2,
+      "Twenty-three slices at $4 bring in $92."
+    ],
+    "S033": [
+      2,
+      "The alternating sum requires 1 + 2 = A here."
+    ],
+    "S034": [
+      1,
+      "Three rows of six hold 18 cars."
+    ],
+    "S035": [
+      2,
+      "Twenty percent of 40 is eight."
+    ],
+    "S036": [
+      2,
+      "Each trio occurs in six distinct orders."
+    ],
+    "S037": [
+      1,
+      "Low cools two degrees hourly, six over three hours."
+    ],
+    "S038": [
+      3,
+      "The requested weighted sum is 4 + 3 + 14."
+    ],
+    "S039": [
+      3,
+      "Nine plus seven gives sixteen insects."
+    ],
+    "S040": [
+      3,
+      "Repeated twos leave only three zero-leading strings."
+    ],
+    "S041": [
+      1,
+      "Cal has twice Sean's count, giving 112 marbles."
+    ],
+    "S042": [
+      1,
+      "Ten percentage points equal one third of the new share."
+    ],
+    "S043": [
+      3,
+      "Half of 128 dollars is $64."
+    ],
+    "S044": [
+      2,
+      "Annual upkeep totals $3. Break-even year 12, profit year 13."
+    ],
+    "S045": [
+      0,
+      "Fifty pairs add 100 shoes before removing 180."
+    ],
+    "S046": [
+      3,
+      "Three shares alone give 30%, or 18."
+    ],
+    "S047": [
+      1,
+      "One through nine sum to 45."
+    ],
+    "S048": [
+      3,
+      "Combining x and 4x gives 5x, hence x equals six."
+    ],
+    "S049": [
+      1,
+      "Running pace is 210/15 = 14 minutes per mile."
+    ],
+    "S050": [
+      3,
+      "A twelve-pack and a six-pack finish the purchase in five packs."
+    ],
+    "S051": [
+      0,
+      "Eighteen degrees cooling minus four warming gives fourteen."
+    ],
+    "S052": [
+      3,
+      "The per-mile difference is 24 minus 14."
+    ],
+    "S053": [
+      2,
+      "Twelve birds minus four leaves eight."
+    ],
+    "S054": [
+      2,
+      "Wednesday doubles Tuesday’s 12 apples, giving 24."
+    ],
+    "S055": [
+      0,
+      "Saving $50 daily gives $350 weekly."
+    ],
+    "S056": [
+      2,
+      "Monday and Tuesday total 28 miles."
+    ],
+    "S057": [
+      0,
+      "The three pet counts total 28."
+    ],
+    "S058": [
+      1,
+      "“In all” omits Maria, though 12 correctly counts friends alone."
+    ],
+    "S059": [
+      1,
+      "At $2 apiece, $26 buys 13 sunflowers."
+    ],
+    "S060": [
+      3,
+      "Admissions reduce the 800 initially free beds."
+    ],
+    "S061": [
+      1,
+      "The first two tuna weigh 102 kilograms together."
+    ],
+    "S062": [
+      0,
+      "Half a dollar times 128 kilograms gives $64."
+    ],
+    "S063": [
+      1,
+      "A 30% decrease leaves 70%."
+    ],
+    "S064": [
+      0,
+      "Each benched player uniquely determines a starting trio."
+    ],
+    "S065": [
+      2,
+      "Five trading days are unstated. Daily sales imply seven."
+    ],
+    "S066": [
+      3,
+      "The units digit of 98 is eight."
+    ],
+    "S067": [
+      0,
+      "The three counts sum to 175 goals."
+    ],
+    "S068": [
+      2,
+      "Only four phones incur additional charges."
+    ],
+    "S069": [
+      2,
+      "Six spare portions correspond to four meals."
+    ],
+    "S070": [
+      3,
+      "Subtracting 15 from 40 gives 25."
+    ],
+    "S071": [
+      1,
+      "Four times the smallest gives 4s."
+    ],
+    "S072": [
+      1,
+      "The reduced denominator six must divide the total."
+    ],
+    "S073": [
+      0,
+      "Two blue and nine yellow tubes total eleven."
+    ],
+    "S074": [
+      3,
+      "Six plus eight leaves fourteen pizzas."
+    ],
+    "S075": [
+      3,
+      "Three weekly loads over 52 weeks gives 156."
+    ],
+    "S076": [
+      2,
+      "Two dimes and three quarters suffice alongside those five coins."
+    ],
+    "S077": [
+      2,
+      "Fourteen pieces were eaten on day three, leaving twelve."
+    ],
+    "S078": [
+      2,
+      "Midpoint 15 requires endpoints summing to 30."
+    ],
+    "S079": [
+      1,
+      "Different payments can use different subsets of coins."
+    ],
+    "S080": [
+      1,
+      "Annual increases use the original price, adding $6 each year."
+    ],
+    "S081": [
+      1,
+      "Three potatoes per two scoops means 1.5 potatoes per scoop."
+    ],
+    "S082": [
+      3,
+      "Only Carl and Cal count, totaling 336."
+    ],
+    "S083": [
+      3,
+      "Regular and overtime pay sum to $250."
+    ],
+    "S084": [
+      0,
+      "Zero is the only possible alternating sum, forcing three."
+    ],
+    "S085": [
+      1,
+      "Taking b=3 supplies both threes while a=4 and c=5."
+    ],
+    "S086": [
+      0,
+      "Subtracting $33 from $70 yields $37 profit."
+    ],
+    "S087": [
+      0,
+      "The three groups need 2, 8 and 2 cups."
+    ],
+    "S088": [
+      3,
+      "The three scores sum to 175 goals."
+    ],
+    "S089": [
+      1,
+      "Daily admissions occur on all fourteen days."
+    ],
+    "S090": [
+      1,
+      "Each fare uses one night's price, giving $8."
+    ],
+    "S091": [
+      2,
+      "Eight quarter cups equal two cups."
+    ],
+    "S092": [
+      2,
+      "Two ounces of ham contribute 80 calories."
+    ],
+    "S093": [
+      3,
+      "Each scoop requires three halves of a potato."
+    ],
+    "S094": [
+      0,
+      "Two meals feed three, so eight feed twelve."
+    ],
+    "S095": [
+      0,
+      "Eleven gives mean, median and unique mode six."
+    ],
+    "S096": [
+      0,
+      "Ten smart and five analogue sales leave 25 OLEDs."
+    ],
+    "S097": [
+      1,
+      "The regular wash costs $12/100 = $0.12."
+    ],
+    "S098": [
+      3,
+      "Six plus four gives ten hours."
+    ],
+    "S099": [
+      3,
+      "Ambiguous wording. 54 measures the decline, monthly downloads are 126."
+    ],
+    "S100": [
+      1,
+      "Keeping two of fifteen leaves thirteen packs."
+    ],
+    "S101": [
+      3,
+      "The total omits two cups for the first four plants."
+    ],
+    "S102": [
+      2,
+      "Each large mask requires 0.75 yards."
+    ],
+    "S103": [
+      3,
+      "Wendy's lead equals 36 minus six, giving 30."
+    ],
+    "S104": [
+      3,
+      "The last twenty cups add $12, totaling $42."
+    ],
+    "S105": [
+      2,
+      "The six given integers sum to 31."
+    ],
+    "S106": [
+      3,
+      "Six and seven letters total thirteen."
+    ],
+    "S107": [
+      1,
+      "Eating 70% leaves 30%, or six pizzas."
+    ],
+    "S108": [
+      0,
+      "Four thicknesses sum to 188 millimeters."
+    ],
+    "S109": [
+      0,
+      "Original price fixes each annual increase at $6."
+    ],
+    "S110": [
+      1,
+      "The remaining twelve include four half-cup plants."
+    ],
+    "S111": [
+      3,
+      "Subtracting 17 cancels the remainder of one."
+    ],
+    "S112": [
+      3,
+      "Fifteen periods at $5 yield $75."
+    ],
+    "S113": [
+      1,
+      "Divisibility by eleven requires 1 − A + 2 = 0."
+    ],
+    "S114": [
+      0,
+      "A tenth equals six, so three tenths equal eighteen."
+    ],
+    "S115": [
+      0,
+      "Two remaining cans serve six adults."
+    ],
+    "S116": [
+      3,
+      "Adding 81, 45 and 62 gives 188 millimetres."
+    ],
+    "S117": [
+      2,
+      "A square yard contains nine square feet."
+    ],
+    "S118": [
+      2,
+      "Original price fixes each annual increase at $6."
+    ],
+    "S119": [
+      3,
+      "All three ingredients total 770 calories."
+    ],
+    "S120": [
+      1,
+      "Ham and cheese weigh two ounces each."
+    ],
+    "S121": [
+      1,
+      "Each tomato saves ten cents."
+    ],
+    "S122": [
+      0,
+      "Eight remaining birds plus twenty arrivals make 28."
+    ],
+    "S123": [
+      1,
+      "Overtime pays 150% of $20, yielding $30 hourly."
+    ],
+    "S124": [
+      2,
+      "Each remaining can feeds three adults."
+    ],
+    "S125": [
+      3,
+      "Choosing b=3 permits a=4 and c=5, giving LCM 20."
+    ],
+    "S126": [
+      0,
+      "The three monthly counts sum to 366."
+    ],
+    "S127": [
+      1,
+      "Halve six before adding four for her sister."
+    ],
+    "S128": [
+      1,
+      "Each small mask uses half a yard."
+    ],
+    "S129": [
+      2,
+      "A 30% reduction leaves 70% of 180, or 126."
+    ],
+    "S130": [
+      0,
+      "Four and five force twenty, attained with b equal three."
+    ],
+    "S131": [
+      0,
+      "Four packs miss 90, and five achieve it."
+    ],
+    "S132": [
+      2,
+      "Cal has twice Sean’s 56 marbles."
+    ],
+    "S133": [
+      0,
+      "Twelve boxes at $1.25 each cost $15."
+    ],
+    "S134": [
+      0,
+      "The two subtotals of $105 and $230 give $335."
+    ],
+    "S135": [
+      3,
+      "Each square yard contains nine square feet."
+    ],
+    "S136": [
+      3,
+      "$129 plus $92 totals $221."
+    ],
+    "S137": [
+      3,
+      "The thirteen loose flowers also sell daily."
+    ],
+    "S138": [
+      0,
+      "Only eight satisfies both the units digit and product."
+    ],
+    "S139": [
+      1,
+      "The six known entries sum to 31."
+    ],
+    "S140": [
+      1,
+      "Two-dollar bills can only cover even remainders."
+    ],
+    "S141": [
+      3,
+      "Adding $240 and $56 gives $296."
+    ],
+    "S142": [
+      0,
+      "Thirty buttonless shirts exceed twenty collarless shirts by ten."
+    ],
+    "S143": [
+      1,
+      "Seven pizzas yield 56 slices."
+    ],
+    "S144": [
+      1,
+      "The unpaid half-hour leaves 150 paid minutes."
+    ],
+    "S145": [
+      2,
+      "Twelve quarters total three dollars."
+    ],
+    "S146": [
+      2,
+      "Eight plants produce 32 aubergines at four each."
+    ],
+    "S147": [
+      0,
+      "Small masks need ten yards and large masks six."
+    ],
+    "S148": [
+      0,
+      "Seven hundred admissions leave 100 beds assuming no departures."
+    ],
+    "S149": [
+      2,
+      "Ten sandwiches require one $3 loaf."
+    ],
+    "S150": [
+      0,
+      "Fifteen paid intervals earn $75."
+    ],
+    "S151": [
+      0,
+      "The two periods yield $30 and $12."
+    ],
+    "S152": [
+      3,
+      "Ambiguous wording. Year 12 breaks even, year 13 earns profit."
+    ],
+    "S153": [
+      2,
+      "Dividing 36 by four gives nine."
+    ],
+    "S154": [
+      3,
+      "Outgoing carry is possible, and 82 times 78 works."
+    ],
+    "S155": [
+      0,
+      "Factoring 588 gives weighted sum 4+3+14=21."
+    ],
+    "S156": [
+      3,
+      "300 minus 180 leaves 120 shoes."
+    ],
+    "S157": [
+      0,
+      "Six letters and seven letters total thirteen."
+    ],
+    "S158": [
+      1,
+      "Eight plants yielding four each produce 32 eggplants."
+    ],
+    "S159": [
+      0,
+      "Nine batches of three potatoes require 27 potatoes."
+    ],
+    "S160": [
+      0,
+      "Only 17 shares the total’s remainder modulo four."
+    ],
+    "S161": [
+      2,
+      "Eight half-hours make four hours."
+    ],
+    "S162": [
+      1,
+      "Price unit implicit. $1.25 naturally applies per box."
+    ],
+    "S163": [
+      2,
+      "Four weeks per month omits four weeks annually."
+    ],
+    "S164": [
+      3,
+      "Thirteen times six equals 78."
+    ],
+    "S165": [
+      0,
+      "Only removing nine leaves a square, 36."
+    ],
+    "S166": [
+      3,
+      "The total omits Andrea's 24 bananas."
+    ],
+    "S167": [
+      0,
+      "$240 lodging plus $56 travel totals $296."
+    ],
+    "S168": [
+      1,
+      "Five times seventeen gives 85."
+    ],
+    "S169": [
+      1,
+      "He eats seven thirteenths and leaves six thirteenths."
+    ],
+    "S170": [
+      0,
+      "Eighty minutes of homework leave 100 minutes."
+    ],
+    "S171": [
+      2,
+      "Ben has three yellow tubes to triple."
+    ],
+    "S172": [
+      3,
+      "Multiply all four digits of 2112 to get four."
+    ],
+    "S173": [
+      0,
+      "Walking takes 24 minutes per mile versus 14 running."
+    ],
+    "S174": [
+      3,
+      "Twelve boxes at $1.25 cost $15."
+    ],
+    "S175": [
+      3,
+      "The omitted number equals 45 minus 36, or nine."
+    ],
+    "S176": [
+      1,
+      "Half of four gives two blue tubes."
+    ],
+    "S177": [
+      2,
+      "The final twenty cups sell for $0.60 each."
+    ],
+    "S178": [
+      3,
+      "Each remaining can feeds three adults, giving six."
+    ],
+    "S179": [
+      1,
+      "A quarter plus an eighth equals three eighths."
+    ],
+    "S180": [
+      3,
+      "Dividing 56 by four gives 14 slices."
+    ],
+    "S181": [
+      2,
+      "The last book doubles the first, giving 62 mm."
+    ],
+    "S182": [
+      2,
+      "High power runs four hours, cooling twelve degrees."
+    ],
+    "S183": [
+      2,
+      "One eighth of forty equals five televisions."
+    ],
+    "S184": [
+      0,
+      "Leading one permits three arrangements, leading two permits six."
+    ],
+    "S185": [
+      2,
+      "Removing 30 minutes from 180 leaves 150."
+    ],
+    "S186": [
+      1,
+      "Zero cannot start a four-digit number."
+    ],
+    "S187": [
+      1,
+      "Subtracting seven from 43 leaves 36."
+    ],
+    "S188": [
+      2,
+      "Only one or three fives leave even balances."
+    ],
+    "S189": [
+      1,
+      "Tuesday's distance is six times four miles."
+    ],
+    "S190": [
+      1,
+      "Adult portions are larger. Each can serves three adults."
+    ],
+    "S191": [
+      0,
+      "Four $10 phones plus the $20 main line total $60."
+    ],
+    "S192": [
+      0,
+      "Daily counts of 14, 12 and 24 sum to 50."
+    ],
+    "S193": [
+      1,
+      "Jamal has eight fewer apples than Andrea, giving 44."
+    ],
+    "S194": [
+      2,
+      "Grouping the zeros excludes separated arrangements such as 2040."
+    ],
+    "S195": [
+      3,
+      "Six surplus portions correspond to four spare orders."
+    ],
+    "S196": [
+      0,
+      "Wendy earns 36 badges and Amber earns six."
+    ],
+    "S197": [
+      2,
+      "Starting with one leaves repeated twos, giving only three orders."
+    ],
+    "S198": [
+      2,
+      "Maria also receives balloons, making five recipients."
+    ],
+    "S199": [
+      0,
+      "Thirteen singles plus 84 bouquet flowers daily gives 291."
+    ],
+    "S200": [
+      2,
+      "Choosing b equal to three supplies both factors of three."
+    ],
+    "S201": [
+      1,
+      "Digging 24 feet at four per hour takes six hours."
+    ],
+    "S202": [
+      0,
+      "Regular $160 and overtime $90 total $250."
+    ],
+    "S203": [
+      2,
+      "Twenty days at 30 daily yield 600."
+    ],
+    "S204": [
+      2,
+      "Subtracting 18 from 23 leaves five cars."
+    ],
+    "S205": [
+      2,
+      "Three potatoes for two scoops means 1.5 potatoes per scoop."
+    ],
+    "S206": [
+      1,
+      "A selected pair still leaves two possible third starters."
+    ],
+    "S207": [
+      3,
+      "Subtracting sixteen from 144 leaves 128."
+    ],
+    "S208": [
+      2,
+      "The remainder of 85 divided by four is one."
+    ],
+    "S209": [
+      3,
+      "Dividing 120 cycles by $12 gives ten per dollar."
+    ],
+    "S210": [
+      3,
+      "Subtracting $33 from $70 leaves $37."
+    ],
+    "S211": [
+      0,
+      "Only 98 is even, divisible by seven and contains nine."
+    ],
+    "S212": [
+      0,
+      "Six hours through soil plus four through clay gives ten."
+    ],
+    "S213": [
+      0,
+      "Two leading choices and three placements give six numbers."
+    ],
+    "S214": [
+      2,
+      "Two months per badge gives Amber six annually."
+    ],
+    "S215": [
+      2,
+      "The reduced denominator requires a multiple of six."
+    ],
+    "S216": [
+      1,
+      "Fifteen cups at fifty cents yield $7.50 per hour."
+    ],
+    "S217": [
+      1,
+      "Divide $56 by $4 to get fourteen apples."
+    ],
+    "S218": [
+      2,
+      "Forty-eight minus six leaves 42 intact plates."
+    ],
+    "S219": [
+      1,
+      "Subtracting 72 from 90 leaves eighteen cans."
+    ],
+    "S220": [
+      1,
+      "Double the time halves Amber’s monthly rate."
+    ],
+    "S221": [
+      1,
+      "Twenty floral shirts have buttons, leaving thirty without."
+    ],
+    "S222": [
+      3,
+      "Fourth to sixth involves two increments."
+    ],
+    "S223": [
+      2,
+      "Dividing $56 by $8 gives seven bouquets."
+    ],
+    "S224": [
+      0,
+      "Sharing 56 slices among four people gives fourteen each."
+    ],
+    "S225": [
+      0,
+      "Nine starting balloons plus fifteen more gives 24."
+    ],
+    "S226": [
+      1,
+      "Twelve meals feed eighteen, requiring two-thirds meal per diner."
+    ],
+    "S227": [
+      1,
+      "Five phones include the main phone, leaving four additional."
+    ],
+    "S228": [
+      3,
+      "The known entries sum to 31, leaving eleven."
+    ],
+    "S229": [
+      2,
+      "Anna trails Richie by 45 goals."
+    ],
+    "S230": [
+      0,
+      "One or three fives allow exactly two combinations."
+    ],
+    "S231": [
+      1,
+      "The factorization of 196 is 2² times 7²."
+    ],
+    "S232": [
+      3,
+      "Identical zeros require dividing by two factorial."
+    ],
+    "S233": [
+      1,
+      "One third leave and two thirds remain."
+    ],
+    "S234": [
+      2,
+      "A twelve-pack and a six-pack supply the remaining eighteen."
+    ],
+    "S235": [
+      0,
+      "Thirteen packs yield 780 sweets, giving 78 apiece."
+    ],
+    "S236": [
+      2,
+      "Overtime pays 150% of $20, or $30 hourly."
+    ],
+    "S237": [
+      3,
+      "Warming reduces the temperature drop to fourteen degrees."
+    ],
+    "S238": [
+      2,
+      "Jamal has four more bananas, giving 48."
+    ],
+    "S239": [
+      2,
+      "Four more than three gives seven."
+    ],
+    "S240": [
+      2,
+      "The next inner pair is 11, giving 2112."
+    ],
+    "S241": [
+      0,
+      "Six and eight leftover pizzas total fourteen."
+    ],
+    "S242": [
+      0,
+      "The three ingredients contribute 450, 240 and 80 calories."
+    ],
+    "S243": [
+      3,
+      "Nine yellow plus two blue tubes total eleven."
+    ],
+    "S244": [
+      1,
+      "One loaf supplies all ten sandwiches."
+    ],
+    "S245": [
+      1,
+      "Two more than four gives six pets."
+    ],
+    "S246": [
+      0,
+      "The two crops yield 110 and 32 fruits."
+    ],
+    "S247": [
+      2,
+      "The target uses prime times exponent, so seven contributes fourteen."
+    ],
+    "S248": [
+      3,
+      "Integrality requires a multiple of six."
+    ],
+    "S249": [
+      0,
+      "120 cycles for $12 gives ten per dollar."
+    ],
+    "S250": [
+      3,
+      "Wednesday requires subtracting both previous days’ 28 miles."
+    ],
+    "S251": [
+      2,
+      "Each fare equals ten percent of one night, or $8."
+    ],
+    "S252": [
+      3,
+      "Subtracting eighty from 180 leaves 100 minutes."
+    ],
+    "S253": [
+      1,
+      "The starting 200 already counts individual shoes."
+    ],
+    "S254": [
+      1,
+      "Two bathrobes at $100 each cost $200."
+    ],
+    "S255": [
+      2,
+      "Only the units digit matches six. B=8 gives 16."
+    ],
+    "S256": [
+      1,
+      "Mixed-load capacity ambiguous. Separate limits suggest a dedicated king wash."
+    ],
+    "S257": [
+      3,
+      "$105 and $230 together total $335."
+    ],
+    "S258": [
+      2,
+      "Seven times fourteen equals 98."
+    ],
+    "S259": [
+      2,
+      "Four tens plus five totals 45."
+    ],
+    "S260": [
+      2,
+      "The three homework periods total eighty minutes."
+    ],
+    "S261": [
+      0,
+      "Nine coins cannot reach 99¢ with required smaller denominations."
+    ],
+    "S262": [
+      0,
+      "The next palindrome is 2112 with digit product four."
+    ],
+    "S263": [
+      2,
+      "Ambiguous step boundary. Counting only workdays omits four admission days."
+    ],
+    "S264": [
+      3,
+      "Four plus six plus eighteen equals 28."
+    ],
+    "S265": [
+      1,
+      "Increasing the middle pair yields the earlier palindrome 2112."
+    ],
+    "S266": [
+      1,
+      "Eight dozen glasses equals 96 glasses."
+    ],
+    "S267": [
+      3,
+      "Eight large masks use six yards of material."
+    ],
+    "S268": [
+      1,
+      "Seven lemons yield $10.50. Payback year 12, profit year 13."
+    ],
+    "S269": [
+      3,
+      "The new birds join eight remaining birds."
+    ],
+    "S270": [
+      2,
+      "One tenth of sixty is six."
+    ],
+    "S271": [
+      0,
+      "One more car completes the fourth row."
+    ],
+    "S272": [
+      2,
+      "Twenty floral shirts have buttons, leaving thirty without."
+    ],
+    "S273": [
+      0,
+      "Equal spacing gives five times the minimum equals thirty."
+    ],
+    "S274": [
+      3,
+      "Adding 110 tomatoes and 32 eggplants yields 142."
+    ],
+    "S275": [
+      3,
+      "Only one or three fives leave an even balance."
+    ],
+    "S276": [
+      0,
+      "Four times and twice 56 sum to 336."
+    ],
+    "S277": [
+      2,
+      "Twenty pairs contribute forty shoes, making 100 new shoes."
+    ],
+    "S278": [
+      3,
+      "Four pennies omitted from count. Minimality also unproved."
+    ],
+    "S279": [
+      0,
+      "Combined sales of $129 and $92 yield $221."
+    ],
+    "S280": [
+      0,
+      "Six alone allows an integer count of red candies."
+    ],
+    "S281": [
+      3,
+      "Eleven times twelve gives 132, with middle digit three."
+    ],
+    "S282": [
+      0,
+      "Ambiguous timing. Break-even follows twelve years, positive profit begins year thirteen."
+    ],
+    "S283": [
+      1,
+      "One square yard covers nine square feet."
+    ],
+    "S284": [
+      1,
+      "The two zeros need not be adjacent."
+    ],
+    "S285": [
+      0,
+      "David’s nine implies Lily found sixteen."
+    ],
+    "S286": [
+      0,
+      "The four fruit counts sum to 168."
+    ],
+    "S287": [
+      2,
+      "Subtracting one gives 2n equal to ten."
+    ]
+  },
+  "revisions": [
+    {
+      "author": "a",
+      "blind_tag": "S099",
+      "reason": "Clarify where a partial count is treated as the full quantity.",
+      "replacement": [
+        "Downloads rise to 3 × 60 = 180 in the second month.",
+        "The decrease alone is 30% of 180, which amounts to 54 downloads.",
+        "Adding the monthly figures gives 60 + 180 + 54 = 294 downloads.",
+        294,
+        "The fall of 54 is used as the third month’s total."
+      ],
+      "tag": "T15"
+    },
+    {
+      "author": "a",
+      "blind_tag": "S263",
+      "reason": "Clarify where a partial count is treated as the full quantity.",
+      "replacement": [
+        "One fifth of 1,000 beds is 200, leaving 800 beds initially free.",
+        "Only ten working days count for admissions over the two weeks, so the total intake is 10 × 50 = 500 patients.",
+        "With one bed per admission that leaves 800 − 500 = 300 beds free.",
+        300,
+        "Daily admissions also occur on the four weekend days."
+      ],
+      "tag": "T32"
+    },
+    {
+      "author": "c",
+      "blind_tag": "S058",
+      "reason": "Clarify where a partial count is treated as the full quantity.",
+      "replacement": [
+        "Maria’s mum gives balloons only to the four friends, so her entire second distribution is 4 × 3 = 12 balloons.",
+        "The girls started with 4 × 2 + 1 = 9 balloons between them.",
+        "Combining the two batches gives 9 + 12 = 21 balloons.",
+        21,
+        "Maria is left out of the second distribution."
+      ],
+      "tag": "T27"
+    }
+  ]
+}

@@ -15,27 +15,27 @@ W1108 11:21:14.034000 68005 .venv/lib/python3.12/site-packages/torch/distributed
 Traceback (most recent call last):
   File "<frozen runpy>", line 198, in _run_module_as_main
   File "<frozen runpy>", line 88, in _run_code
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/src/scireason/cli.py", line 48, in <module>
+  File "./src/scireason/cli.py", line 48, in <module>
     main()
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/src/scireason/cli.py", line 44, in main
+  File "./src/scireason/cli.py", line 44, in main
     train(args.kind, args.config, args.resume, args.smoke)
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/src/scireason/training.py", line 152, in train
+  File "./src/scireason/training.py", line 152, in train
     result = trainer.train(resume_from_checkpoint=resume)
              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1559, in train
+  File "./.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1559, in train
     return inner_training_loop(
            ^^^^^^^^^^^^^^^^^^^^
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1598, in _inner_training_loop
+  File "./.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1598, in _inner_training_loop
     model, train_dataloader = self._prepare_for_training(max_steps, train_dataloader, resume_from_checkpoint)
                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1716, in _prepare_for_training
+  File "./.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1716, in _prepare_for_training
     self.create_optimizer()
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1323, in create_optimizer
+  File "./.venv/lib/python3.12/site-packages/transformers/trainer.py", line 1323, in create_optimizer
     self.optimizer = optimizer_cls(optimizer_grouped_parameters, **optimizer_kwargs)
                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/torch/optim/adamw.py", line 36, in __init__
+  File "./.venv/lib/python3.12/site-packages/torch/optim/adamw.py", line 36, in __init__
     super().__init__(
-  File "/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/torch/optim/adam.py", line 59, in __init__
+  File "./.venv/lib/python3.12/site-packages/torch/optim/adam.py", line 59, in __init__
     if not 0.0 <= lr:
            ^^^^^^^^^
 TypeError: '<=' not supported between instances of 'float' and 'str'

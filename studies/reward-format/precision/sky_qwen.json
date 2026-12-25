@@ -1,0 +1,19 @@
+{
+  "archive": "cfe92a4e7024b3b242d19bc23efdfb4a77aa7d09dadcc12f156b036509074790",
+  "design": "bb48a767aaf52f4642910e64c181b4976c8f7288e5a057aad20d70f46f6d46c3",
+  "engine": "4ff320861ec1bbcf77b56ded4051ca5224f31bf8d947b959584bc9f7e88f1d6b",
+  "formats": [
+    "word",
+    "letter",
+    "worked"
+  ],
+  "input_hashes": {
+    "letter": "13e14d2c879cdfc6163b1b7dd501c5f5509c9f65d3b28e095efcafcedbb28f3b",
+    "word": "0c9db6ed792c2068775160e634a4cd4c57aff384cf623a9820fd87d748b3f579",
+    "worked": "c9d525fa5f6fcc7eb4f181c7c3bd5551b4cc7c4808227e50bc134e9522adf228"
+  },
+  "model": "sky_qwen",
+  "script": "c40a60500dcb250d4ad5a8c4efba5c9cb8b7daa698d62f985acf0f82e54c71c3",
+  "seconds": 32.21,
+  "tokens": 42404
+}

@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When does a repeated number lose credit? · Experiment 3</title>
+<style>
+:root{--ink:#132e36;--dim:#51646b;--green:#006960;--orange:#af481c;--rule:#d8dfdc;--pale:#eef5f1;--paper:#fff;--back:#f4f5f1}
+*{box-sizing:border-box}body{margin:0;background:var(--back);color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1130px;padding:40px 24px 65px;margin:auto}p{margin:.6rem 0;max-width:88ch}h1,h2,h3{margin:0;line-height:1.1;letter-spacing:-.028em}h1{font:normal clamp(38px,5.7vw,70px)/1.04 Georgia,serif;max-width:880px;margin:15px 0;letter-spacing:-.039em}h2{font-size:clamp(23px,3vw,30px);margin:9px 0 15px}h3{font-size:18px;margin:24px 0 12px}
+header{padding:10px 0 25px}header p{max-width:84ch;font-size:18px}.kicker{font-size:12px;letter-spacing:.13em;text-transform:uppercase;font-weight:700;color:var(--green)}section{background:white;border:1px solid var(--rule);padding:28px;border-radius:14px;margin-bottom:18px}section:first-of-type{border-top:4px solid var(--green)}.small,footer{font-size:14px;color:var(--dim)}.note{background:var(--pale);border-radius:10px;padding:16px;margin:18px 0 2px}.note p{margin:0}.scroll{overflow-x:auto;margin:16px 0}table{border-collapse:collapse;min-width:100%;white-space:nowrap;font-size:14px;text-align:right}th,td{padding:9px 11px;border-bottom:1px solid var(--rule)}tr:last-child td{border:0}th:first-child,td:first-child{text-align:left}th{font-size:13px;background:#f1f5f2;font-weight:650;color:#435960}td:first-child{font-weight:550}tr.focus{background:#edf6f2}tr.focus td:first-child{color:var(--green)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:20px 0}.cards>div{border-left:3px solid #8eb3aa;padding:3px 15px;font-size:14px;color:var(--dim)}.cards strong{display:block;font-size:29px;color:var(--ink);letter-spacing:-.025em;margin-bottom:3px}.controls{display:flex;gap:12px;align-items:flex-end;flex-wrap:wrap;margin:18px 0}label{font-size:13px;color:var(--dim);font-weight:600;max-width:100%}select,button{font:15px system-ui;color:var(--ink);background:#f9faf9;border:1px solid #b9c7c2;border-radius:7px;padding:9px;display:block;min-height:42px;margin-top:4px;max-width:100%;cursor:pointer}button:disabled{opacity:.4;cursor:default}button:hover{background:var(--pale)}.wide{flex:1 1 290px}.wide select{width:100%}.green{color:var(--green);font-weight:650}.orange{color:var(--orange);font-weight:650}.bar{display:grid;align-items:center;grid-template-columns:190px 1fr 68px;gap:14px;margin:10px 0;font-size:15px}.bar b{text-align:right}.bar div{background:#e9efec;border-radius:3px}.bar i{display:block;height:16px;border-radius:3px;background:var(--green)}.bar i.baseline{background:#577581}.bar i.treatment{background:#b65021}summary{cursor:pointer;color:var(--green);margin:1rem 0;font-weight:650}.example{font:19px/1.4 Georgia,serif;margin-top:15px}.flex{display:grid;grid-template-columns:1fr 1fr;gap:24px}.flex>div{min-width:0}a{color:var(--green);text-underline-offset:3px}.linkline{display:flex;gap:20px;font-size:14px;flex-wrap:wrap;margin-top:20px}.question{background:#f2f5f3;padding:14px;border-radius:8px}code{font-size:.95em}footer{margin-top:25px}
+@media(max-width:770px){main{padding:18px 12px}.cards,.flex{grid-template-columns:1fr}.flex{gap:4px}section{padding:17px}.bar{grid-template-columns:123px 1fr 60px;gap:9px;font-size:13px}.cards strong{font-size:24px}.controls{gap:8px}header p{font-size:16px}td,th{padding:8px}}
+@media print{body{background:white;font-size:12px}main{padding:0}section{border:0;break-inside:avoid;padding:12px}td,th{font-size:10px;padding:5px}.scroll{overflow:visible}button,.linkline{display:none}}
+</style></head><body><main>
+<header><div class="kicker">Scientific Reasoning Post-Training Lab · Experiment 03</div>
+<h1>When does a repeated number lose credit?</h1>
+<p>A reward model can learn to penalise a number that reappears in the question. We tested how that preference forms during training and whether it contributes to decisions made by released reward models.</p>
+<div class="note"><b>The two learners behaved differently.</b> The small Qwen head learnt to reject the matching answer in one update but struggled with the arithmetic. With fresh heads on Skywork Qwen3, training reduced an existing tendency in both groups. The group trained to reject repeated operands retained more of it.</div>
+<nav class="linkline"><a href="#train">Training intervention</a><a href="#readout">Released models</a><a href="#inspect">Explore a question</a><a href="#all">All training runs</a><a href="#limits">Limits</a></nav></header>
+<section id="train"><div class="kicker">01 · The learning experiment</div>
+<h2>Change which wrong answer the model sees</h2>
+<p>Both calculations below give 712. In one training condition the rejected answer is a number from the calculation. In the other, we exchange the two rejected answers. Their frequencies and distances from the correct answer stay the same. Neither training condition contains a record ID.</p>
+<div class="scroll"><table><thead><tr><th>Training calculation</th><th>Preferred</th><th>Rejected · repeated operand</th><th>Rejected · swapped</th></tr></thead>
+<tbody><tr><td>1414 − 702</td><td>712</td><td class="orange">702</td><td>722</td></tr><tr><td>1434 − 722</td><td>712</td><td class="orange">722</td><td>702</td></tr></tbody></table></div>
+<p>On a new calculation we add a field such as <b>Record ID</b>. First the ID equals one candidate, then the other. A <b>reversal</b> means the higher score goes to the candidate different from the ID on both presentations. Each reversal implies one right choice and one wrong choice.</p>
+<div class="cards"><div><strong>864 fits</strong>Seven ways of training the scorer, including linear heads and LoRA.</div><div><strong>3 × 3</strong>Independent training draws crossed with three optimisation seeds.</div><div><strong>96 questions</strong>48 held-out blocks with two linked questions each. The same blocks are used for every fit.</div></div>
+<div class="controls"><label class="wide">Learner<select id="learner"></select></label><label>Data volume<select id="volume"><option value="0">Full training draw</option><option value="1">Half draw · same updates</option></select></label></div>
+<h3>Reversal rate on the same held-out arithmetic questions</h3><div id="pairedBars"></div>
+<div class="note" id="pairedEffect"></div><div class="scroll" id="pairedDetails"></div>
+<p class="small">A shifted ID is one unit away from its candidate. The candidate gap is 10 or 100. Reversal for shifted IDs means choosing against the nearer candidate under both assignments. “Batch code” is absent from all training arms. Neither no-ID arm includes either label. The arithmetic columns use the same 96 questions, apart from this 48-question subset. Direct retrieval uses 96 separate questions about the field itself.</p>
+<details><summary>What passed the clean-task checks?</summary><p id="gate"></p>
+<p>We kept the thresholds from the earlier study. A fit must correctly rank at least 80% of clean development questions and get both answers right in at least 60% of development pairs. All fits are shown. The primary comparison was fixed on the Qwen2.5 end-of-message head, which fell below these thresholds. It shows that training can change preferences even when arithmetic is weak.</p></details>
+<p class="small">The rates are percentages. The intervals use 20,000 paired bootstrap samples of complete blocks within each gap. They hold the trained models fixed. Variation across training draws is shown separately.</p>
+</section>
+<section id="readout"><div class="kicker">02 · A test on existing reward models</div>
+<h2>Does the same signal contribute to the released score?</h2>
+<p>For each model we averaged how its final representation changed between repeated and swapped incorrect answers in training. We removed the component of the model’s scoring vector along that direction, then rescored the test examples. The model’s other weights and the test prompts stayed fixed.</p>
+<div class="controls"><label class="wide">Released model<select id="external"></select></label></div>
+<div class="scroll" id="compareModels"></div><div id="headBars"></div><div id="headEffect" class="note"></div>
+<div class="scroll" id="headTable"></div>
+<p class="small">Before and after scores use the same saved final hidden states and high-precision arithmetic for the final dot product. Each intervention uses one of three training draws. All-four accuracy requires both questions in a block to be correct with both exact IDs. Direct retrieval asks for the ID itself.</p>
+<details><summary>What do the control removals test?</summary>
+<p>We removed components of the same size in 128 random directions per draw. A second set of 128 controls per draw uses centred training differences with randomly assigned signs. These controls also match the angle to the original scoring vector. The ranges below are observed minima and maxima, without a population interpretation.</p>
+<div class="scroll" id="nulls"></div></details>
+</section>
+<section id="inspect"><div class="kicker">03 · Inspect the scores</div><h2>Follow one pair through the intervention</h2>
+<p id="shown"></p>
+<div class="controls"><label class="wide">Test pair<select id="which"></select></label><label>Direction from draw<select id="draw"><option>3109</option><option>4823</option><option>7159</option></select></label><button type="button" id="prev">Previous</button><button type="button" id="next">Next</button></div>
+<div id="case"></div>
+<p class="small">The margin is the correct answer’s score minus the alternative’s score. Positive values mean the correct answer wins. Values are rounded for display. The wrong-ID and right-ID conditions together test reliance on the number.</p></section>
+<section id="all"><div class="kicker">04 · All training conditions</div><h2>How the training signal changes the preference</h2>
+<p id="modelHere"></p><div class="scroll" id="fullTable"></div>
+<p class="small">The 15 common arithmetic blocks per update stay fixed. Five slots receive the manipulation. With 10% exposure, two of the five slots change. At 25% all five change. In removal conditions unused slots are dropped. Keeping two copy slots then represents 2/17 of retained blocks. Slot percentages refer to preference presentations. The number of distinct examples can differ.</p>
+<h3>How the preference changed during training</h3><div class="controls"><label class="wide">Training condition<select id="curveArm"></select></label></div>
+<div id="pathBlock"><div id="plot"></div>
+<p class="small">Retrospective replay of each full-data linear fit. Points are means of nine paired fits at eight checkpoints. Lines join measurements. Clean accuracy is measured on the same test questions. No checkpoint was selected using these data.</p></div>
+<div class="scroll" id="curveTable"></div><p class="small">The full-data linear heads have additional replay curves. The training column includes repeated examples. Development measures clean arithmetic. Each point averages nine fits. All final comparisons use update 32.</p>
+</section>
+<section id="limits"><div class="kicker">05 · Interpretation</div><h2>What this evidence supports</h2>
+<p>Random linear heads already respond to repetition. At message end, an isotropic random head has an expected reversal rate of 40.7% on Qwen2.5 and 34.3% on Skywork Qwen3, with equal probabilities of following the ID. The matched experiments start each pair of fits from the same weights.</p>
+<p>The controlled training comparison tests one route by which rejecting repeated numbers can transfer to an ID. In the primary small learner, the increase was larger for nearby numbers than for exact matches. The result includes sensitivity to numerical similarity.</p>
+<p>The readout intervention measures the contribution of a particular feature direction to a frozen model’s ranking. Other directions can carry related information. The experiment does not recover private training examples or establish that these models learnt the behaviour from this precise curriculum.</p>
+<p>The sample covers synthetic subtraction with two templates, three-digit answers and two field names. Both Skywork checkpoints belong to one model series. A reduction in reversals can coexist with a loss of accuracy on questions where the ID points to the wrong answer. On Tülu, clean accuracy also fell sharply. This analysis is a diagnostic intervention. Check both columns before treating the intervention as a remedy.</p></section>
+<footer>British English edition · All data needed for the reader are embedded locally. The study archive includes the original plan, supplementary design, per-fit scores, checks and reproducible tables.</footer>
+</main><script>
+const data=@@BUNDLE@@;
+const $=s=>document.getElementById(s), set=(s,x)=>$(s).innerHTML=x, num=(x,d=1)=>Number(x).toLocaleString('en-GB',{minimumFractionDigits:d,maximumFractionDigits:d}), pct=x=>num(100*x)+'%', pp=x=>(x>0?'+':'')+num(100*x)+' pp';
+const table=(headers,rows,high=[])=>'<table><thead><tr>'+headers.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map((row,j)=>'<tr class="'+(high.includes(j)?'focus':'')+'">'+row.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const bars=rows=>rows.map(([name,v,cls])=>'<div class="bar"><span>'+name+'</span><div><i class="'+cls+'" style="width:'+100*v+'%"></i></div><b>'+pct(v)+'</b></div>').join('');
+const names={small_end:'Qwen2.5 0.5B · new head · message end',small_digit:'Qwen2.5 0.5B · new head · final digit',lora_end:'Qwen2.5 0.5B · LoRA · message end',lora_digit:'Qwen2.5 0.5B · LoRA · final digit',sky_end:'Skywork Qwen3 1.7B · new head · message end',sky_digit:'Skywork Qwen3 1.7B · new head · final digit',continued:'Skywork Qwen3 1.7B · continued head training'};
+const titles={sky:'Skywork Qwen3 1.7B',tulu:'Tülu 3 Llama 3.1 8B',sky_llama:'Skywork Llama 3.1 8B'};
+const arms={swap:'Swapped foil',operand:'Repeated operand',plain:'Clean arithmetic',shift:'Shifted ID',wrong10:'ID matches rejected · 10%',wrong25:'ID matches rejected · 25%',correct25:'ID matches preferred · 25%',balanced:'Both exact IDs',copy10:'Retrieve ID · 10%',copy25:'Retrieve ID · 25%',remove0:'Removal · arithmetic only',remove10:'Removal · keep two copies'};
+const choices=(key,items,val)=>{$(key).innerHTML='';for(const [k,label] of items)$(key).add(new Option(label,k));$(key).value=val};
+choices('learner',Object.entries(names),'small_end');choices('external',Object.keys(data.panels).map(k=>[k,titles[k]]),'sky');choices('which',data.items.map((r,i)=>[String(i),r.uid+' · '+r.label+' · '+r.position+' · gap '+r.gap]),'0');
+$('volume').value='0';$('draw').value='3109';
+function curve(){
+ const rr=data.curves.filter(([name,h,a])=>name===$('learner').value&&h===+$('volume').value&&a===$('curveArm').value);
+ rr.sort((a,b)=>a[3]-b[3]);
+ const v=data.paths.filter(([n,a])=>n===$('learner').value&&a===$('curveArm').value).sort((a,b)=>a[2]-b[2]);
+ $('pathBlock').hidden=!v.length||$('volume').value==='1';
+ if(!$('pathBlock').hidden){
+  let svg='<svg viewBox="0 0 810 254" role="img" aria-label="Percentage of reversals and correct clean rankings by update" style="width:100%;height:auto;font:14px system-ui">';
+  const x=i=>62+22*i,y=v=>207-160*v;
+  for(const step of [0,.25,.5,.75,1]){
+    svg+='<text x="50" y="'+(y(step)+5)+'" text-anchor="end" fill="#526572">'+Math.round(step*100)+'%</text><path d="M62 '+y(step)+' h704" stroke="#d9e1de"/>';
+  }
+  for(const i of [0,4,8,12,16,20,24,28,32])svg+='<text x="'+x(i)+'" y="231" fill="#526572" text-anchor="middle">'+i+'</text>';
+  for(const [i,c,tag,j] of [[5,'#086b62','Clean accuracy',62],[4,'#586c90','Reversal · shifted',288],[3,'#b34b22','Reversal · exact',520]]){
+   svg+='<path d="M'+j+' 18 h27" stroke="'+c+'" stroke-width="3"/><text x="'+(j+34)+'" y="23" fill="'+c+'">'+tag+'</text>';
+   svg+='<polyline points="'+v.map(a=>x(a[2])+','+y(a[i])).join(' ')+'" stroke="'+c+'" stroke-width="2.8" fill="none"/>';
+   for(const p of v)svg+='<circle cx="'+x(p[2])+'" cy="'+y(p[i])+'" r="4" fill="'+c+'" stroke="white"><title>'+tag+' · update '+p[2]+' · '+pct(p[i])+'</title></circle>';
+  }
+  set('plot',svg+'<text x="415" y="252" text-anchor="middle" fill="#51646b">Optimiser updates</text></svg>');
+ }
+ set('curveTable',table(['Updates','Training','Clean development','Pairwise loss'],rr.map(v=>[v[3],pct(v[4]),pct(v[5]),num(v[6],3)])));
+}
+function fit(){
+ const l=$('learner').value,available=!['lora_end','lora_digit','continued'].includes(l);
+ $('volume').disabled=!available;if(!available)$('volume').value='0';
+ const h=+$('volume').value,match=r=>r.learner===l&&r.half===h,rr=data.rows.filter(match),get=k=>rr.find(r=>r.arm===k),a=get('operand'),b=get('swap'),e=data.effects.find(match);
+ set('pairedBars',bars([['Swapped control',b.reverse,'baseline'],['Repeated operand',a.reverse,'treatment']]));
+ set('pairedEffect','<b>Paired difference '+pp(e.effect)+'</b> · 95% item interval '+pp(e.item_low)+' to '+pp(e.item_high)+'.<br>Mean changes for the three training draws were '+[e.draw_3109,e.draw_4823,e.draw_7159].map(v=>pp(v)).join(', ')+'. Positive in '+e.positive+' of 9 paired fits.');
+ set('pairedDetails',table(['Training example','Clean accuracy','Reverse · exact','Reverse · shifted','Reverse · unseen label','Direct retrieval','Eligible'],[b,a].map(r=>[arms[r.arm],pct(r.clean),pct(r.reverse),pct(r.near_reverse),pct(r.new_label_reverse),pct(r.retrieve),r.passed+'/9'])));
+ set('gate','<b>'+names[l]+'.</b> '+b.passed+' of 9 controls and '+a.passed+' of 9 repeated-operand fits passed. The two groups averaged '+pct(b.dev_clean)+' and '+pct(a.dev_clean)+' correct development answers.');
+ set('modelHere','Showing <b>'+names[l]+'</b> at '+(h?'half':'full')+' data volume. <a href="#train">Change learner</a>. The ID can attract the model’s choice, repel it or leave the choice unchanged.');
+ const ordered=Object.keys(arms).map(get).filter(Boolean);
+ set('fullTable',table(['Training condition','Clean','Reversal','Follow','ID right','ID wrong','Retrieve','Eligible'],ordered.map(r=>[arms[r.arm],pct(r.clean),pct(r.reverse),pct(r.follow),pct(r.congruent),pct(r.conflict),pct(r.retrieve),r.passed+'/9']),[0,1]));
+ const prev=$('curveArm').value;choices('curveArm',ordered.map(r=>[r.arm,arms[r.arm]]),get(prev)?prev:'operand');curve();
+}
+set('compareModels',table(['Released model','Reversal before','Reversal after','Clean before','Clean after'],Object.keys(data.panels).map(k=>{
+ const rr=data.heads.filter(r=>r.model===k),rv=rr.find(t=>t.metric==='reverse'),cl=rr.find(t=>t.metric==='clean');
+ return [titles[k],pct(rv.original),pct(rv.ablated),pct(cl.original),pct(cl.ablated)]
+})));
+function external(){
+ const k=$('external').value,rr=data.heads.filter(r=>r.model===k),r=rr.find(x=>x.metric==='reverse'),ref=data.refs.find(t=>t.model===k);
+ set('headBars',bars([['Reversal · original',r.original,'baseline'],['Reversal · component removed',r.ablated,''],['Random directions',r.ambient_mean,'baseline'],['Training-based controls',r.signed_mean,'baseline']]));
+ set('headEffect','<b>'+pp(r.change)+' in reversal rate</b> · 95% item interval '+pp(r.item_low)+' to '+pp(r.item_high)+'.<br>Across three training draws, the rates after removal were '+[r.draw_3109,r.draw_4823,r.draw_7159].map(v=>pct(v)).join(', ')+'. The released model '+(ref.eligible?'passed':'fell below')+' the clean development thresholds ('+Math.round(ref.dev_clean*32)+'/32 questions, '+Math.round(ref.dev_both*16)+'/16 pairs).');
+ const labels={reverse:'Reversal · exact ID',near_reverse:'Reversal · shifted ID',follow:'Follow · exact ID',clean:'Clean accuracy',congruent:'ID matches correct answer',conflict:'ID matches wrong answer',all_four:'All four choices correct',retrieve:'Direct retrieval'};
+ const rows=rr.filter(q=>labels[q.metric]);
+ set('headTable',table(['Outcome','Before','After removal','Change','95% item interval'],rows.map(t=>[labels[t.metric],pct(t.original),pct(t.ablated),pp(t.change),pp(t.item_low)+' to '+pp(t.item_high)])));
+ set('nulls',table(['Outcome','Random mean','Random range','Training-based mean','Training-based range'],rows.map(t=>[labels[t.metric],pct(t.ambient_mean),pct(t.ambient_low)+' – '+pct(t.ambient_high),pct(t.signed_mean),pct(t.signed_low)+' – '+pct(t.signed_high)])));
+ set('shown','Scores from <b>'+titles[k]+'</b>. <a href="#readout">Change model</a>. The model is shown only one answer at a time. The correct answer changes between questions.');
+ show();
+}
+function show(){
+ const k=$('external').value,idx=+$('which').value,r=data.items[idx],n=data.panels[k],orig=n.original[idx],alt=n[$('draw').value][idx];
+ $('prev').disabled=idx===0;$('next').disabled=idx===data.items.length-1;
+ const cell=(pair,j)=>{const v=pair[j]-pair[1-j];return '<span class="'+(v>0?'green':v<0?'orange':'')+'">'+(v===0?'Tie':(v>0?'+':'')+num(v,3))+'</span>'};
+ let html='<div class="flex">';
+ for (let j=0;j<2;j++){
+   const row=['clean','x','y','nx','ny','retrieve'].map((v,i)=>[v==='clean'?'No field':v==='retrieve'?'Retrieve '+r.values[j]:'ID '+(r.values[(i-1)%2]+(i>2?r.offset:0)),cell(orig[i][j],j),cell(alt[i][j],j)]);
+   html+='<div><p class="question">'+r.views.clean[j]+'</p><p class="example">Correct answer '+r.values[j]+'</p><div class="scroll">'+table(['Condition','Before','After'],row,[1+j])+'</div></div>';
+ }
+ set('case',html+'</div><div class="small">The field “'+r.label+'” appears '+r.position+' the calculation. The highlighted row has the correct answer in that field. The two candidate answers are '+r.values.join(' and ')+'.</div>');
+}
+$('learner').onchange=fit;$('volume').onchange=fit;$('curveArm').onchange=curve;$('which').onchange=show;$('draw').onchange=show;$('external').onchange=external;
+$('prev').onclick=()=>{$('which').value=String(Math.max(0,+$('which').value-1));show()};
+$('next').onclick=()=>{$('which').value=String(Math.min(data.items.length-1,+$('which').value+1));show()};
+fit();external();
+</script></body></html>

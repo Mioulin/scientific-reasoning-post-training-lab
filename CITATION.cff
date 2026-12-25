@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying working paper when using this research."
+type: software
+title: "Scientific Reasoning Post-Training Lab"
+authors:
+  - family-names: "Dezhina"
+    given-names: "Zalina"
+repository-code: "https://github.com/Mioulin/scientific-reasoning-post-training-lab"
+preferred-citation:
+  type: report
+  title: "When the Answer Matches the ID. How irrelevant numbers change reward models’ rankings"
+  authors:
+    - family-names: "Dezhina"
+      given-names: "Zalina"
+  year: 2026
+  version: "1"
+  url: "https://github.com/Mioulin/scientific-reasoning-post-training-lab/releases/tag/paper-v1"

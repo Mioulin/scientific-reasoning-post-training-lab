@@ -1,0 +1,130 @@
+{
+  "data_sha256": "f1684cd4e0bbf928a0a48918c314c191564104aad6d5088c9478cddec60f9af3",
+  "fits": {
+    "collision_17": {
+      "abs_errors": [
+        2.384185791015625e-07,
+        3.5762786865234375e-07,
+        2.384185791015625e-07,
+        1.1920928955078125e-07,
+        2.384185791015625e-07,
+        4.76837158203125e-07
+      ],
+      "score_sha256": "f686b92c1322eb6814ae216814445d59195e5d184db4730e0afce34a5b63e502",
+      "state_sha256": "1f14df728d7482d1ccd49564e8dedec4274a316d8916bb254bbdf7636e35ebea"
+    },
+    "collision_29": {
+      "abs_errors": [
+        2.384185791015625e-07,
+        3.5762786865234375e-07,
+        0.0,
+        4.76837158203125e-07,
+        4.76837158203125e-07,
+        0.0
+      ],
+      "score_sha256": "cf34b14e3296f58ee2674ce7a81b715c2c7ed394acedc3202a76904b0cefadf9",
+      "state_sha256": "30f5838fb451230ecc315edebf56c8aa2bdd2a66f675ac4c38816ab7e74ace4f"
+    },
+    "collision_41": {
+      "abs_errors": [
+        0.0,
+        3.5762786865234375e-07,
+        5.960464477539063e-08,
+        1.7881393432617188e-07,
+        4.76837158203125e-07,
+        4.76837158203125e-07
+      ],
+      "score_sha256": "ab96eaeacce3a340e288f970a8d3412568c7c3bf91a77776f5872033560378a1",
+      "state_sha256": "737c3fb91dfe965df43ea65e691dbbab8bd1f2e00bcc148542a5485796fba29e"
+    },
+    "mirrored_17": {
+      "abs_errors": [
+        4.76837158203125e-07,
+        2.384185791015625e-07,
+        4.76837158203125e-07,
+        4.76837158203125e-07,
+        9.5367431640625e-07,
+        4.76837158203125e-07
+      ],
+      "score_sha256": "68c6471f356d8cde8b15110fae1c3b79153661ddb65a96340d5d89884d47ea33",
+      "state_sha256": "7e9dad8a3166c15ad21e02581286230459c99b400784cb1ce7b13a60ca1fe95a"
+    },
+    "mirrored_29": {
+      "abs_errors": [
+        7.152557373046875e-07,
+        8.344650268554688e-07,
+        7.152557373046875e-07,
+        7.152557373046875e-07,
+        2.0265579223632812e-06,
+        4.76837158203125e-07
+      ],
+      "score_sha256": "d8159d47e1357537e1d69d8462922654989ee4eed87d9f1435622c298039ab92",
+      "state_sha256": "7cf0405235cc69eed4795dcf7005d78640ddfd553c5fd71ac7201f20162698f9"
+    },
+    "mirrored_41": {
+      "abs_errors": [
+        4.172325134277344e-07,
+        5.960464477539063e-08,
+        4.76837158203125e-07,
+        7.748603820800781e-07,
+        1.430511474609375e-06,
+        0.0
+      ],
+      "score_sha256": "7cc87a146f7cef8c61139b15a2172dc59ca3d7317ee202ba724ac910c3b6730f",
+      "state_sha256": "5bd8021212e49a021c071a26b2f5d39a7ab5e37490f73fd609ba269a4790da97"
+    },
+    "shuffled_17": {
+      "abs_errors": [
+        4.76837158203125e-07,
+        4.76837158203125e-07,
+        1.1920928955078125e-07,
+        1.1920928955078125e-07,
+        2.384185791015625e-07,
+        9.5367431640625e-07
+      ],
+      "score_sha256": "f178edc6c5df44dd0c2be97b18842421548c3542b5d6bf897c52dcda43ec1ec1",
+      "state_sha256": "30c9866206548b7cdfd1aeea2c4c960ece357fb0cf8b75500c061a1ef02d128d"
+    },
+    "shuffled_29": {
+      "abs_errors": [
+        3.5762786865234375e-07,
+        8.344650268554688e-07,
+        4.76837158203125e-07,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "score_sha256": "bcaeb992b8db12d2d90b3d10550010f9ca1a0aaa50189b84e4638d96fd5e86e6",
+      "state_sha256": "7051bef3eeb4c5dc9584275196412e56369e2a31a78d37b819a568b19ebf76cd"
+    },
+    "shuffled_41": {
+      "abs_errors": [
+        3.5762786865234375e-07,
+        1.6689300537109375e-06,
+        4.76837158203125e-07,
+        1.1920928955078125e-07,
+        5.960464477539062e-07,
+        0.0
+      ],
+      "score_sha256": "2e9b5bbae99a005a5c3dbcc76b4c01f7a1d14c27b23eb105e8d08926dc2a84f6",
+      "state_sha256": "dd5a1916f691305d8526b159e4790c2c2ee5092dc8778d33a98c0e0b17b09114"
+    }
+  },
+  "prefix": {
+    "elapsed_s": 49.305681042023934,
+    "max_abs_error": 0.0,
+    "reference_checks": 5,
+    "sequences": 3840,
+    "width": 80
+  },
+  "source": {
+    "data.py": "ecda14055d0c8eaa0c52a0ba83ea3a412da82dc9f8f730470081a2aba81d7911",
+    "pair_design.py": "de640ab5d62fb4a5f9c2996795f69db833d5725c0b605f367e63f775cda2a2a6",
+    "pair_eval.py": "1f7d73184177717f9aecaddb1268913374ab8743ad4fb858fcceffca407f5fa0",
+    "pair_model.py": "30ccfcf9d37ccc03492cea4680ab6d089ccf1a4e8c49cf8907cd647ef123268c",
+    "pairs.py": "9a67103557889f36a11b6be283aa471d2bba944d35ff8d10b4924eb40286cfc0",
+    "tag_items.py": "67cdcbf56dd7c4c6cd43f3a794c3251a1df1895826d57650da486d00583a1d77",
+    "transfer_items.py": "daabc2a1cd6b64b4a3739ffdbf59db0a74c6371a0951f318d76094f325d5f973",
+    "transfer_study.py": "fb1f4739a330b4c7ebccef475a3fdeae1546435c3ec7837a6b790577337de978"
+  }
+}

@@ -1,0 +1,4 @@
+model,method,replay,singles,pair_agreements,max_single_error,max_full_error
+sky_qwen,direct,0,8,4,0.0625,0.0311416128534
+tulu,layerwise,192,8,2,0.09375,0.0156236388721
+sky_llama,layerwise,192,8,3,0.150390625,0.0621375306214

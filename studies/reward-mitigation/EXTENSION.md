@@ -1,0 +1,7 @@
+# Additional test of arithmetic with an essential field
+
+Prospective diagnostic extension. The main design stays fixed. This addendum follows the input audit and precedes reading any model results for Experiment 4. Reading the field, choosing its nearest candidate and picking a larger answer on hearing “plus” could all look like arithmetic. Test a more demanding transfer case with the same heads, without any new fitting or changes to the original criteria.
+
+Generate 96 additional blocks. Cross addition and subtraction, the two labels and candidate gaps of 10 and 100. In each block change the field by one gap and independently change a second operand by one gap. This makes a two by two grid with three distinct correct answers. Offer the same three candidates on every question, one score per answer, and require a strict win over both alternatives. No candidate equals the field or the second operand. Avoid training candidate numbers in the new answer triples. Reuse of values across test panels is possible.
+
+Record per-question and all-four-correct rates, paired changes against the original readout, previously correct choices lost and gains, and direct comparison with blind field deletion. Report matched 95% descriptive intervals using 20,000 within-cell bootstrap draws, seed 7943. Success on all four requires sensitivity to both quantities. A strategy ignoring either one cannot solve a single whole block. This is a diagnostic test, with no additional two-point preservation claim from 96 blocks.

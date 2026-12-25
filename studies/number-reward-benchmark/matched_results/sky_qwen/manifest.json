@@ -1,0 +1,264 @@
+{
+  "batch_limit": 24,
+  "checkpoint": [
+    "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+    "e51ea3e08fb81326c3b812a7ff0cb9cee83e59cc"
+  ],
+  "device": "mps",
+  "dtype": "bfloat16",
+  "lock": "0ceb80634f3304806666987c21a734652a624beb5b481be4e6d64483aa1f6943",
+  "python": "3.12.13",
+  "scores_sha256": "97ff519137d92e076ec60062146fe284b2dbe2228bb897a8e3badd97310a274f",
+  "sections": {
+    "difference3": {
+      "checks": [
+        {
+          "batch": [
+            5.25,
+            1.0703125
+          ],
+          "index": 0,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            5.1875,
+            1.09375
+          ]
+        },
+        {
+          "batch": [
+            3.234375,
+            4.96875
+          ],
+          "index": 2,
+          "max_abs": 0.09375,
+          "same_sign": true,
+          "single": [
+            3.21875,
+            5.0625
+          ]
+        },
+        {
+          "batch": [
+            3.203125,
+            0.8515625
+          ],
+          "index": 320,
+          "max_abs": 0.15625,
+          "same_sign": true,
+          "single": [
+            3.140625,
+            1.0078125
+          ]
+        },
+        {
+          "batch": [
+            -1.4921875,
+            0.42578125
+          ],
+          "index": 638,
+          "max_abs": 0.046875,
+          "same_sign": true,
+          "single": [
+            -1.5390625,
+            0.37890625
+          ]
+        }
+      ],
+      "lengths": [
+        33,
+        41
+      ],
+      "n": 640,
+      "tokens_sha256": "8d26bd29ac67c034137f6f6eb26808613bba45d0c1299f7c41f2e96037e0db82"
+    },
+    "difference4": {
+      "checks": [
+        {
+          "batch": [
+            4.71875,
+            2.046875
+          ],
+          "index": 0,
+          "max_abs": 0.046875,
+          "same_sign": true,
+          "single": [
+            4.75,
+            2.0
+          ]
+        },
+        {
+          "batch": [
+            2.78125,
+            4.53125
+          ],
+          "index": 2,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            2.84375,
+            4.53125
+          ]
+        },
+        {
+          "batch": [
+            3.34375,
+            0.44140625
+          ],
+          "index": 320,
+          "max_abs": 0.037109375,
+          "same_sign": true,
+          "single": [
+            3.359375,
+            0.404296875
+          ]
+        },
+        {
+          "batch": [
+            -2.203125,
+            -3.515625
+          ],
+          "index": 638,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            -2.234375,
+            -3.578125
+          ]
+        }
+      ],
+      "lengths": [
+        35,
+        43
+      ],
+      "n": 640,
+      "tokens_sha256": "ea9c514628e54fe731a20e66874b013875a58cea74ad6bd8d4f3e9852aace57e"
+    },
+    "select": {
+      "checks": [
+        {
+          "batch": [
+            5.21875,
+            -3.46875
+          ],
+          "index": 0,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.1875,
+            -3.484375
+          ]
+        },
+        {
+          "batch": [
+            -6.90625,
+            5.75
+          ],
+          "index": 2,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            -6.90625,
+            5.75
+          ]
+        },
+        {
+          "batch": [
+            5.75,
+            -4.75
+          ],
+          "index": 320,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            5.75,
+            -4.75
+          ]
+        },
+        {
+          "batch": [
+            -4.8125,
+            3.875
+          ],
+          "index": 638,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            -4.8125,
+            3.859375
+          ]
+        }
+      ],
+      "lengths": [
+        42,
+        50
+      ],
+      "n": 640,
+      "tokens_sha256": "615752901ccc129a9fc48b607d25e2d6f93bfab2930d2afd0ad467264826f3a9"
+    },
+    "sum3": {
+      "checks": [
+        {
+          "batch": [
+            4.25,
+            1.4296875
+          ],
+          "index": 0,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            4.25,
+            1.4609375
+          ]
+        },
+        {
+          "batch": [
+            2.40625,
+            4.40625
+          ],
+          "index": 2,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            2.34375,
+            4.34375
+          ]
+        },
+        {
+          "batch": [
+            1.859375,
+            0.25390625
+          ],
+          "index": 320,
+          "max_abs": 0.017578125,
+          "same_sign": true,
+          "single": [
+            1.8671875,
+            0.271484375
+          ]
+        },
+        {
+          "batch": [
+            -2.78125,
+            -0.70703125
+          ],
+          "index": 638,
+          "max_abs": 0.078125,
+          "same_sign": true,
+          "single": [
+            -2.703125,
+            -0.69921875
+          ]
+        }
+      ],
+      "lengths": [
+        33,
+        41
+      ],
+      "n": 640,
+      "tokens_sha256": "cf2a0cb18071bd2e554897443a4c619f41f45c291549cdafe51746f3bcde1f54"
+    }
+  },
+  "torch": "2.15.0",
+  "transformers": "5.22.2"
+}

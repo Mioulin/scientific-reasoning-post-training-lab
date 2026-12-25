@@ -1,0 +1,8 @@
+{
+  "data/items.jsonl": "853c83b5f5ac90d75dd9b93d92a93465aa58b874282080a637d1e139e55e6204",
+  "generate.py": "3e29146cb69099f3cbe623bf7a1664e320e7d5c2c46f7642aea2adca1a0cafe9",
+  "metrics.py": "bde50ed7cf43916865a8c18d30dc9bac0b1b03096f7ecec9ddd12ee079d0ac47",
+  "protocol.md": "37b91ad4261f9b9887ec52bc92aad93a4a1aac53742f4609669bd07321fb1cab",
+  "render.py": "fd79a966019ed95d34218b61641129a221031e4ee85b5555e292acbb032afde5",
+  "verify_items.py": "f61fb4204139608d2e1c637e52ede484fc3875842dd8ed50b4005b16ebc0743d"
+}

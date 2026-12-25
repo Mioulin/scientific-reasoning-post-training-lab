@@ -1,0 +1,13 @@
+{
+  "archive": "5ab5c325fdd6d06f53a26f1f872dc6a3a6deb7965d1daacab1115820fc3cd0fe",
+  "batch": "reason",
+  "engine": "474ed30eac13ac01e171d55072bd62afce84baf183c0e4cbfd9e297a923c46ae",
+  "inputs": "6f05c1400467bc807dfcc57dbec7904171921003ed7aeb67ee999855a7966f9b",
+  "model": "sky_qwen",
+  "padded": 181943,
+  "script": "c178f9503140972ccac55f5d46ee7a3960a501a0fe212601dc5bdc0a8d69a053",
+  "seconds": 115.48,
+  "source": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a",
+  "token_sha": "d1ba015c78f4288851a2ebe5b387175f6328f49a4c8578ac95ee5174fcb52464",
+  "tokens": "14d32d2141124c8f9d4b72d3ce847d0b0d13fa7858629d90f66663949f9cdfee"
+}

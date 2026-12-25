@@ -1,0 +1,13 @@
+{
+  "archive": "d5c2f24215eb4e5357e4b2ae9303e84155257dca861a86a37db52b16a0e2cdb7",
+  "batch": "reason",
+  "engine": "474ed30eac13ac01e171d55072bd62afce84baf183c0e4cbfd9e297a923c46ae",
+  "inputs": "6f05c1400467bc807dfcc57dbec7904171921003ed7aeb67ee999855a7966f9b",
+  "model": "tulu",
+  "padded": 173108,
+  "script": "c178f9503140972ccac55f5d46ee7a3960a501a0fe212601dc5bdc0a8d69a053",
+  "seconds": 467.42,
+  "source": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a",
+  "token_sha": "a1745855698bc41095efefff1aa4c1119a1ffe73f853b70f14262bcbc3d4d3f9",
+  "tokens": "c69716c90b663195b747cb12591a347ed537b9c4cfbf7d269d4c9ffff07308dd"
+}

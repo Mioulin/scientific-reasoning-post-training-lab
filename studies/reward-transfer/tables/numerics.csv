@@ -1,0 +1,10 @@
+model,domain,pairs,different_sign,opposite_strict,native_ties,single_agree_all_domains,single_checks_all_domains,reference_replay
+sky_qwen,gsm,448,3,0,3,12,12,0
+tulu,gsm,448,6,0,6,12,12,192
+sky_llama,gsm,448,3,0,3,12,12,192
+sky_qwen,math,721,1,0,1,12,12,0
+tulu,math,721,11,0,11,12,12,192
+sky_llama,math,721,0,0,0,12,12,192
+sky_qwen,science,392,1,0,1,12,12,0
+tulu,science,392,4,0,4,12,12,192
+sky_llama,science,392,0,0,0,12,12,192

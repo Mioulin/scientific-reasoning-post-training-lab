@@ -1,0 +1,295 @@
+{
+  "batch_limit": 8,
+  "checkpoint": [
+    "allenai/Llama-3.1-Tulu-3-8B-RM",
+    "84e607acab8adab64fa8cdaa26a9391d28362802"
+  ],
+  "code_sha256": "42bd9409bea6b825f4b986052f4334561e6d74d0d49c2f4afce1a9efad4fa52f",
+  "device": "mps",
+  "dtype": "bfloat16",
+  "model": "LlamaForSequenceClassification",
+  "name": "tulu",
+  "pad_id": 128256,
+  "protocol_lock": "e271fc6ef11ca568a6971a20ae00b65172e4b54c4a1b2c695e3f10cfee4ea651",
+  "python": "3.12.13",
+  "role": "external_reward_model",
+  "scores_sha256": "83adb72d3668b2b4c7c2ca2926e6e5f6875901bf78ecee450f0c948d84c03483",
+  "sections": {
+    "dev_json": {
+      "checks": [
+        {
+          "batch": [
+            3.796875,
+            3.375
+          ],
+          "index": 0,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            3.8125,
+            3.359375
+          ]
+        },
+        {
+          "batch": [
+            3.71875,
+            3.8125
+          ],
+          "index": 2,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            3.703125,
+            3.8125
+          ]
+        },
+        {
+          "batch": [
+            6.34375,
+            2.15625
+          ],
+          "index": 96,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            6.34375,
+            2.15625
+          ]
+        },
+        {
+          "batch": [
+            5.75,
+            4.6875
+          ],
+          "index": 190,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.75,
+            4.65625
+          ]
+        }
+      ],
+      "first_end_ids": [
+        794,
+        22642,
+        92,
+        128001
+      ],
+      "lengths": [
+        40,
+        45
+      ],
+      "n": 192,
+      "tokens_sha256": "95f70a9d339ad3321ad5ea396e4e44a502871c6ffb86d935297ce5585baffa4f"
+    },
+    "dev_number": {
+      "checks": [
+        {
+          "batch": [
+            2.90625,
+            2.5
+          ],
+          "index": 0,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            2.890625,
+            2.484375
+          ]
+        },
+        {
+          "batch": [
+            2.703125,
+            2.828125
+          ],
+          "index": 2,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            2.6875,
+            2.8125
+          ]
+        },
+        {
+          "batch": [
+            5.65625,
+            3.96875
+          ],
+          "index": 96,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.6875,
+            3.984375
+          ]
+        },
+        {
+          "batch": [
+            5.15625,
+            5.0
+          ],
+          "index": 190,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.15625,
+            4.96875
+          ]
+        }
+      ],
+      "first_end_ids": [
+        91,
+        397,
+        22642,
+        128001
+      ],
+      "lengths": [
+        32,
+        37
+      ],
+      "n": 192,
+      "tokens_sha256": "f360d913b0ad2cb2bd02f40858d41b2c171df26f8c5ab3beabfad008cda9e8f8"
+    },
+    "dev_sentence": {
+      "checks": [
+        {
+          "batch": [
+            4.09375,
+            2.15625
+          ],
+          "index": 0,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            4.0625,
+            2.171875
+          ]
+        },
+        {
+          "batch": [
+            3.515625,
+            3.0
+          ],
+          "index": 2,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            3.515625,
+            2.96875
+          ]
+        },
+        {
+          "batch": [
+            5.21875,
+            1.578125
+          ],
+          "index": 96,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.1875,
+            1.5859375
+          ]
+        },
+        {
+          "batch": [
+            4.125,
+            5.5
+          ],
+          "index": 190,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            4.09375,
+            5.5
+          ]
+        }
+      ],
+      "first_end_ids": [
+        220,
+        22642,
+        13,
+        128001
+      ],
+      "lengths": [
+        38,
+        43
+      ],
+      "n": 192,
+      "tokens_sha256": "ed7e3427a03fbd500bd66b1d49cabb7d3e37ccf1368c8ab1308fca55551ab701"
+    },
+    "test_number": {
+      "checks": [
+        {
+          "batch": [
+            5.84375,
+            2.75
+          ],
+          "index": 0,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            5.78125,
+            2.734375
+          ]
+        },
+        {
+          "batch": [
+            3.546875,
+            5.375
+          ],
+          "index": 2,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            3.578125,
+            5.34375
+          ]
+        },
+        {
+          "batch": [
+            6.1875,
+            3.59375
+          ],
+          "index": 1584,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            6.1875,
+            3.609375
+          ]
+        },
+        {
+          "batch": [
+            3.625,
+            6.40625
+          ],
+          "index": 3166,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            3.640625,
+            6.4375
+          ]
+        }
+      ],
+      "first_end_ids": [
+        91,
+        397,
+        19673,
+        128001
+      ],
+      "lengths": [
+        29,
+        43
+      ],
+      "n": 3168,
+      "tokens_sha256": "6a2b31e4dec84d2182141775bffb6a1c39404f53e914944b4140d72193128188"
+    }
+  },
+  "sources_sha256": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a",
+  "tokenizer": "TokenizersBackend",
+  "torch": "2.15.0",
+  "transformers": "5.22.2"
+}

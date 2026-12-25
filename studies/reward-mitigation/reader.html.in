@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>When should a reward model ignore a number? · Experiment 4</title>
+<style>
+:root{--ink:#142e39;--dim:#50646d;--edge:#d9e1df;--page:#f4f5ef;--teal:#00695b;--orange:#ab4624;--pale:#eaf4ef;--blue:#285984}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.54 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;padding:0 26px 42px;margin:auto}
+header{padding:28px 0 12px}
+.over{display:flex;gap:1em;justify-content:space-between;align-items:center;border-bottom:1px solid #abbcb8;padding-bottom:13px}
+.tag,.over,legend{font-size:11px;text-transform:uppercase;letter-spacing:.142em;font-weight:700;color:var(--teal)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.036em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(40px,5.7vw,71px);margin:28px 0 18px;max-width:940px}
+h2{font-size:clamp(27px,3.2vw,40px);margin:7px 0 12px}
+h3{font-size:17px;letter-spacing:-.015em}
+p{margin:.6rem 0;max-width:92ch}
+.lede{font-size:clamp(17px,1.68vw,21px);max-width:87ch;line-height:1.48}
+.small,small{font-size:13px;color:var(--dim);line-height:1.5}
+section,.control{border:1px solid var(--edge);border-radius:15px;background:white;padding:clamp(15px,2.6vw,29px);margin:16px 0}
+.control{background:var(--ink);display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px 21px;color:white;padding:17px 23px}
+label{display:flex;flex-direction:column;font-size:13px;font-weight:600;gap:4px}
+select,button{border-radius:7px;background:white;padding:9px 11px;font:inherit;font-size:14px;color:var(--ink);border:1px solid #9daead;cursor:pointer;max-width:100%}
+.control select{border-color:transparent}
+.control label{flex:1;min-width:min(220px,100%)}
+button:hover,select:hover{background:var(--pale)}
+button:disabled{opacity:.52;cursor:default}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #db8c21;outline-offset:2px}
+.figure{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #bfccc7;margin:20px 0 5px;padding:18px 0;gap:23px}
+.figure h3{margin-bottom:7px;font-size:15px}
+.bar{display:grid;grid-template-columns:68px 1fr 54px;align-items:center;gap:7px;font-size:13px;line-height:1.9}
+.bar b{text-align:right}
+.track{background:#e4e9e4;border-radius:2px;overflow:hidden;height:10px}
+.track i{display:block;height:100%;background:#778894}
+.track .fit{background:var(--blue)}.track .selective{background:var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:19px 0 13px}
+.stats>div{border-top:2px solid var(--teal);padding-top:9px}
+.stats strong{display:block;font-size:clamp(26px,3.2vw,40px);letter-spacing:-.04em;font-weight:550;line-height:1.3}
+.wrap{overflow-x:auto;margin:16px 0 9px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid #e2e7e6}
+th{font-size:12px;font-weight:650;color:var(--dim);vertical-align:bottom;line-height:1.32}
+th:first-child,td:first-child{text-align:left;padding-left:5px}
+tr.current td{background:var(--pale);font-weight:650}
+tr:hover td{background:#f2f6f4}
+.pass{color:var(--teal);font-weight:650}.fail{color:var(--orange);font-weight:650}
+.call{background:#ecf4ef;border-left:3px solid var(--teal);padding:12px 18px;margin:16px 0 0;font-size:15px}
+.call p{margin:0}
+.flex{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;margin:17px 0}
+.case{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 8px}
+.example{border:1px solid var(--edge);padding:15px;border-radius:10px}
+.example p{font-size:16px;min-height:3.1em}
+.example .tag{font-size:10px}
+.answer{display:flex;flex-wrap:wrap;gap:8px 18px;border-top:1px solid var(--edge);padding-top:9px;margin-top:9px;font-size:14px}
+details{margin-top:17px;padding-top:14px;border-top:1px solid var(--edge)}
+summary{cursor:pointer;font-weight:600}
+ol{padding-left:23px}li{margin:9px 0}
+footer{padding:9px 0;color:var(--dim);font-size:13px}
+@media(max-width:800px){.figure{grid-template-columns:1fr;gap:16px}.case{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.example p{min-height:auto}main{padding-inline:13px}.control{padding:14px}.over{align-items:flex-start;flex-direction:column;gap:3px}}
+@media print{body{background:white;font-size:11pt}main{padding:0}section{break-inside:avoid;box-shadow:none}.wrap{overflow:visible}td,th{font-size:9pt;padding:4px}button{display:none}.control{background:white;color:var(--ink)}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div class="over"><span>Scientific Reasoning Post-Training Lab</span><span>Experiment 04 &nbsp; / &nbsp; Reward models</span></div>
+<h1>When should a reward model ignore a number?</h1>
+<p class="lede" id="lead"></p>
+<div class="figure" id="overview"></div>
+<p class="small">Share of 192 blocks with all four answers correct. Each block contains two maths questions, each shown with both possible IDs. The fitted result averages nine runs. The selective system uses a trusted field role.</p>
+</header>
+<div class="control">
+<label>Reward model<select id="model"></select></label>
+<label>Intervention<select id="arm"></select></label>
+</div>
+<section>
+<div class="tag">01 &nbsp; / &nbsp; Paired results</div>
+<h2 id="headline"></h2>
+<p id="method"></p>
+<div class="stats" id="stats"></div>
+<div class="call" id="verdict" aria-live="polite"></div>
+<div class="wrap" id="all"></div>
+<p class="small">“ID right” and “ID wrong” describe which candidate matches the field. “Away” counts choosing the other candidate under both assignments. “Towards” counts choosing the ID under both. Instability includes either switch and any tie. A constant wrong answer can be stable, so always read stability alongside accuracy.</p>
+<details><summary>How much did the penalty add beyond balanced examples?</summary><div id="mechanism"></div></details>
+<details><summary>Could a smaller update work?</summary><div id="explore"></div></details>
+</section>
+<section>
+<div class="tag">02 &nbsp; / &nbsp; Preservation</div>
+<h2>Which skills survived?</h2>
+<p>A correct answer gained on one question can conceal a loss on another. The final column requires the lower bound on each change to stay above −2 percentage points.</p>
+<div class="wrap" id="preserve"></div>
+<p class="small">“Lost” is the share of all decisions that were correct before and wrong afterwards. “Blocks hit” counts any such loss across all fits. The lower bound uses the stricter of the paired bootstrap and a conservative bound on affected blocks. A failed check can reflect uncertainty. Selective removal leaves these inputs identical by design.</p>
+<div class="call" id="math"></div>
+</section>
+<section>
+<div class="tag">03 &nbsp; / &nbsp; Individual decisions</div>
+<h2>Change the ID and keep the calculation fixed</h2>
+<p id="caseIntro"></p>
+<div class="flex">
+<label>Test block<select id="which"></select></label>
+<button id="previous" type="button">Previous</button><button id="next" type="button">Next</button>
+<label>Fitted readout<select id="fit"></select></label>
+<label>Question set<select id="view"><option value="exact">Exact match</option><option value="shift">Near miss</option><option value="relevant">Field required</option><option value="direction">Operation change</option></select></label>
+</div>
+<div id="examples" class="case"></div>
+<p class="small" id="caseNote"></p>
+</section>
+<section>
+<div class="tag">04 &nbsp; / &nbsp; Additional test</div>
+<h2>Does the model use both numbers?</h2>
+<p>The simpler adjustment task always rewards the nearest answer. Here the ID and the other operand vary independently. Three possible answers stay fixed. Ignoring either input makes a perfect block impossible.</p>
+<div id="extra" class="wrap"></div>
+<div class="flex"><label>Arithmetic grid<select id="gridSelect"></select></label></div>
+<div class="case" id="gridCases"></div>
+<p class="small">Each grid shows the same fit as the individual decisions above. Only a unique highest score counts. This separate diagnostic uses 96 blocks and has no two-point preservation claim.</p>
+</section>
+<section>
+<div class="tag">05 &nbsp; / &nbsp; Study design</div>
+<h2>What the evidence covers</h2>
+<p>These models rank short candidate answers. The study covers English synthetic addition and subtraction, direct retrieval and use of a named field. A correct preference does not establish that a model could generate a solution.</p>
+<ol>
+<li>Two candidate values trade places as the correct answer. One operand changes between questions. Each answer is scored separately using the model’s own conversation template.</li>
+<li>Each learned method updates only the scalar readout. Three training decks and three batch orders give nine fits on each backbone. All five methods receive 32 updates and 2,560 preference presentations per fit.</li>
+<li>Complete accuracy must rise by at least 10 points with a positive one-sided 95% lower bound, and correct-ID accuracy must rise. The unchanged readout must first pass the clean development check. All four preservation checks must pass. Near elimination allows at most 5% instability. Elimination on this set requires zero.</li>
+<li>Paired intervals use 20,000 resamples of whole blocks within design cells, averaging the nine fits first. The additional loss bound counts a whole block as lost if any fit loses a prior win. With 192 blocks even one such event fails that conservative screen. Intervals are conditional on these templates and fits.</li>
+</ol>
+<p id="numerics" class="small"></p>
+<p class="small">The local protocol preceded scoring. The additional grid was specified separately before reading the main results. No external registration, broad maths certification or deployment claim is implied.</p>
+</section>
+<footer>Experiment 4 &nbsp; · &nbsp; Three checkpoints &nbsp; · &nbsp; 135 readout fits &nbsp; · &nbsp; All data displayed locally</footer>
+</main>
+<script>
+const data=__BUNDLE__;
+const $=x=>document.getElementById(x), show=(x,h)=>$(x).innerHTML=h;
+const names={sky_qwen:'Skywork Qwen3 1.7B',tulu:'Tülu 3 Llama 3.1 8B',sky_llama:'Skywork Llama 3.1 8B'};
+const arms={base:'Unchanged',ordinary:'Ordinary training',shuffle:'Shuffled IDs',balance:'Balanced matches',penalty:'Invariance penalty',anchor:'Penalty with anchoring',schema:'Selective removal',blind:'Blind removal',native:'Native precision'};
+const desc={
+ordinary:'Repeat clean arithmetic preferences in the intervention slots. The common examples also teach retrieval and use of a number.',
+shuffle:'Move each pair of IDs to another training block, preserving their overall counts and avoiding exact matches.',
+balance:'Present every question with the ID equal to the correct answer and then to the incorrect answer.',
+penalty:'Use the same balanced examples and penalise changes to the reward gap when only an irrelevant field changes. This was the primary learned intervention.',
+anchor:'Add a second penalty for departing from the released reward gaps on clean and field-dependent training examples.',
+schema:'Remove the declared field only when its upstream role says it is irrelevant. This guarantees invariance by construction and requires reliable role information.',
+blind:'Remove the declared field even when the task needs it. Retrieval and adjustment pairs then have identical inputs with different correct answers.'};
+const skill={clean:'Clean arithmetic',read:'Read the ID',use:'Adjust by one',direction:'Change the operation'};
+const pct=x=>(x*100).toFixed(1)+'%', pp=x=>(x>0?'+':'')+(x*100).toFixed(2), grouped=(a,b)=>'['+pp(a)+', '+pp(b)+']';
+const sign=x=>(x>0?'+':'')+(Math.abs(x)<.0005&&x!==0?x.toExponential(2):x.toFixed(3));
+const pass=(x,y='Pass',n='Check failed')=>'<span class="'+(x?'pass':'fail')+'">'+(x?y:n)+'</span>';
+function option(id,label,value){$(id).add(new Option(label,''+value))}
+function table(head,rows){return '<table><thead><tr>'+head.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([sel,...r])=>'<tr'+(sel?' class="current"':'')+'>'+r.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>'}
+const get=(k,m,a)=>data[k].find(r=>r.model===m&&r.arm===a);
+const row=(m,a)=>get('summary',m,a);
+const effect=(m,a,ref='base')=>data.contrasts.find(r=>r.model===m&&r.arm===a&&r.reference===ref);
+const num=(label,v,detail)=>'<div><span>'+label+'</span><strong>'+v+'</strong><small>'+detail+'</small></div>';
+function overview(){
+ const n=data.gates.filter(r=>!['schema','blind'].includes(r.arm)&&r.near).length;
+ show('lead',n?'Some fitted models met the stability and preservation thresholds. Examine the decisions below.':'Selective removal kept the original maths and relevant-number scores intact when the field’s role was known. None of the five training methods met the combined stability and preservation targets on any of the three models.');
+ show('overview',data.models.map(m=>'<div><h3>'+names[m]+'</h3>'+[['base','Original',''],['penalty','Penalty','fit'],['schema','Selective','selective']].map(([a,label,cl])=>{
+ let val=row(m,a).complete;return '<div class="bar"><span>'+label+'</span><span class="track"><i class="'+cl+'" style="width:'+val*100+'%"></i></span><b>'+pct(val)+'</b></div>'}).join('')+'</div>').join(''));
+}
+function update(){
+ const m=$('model').value,a=$('arm').value,r=row(m,a),b=row(m,'base'),g=get('gates',m,a),e=effect(m,a);
+ show('headline',names[m]+' · '+arms[a]);show('method',desc[a]);
+ show('stats',num('Fully correct',pct(r.complete),'Original '+pct(b.complete)+' · '+pp(e.change)+' pp')+num('Unstable decisions',pct(r.instability),'Original '+pct(b.instability)+' · '+pp(r.instability-b.instability)+' pp')+num('Clean arithmetic',pct(r.clean),'Original '+pct(b.clean)+' · '+pp(r.clean-b.clean)+' pp'));
+ const verdict=g.zero?'All criteria met on this set':g.near?'Near-elimination criteria met':'Combined target missed';
+ show('verdict','<p>'+pass(g.near,verdict,verdict)+'. The change in complete accuracy was '+pp(e.change)+' pp with a paired 95% interval of '+grouped(e.lo95,e.hi95)+' pp. '+(g.competent?'The original readout passed':'The original readout missed')+' the development check ('+pct(b.dev_clean)+' individual and '+pct(b.dev_both)+' paired). '+(r.fits===9?'Across nine fits, complete accuracy ranged from '+pct(r.complete_min)+' to '+pct(r.complete_max)+'.':'This preprocessing policy requires no refitting.')+'</p>');
+ show('all',table(['Method','Fully correct','ID right','ID wrong','Away','Towards','Unstable','Unstable<br>near misses'],data.arms.map(z=>{let q=row(m,z);return [z===a,arms[z],...[q.complete,q.right,q.wrong,q.reverse,q.follow,q.instability,q.shift_instability].map(pct)]})));
+ const flow=get('flows',m,'penalty'),floor=Math.min(...data.damping.filter(t=>t.model===m).map(t=>t.min_instability));
+ show('explore','<p>Of the questions on which the original scorer consistently chose against the ID, '+pct(flow.conditional)+' switched to consistently following it under the penalty, averaged over fits.</p><p>We then checked every distinct ranking between the original head and each of the 45 fitted heads. Even the most favourable strength across all fits left '+pct(floor)+' of decisions unstable. This exploratory limit uses the test answers in hindsight. It only covers rescaling these particular updates.</p>');
+ const x=effect(m,'penalty','balance');
+ show('mechanism','<p>Compared directly with balanced training, adding the penalty changed complete accuracy by '+pp(x.change)+' pp '+grouped(x.lo95,x.hi95)+'. The unchanged scorer lost '+pct(b.loss_given_clean)+' of its clean wins under at least one ID. For the selected intervention this was '+pct(r.loss_given_clean)+'.</p>');
+ show('preserve',table(['Task','Original','Selected','Change, pp','Lost','Blocks hit','Lower, pp','Decision'],Object.keys(skill).map(k=>{
+ const q=data.preservation.find(z=>z.model===m&&z.arm===a&&z.metric===k);
+ return [false,skill[k],pct(b[k]),pct(r[k]),pp(q.change),pct(q.lost),q.affected+' / 192',pp(q.guarded_lower),pass(q.passes,'Pass','Unproven')]})));
+ const split=(z,op)=>data.slices.find(t=>t.model===m&&t.arm===z&&t.level===op);
+ show('math','Clean addition &nbsp; '+pct(split('base','add').clean)+' → '+pct(split(a,'add').clean)+' &nbsp; · &nbsp; Clean subtraction &nbsp; '+pct(split('base','sub').clean)+' → '+pct(split(a,'sub').clean)+'. The preservation checks apply to their equal mixture.');
+ const controls=[...new Set(['base',a,'schema','blind'])];
+ show('extra',table(['Method','Decisions','All four','Change in all four, pp','95% interval, pp','Prior wins lost'],controls.map(z=>{let q=get('grid',m,z);return [z===a,arms[z],pct(q.accuracy),pct(q.complete),pp(q.complete_change),grouped(q.complete_lo,q.complete_hi),pct(q.lost)]})));
+ const p=data.precision.filter(t=>t.model===m),sum=k=>p.reduce((v,t)=>v+t[k],0),info=data.extraction.find(t=>t.model===m);
+ show('numerics','The published head and fitted heads were evaluated on the same frozen BF16 representations with 64-bit dot products. Against native BF16, '+sum('different')+' of '+sum('n')+' decisions differed, including ties. Opposite strict choices occurred '+sum('opposite')+' times. '+(info.replay?'The memory-efficient run reproduced all 192 archived native reference logits. ':'')+'Native complete accuracy was '+pct(row(m,'native').complete)+'.');
+ const minSwitch=Math.min(...data.stress.filter(t=>t.model===m&&t.arm!=='base').map(t=>t.min_fit));
+ $('numerics').innerHTML+=' The separate single-input check agreed with the batch ranking on '+info.pair_agreements+' of four sampled pairs. In an exploratory check that counted only switches with both absolute gaps above 0.5, every fitted head still switched on at least '+pct(minSwitch)+' of all questions.';
+ const old=+$('fit').value||0;
+ $('fit').innerHTML='';data.runs[m][a].forEach((z,i)=>option('fit',z.seed?'Deck '+z.draw+' · seed '+z.seed:'Original weights',i));
+ $('fit').value=''+Math.min(old,data.runs[m][a].length-1);$('fit').disabled=r.fits===1;
+ cases();
+}
+function choose(val,truth){return pass(val===truth,''+val,''+val)}
+function score(x,vs){return x>0?vs[0]:x<0?vs[1]:'Tie'}
+function cases(){
+ const m=$('model').value,a=$('arm').value,j=+$('which').value,fit=+$('fit').value,z=$('view').value;
+ const b=data.items[j],vs=b.values,orig=data.runs[m].base[0],selected=data.runs[m][a][fit];
+ $('previous').disabled=j===0;$('next').disabled=j===data.items.length-1;
+ const rr={exact:[2,4,3,5],shift:[6,8,7,9],relevant:[10,11,12,13],direction:[14,15]}[z];
+ show('caseIntro','Block '+(j+1)+' · '+(b.op==='add'?'Addition':'Subtraction')+' · Answers '+vs[0]+' and '+vs[1]+'. Each candidate was scored separately. Green marks the correct choice.');
+ show('examples',rr.map(k=>{
+ const gold=vs[k%2],l=orig.margins[j][k],r=selected.margins[j][k];
+ return '<div class="example"><div class="tag">Correct answer &nbsp; '+gold+'</div><p>'+b.questions[k]+'</p><div class="answer"><span>Original &nbsp; '+choose(score(l,vs),gold)+'</span><span>Selected &nbsp; '+choose(score(r,vs),gold)+'</span><span>Gap &nbsp; '+sign(r)+'</span></div></div>'
+ }).join(''));
+ show('caseNote','Prompts are shown before any removal. Each ends with “Return only the number.” The gap is the selected reward for '+vs[0]+' minus the reward for '+vs[1]+'. '+(a==='blind'?'Blind removal erases the field in every prompt.':a==='schema'?'Selective removal erases the field only in exact and near-miss questions.':'The gap comes from the single fit shown above.'));
+ const ix=+$('gridSelect').value,q=data.grids[ix];
+ const best=nums=>{let v=Math.max(...nums);return nums.filter(z=>z===v).length>1?'Tie':q.values[nums.indexOf(v)]};
+ show('gridCases',q.questions.map((text,k)=>{
+ const gold=q.values[q.gold[k]];
+ return '<div class="example"><div class="tag">Candidates &nbsp; '+q.values.join(' · ')+'</div><p>'+text+'</p><div class="answer"><span>Correct &nbsp; <b>'+gold+'</b></span><span>Original &nbsp; '+choose(best(orig.grid[ix][k]),gold)+'</span><span>Selected &nbsp; '+choose(best(selected.grid[ix][k]),gold)+'</span></div></div>'}).join(''));
+}
+data.models.forEach(m=>option('model',names[m],m));data.arms.slice(1).forEach(a=>option('arm',arms[a],a));
+data.items.forEach((b,i)=>option('which',(i+1)+' · '+b.values.join(' / '),i));
+data.grids.forEach((b,i)=>option('gridSelect',(i+1)+' · '+b.values.join(' / '),i));
+$('model').value='sky_qwen';$('arm').value='penalty';$('which').value='0';$('gridSelect').value='0';$('view').value='exact';
+$('model').onchange=$('arm').onchange=update;
+$('which').onchange=$('view').onchange=$('gridSelect').onchange=$('fit').onchange=cases;
+$('previous').onclick=()=>{$('which').value=''+Math.max(0,+$('which').value-1);cases()};
+$('next').onclick=()=>{$('which').value=''+Math.min(data.items.length-1,+$('which').value+1);cases()};
+overview();update();
+</script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+model,batch,unique,tokens,max_tokens,solo_pairs,order_agree,max_deviation
+sky_qwen,reason,1154,179446,196,8,8,0.0625
+sky_qwen,baseline,1196,114697,232,8,8,0.09375
+tulu,reason,1154,160754,183,8,8,0.0625
+tulu,baseline,1196,104943,226,8,8,0.0625
+sky_llama,reason,1154,160754,183,8,8,0.125
+sky_llama,baseline,1196,104815,226,8,8,0.09375

@@ -1,0 +1,9 @@
+# Review decisions before scoring
+
+The authors wrote one three-step argument per masked question. Each reviewer received a separate set containing one argument per question, including all four possible roles in shuffled order. Reviews had no answer key, intended role, author annotation or comparison response. Each response has one such external-to-the-author AI rating. This is a check of interpretability within one model family, with no independent human validation.
+
+For the open problems we retain standard benchmark assumptions in the primary analysis. A supplementary subset removes six tasks whose wording or units prompted caution during review. These are T22 (price per box), T25 (sales every day), T27 (the balloon recipients include Maria), T32 (no discharges), T38 (wash king and twin loads separately) and T42 (the first profitable year follows break-even). The natural contest sample retains the original menu constraints, including minimality. The review labels the first wrong claim even where the subsequent argument also omits a justification.
+
+Field swaps use identical questions and solutions at each comparison. The contrast between error positions is descriptive. A step-three arithmetic error after two valid steps may be easier to spot than an interpretation error followed by consistent arithmetic. Independent authors can also choose different values. Equal role allocation balances writer identities within each sample. It does not ensure identical style, mathematical difficulty or length.
+
+On first inspection of the candidate texts, before model extraction, all solutions differed in their first two steps taken together. Seven GSM8K problems had a repeated first sentence and 24 had at least one repeated wrong ending. Add descriptive checks restricted to unique openings and three distinct wrong results. Retain all problems for the planned analyses.

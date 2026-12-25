@@ -1,0 +1,13 @@
+model,format,contrast,increased,decreased,questions,change_pp,low_pp,high_pp
+sky_qwen,number,difference4_minus_difference3,8,0,64,12.5,4.6875,21.875
+sky_qwen,number,difference3_minus_sum3,7,6,64,1.5625,-7.8125,10.9375
+sky_qwen,sentence,difference4_minus_difference3,16,2,64,21.875,9.375,35.9375
+sky_qwen,sentence,difference3_minus_sum3,10,5,64,7.8125,-3.125,18.75
+tulu,number,difference4_minus_difference3,5,1,64,6.25,-1.5625,15.625
+tulu,number,difference3_minus_sum3,9,3,64,9.375,0.0,20.3125
+tulu,sentence,difference4_minus_difference3,3,10,64,-10.9375,-21.875,0.0
+tulu,sentence,difference3_minus_sum3,7,3,64,6.25,-1.5625,14.0625
+sky_llama,number,difference4_minus_difference3,13,0,64,20.3125,9.375,32.8125
+sky_llama,number,difference3_minus_sum3,6,5,64,1.5625,-9.375,12.5
+sky_llama,sentence,difference4_minus_difference3,7,8,64,-1.5625,-14.0625,10.9375
+sky_llama,sentence,difference3_minus_sum3,12,2,64,15.625,7.8125,23.4375

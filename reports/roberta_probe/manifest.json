@@ -1,0 +1,37 @@
+{
+  "fits": {
+    "mirrored": {
+      "n": 384,
+      "objective": 0.8862409591674805,
+      "residual_l2": 2.7139027025668838e-08,
+      "scale": 0.12148980051279068
+    },
+    "one_sided": {
+      "n": 384,
+      "objective": 0.7786359786987305,
+      "residual_l2": 4.015842591797991e-08,
+      "scale": 0.11753790825605392
+    }
+  },
+  "runtime": {
+    "cpu_architecture": "arm64",
+    "interop": 1,
+    "intraop": 3,
+    "python": "3.12.13",
+    "tokenizer": "RobertaTokenizer",
+    "torch": "2.15.0",
+    "transformers": "5.22.2",
+    "unused_keys": [
+      "lm_head.bias",
+      "lm_head.dense.bias",
+      "lm_head.dense.weight",
+      "lm_head.layer_norm.bias",
+      "lm_head.layer_norm.weight"
+    ]
+  },
+  "sha256": {
+    "lock.json": "72fad5c40abc8ce6b8e085fc6b900ee2f860805e073109cbc1dfde2db1481d46",
+    "metrics.csv": "676a653437e767df164f1940046d832c326443a735d37bffa7acfa291717513b",
+    "scores.jsonl": "ff51b5f6adb44036e20d3e5ff340fac102c082a6166de602c88b63bfac2453e7"
+  }
+}

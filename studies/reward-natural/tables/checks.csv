@@ -1,0 +1,5 @@
+model,responses,tokens,single_equal,single_checks,views,top_diff,seconds
+sky_qwen,1280,126048,8,28,256,4,82.06
+tulu,1280,117349,5,28,256,8,367.91
+sky_llama,1280,116329,16,28,256,2,353.67
+sky_qwen_letter,1280,125460,13,28,256,1,80.63

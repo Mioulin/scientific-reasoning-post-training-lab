@@ -1,0 +1,26 @@
+{
+  "version": "scientific-pairs-1",
+  "items_sha256": "e455028f96db8389271912149904e8722c998ddf3447bbc0b3768fd824f14ed9",
+  "seeds": [
+    17,
+    29,
+    41
+  ],
+  "arms": [
+    "one_sided",
+    "mirrored",
+    "block_balanced"
+  ],
+  "epochs": 3,
+  "batch": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "max_grad_norm": 1.0,
+  "centering": 0.01,
+  "rank": 8,
+  "alpha": 16,
+  "layers": 3,
+  "system": "Solve the task. Return only JSON with a numeric answer and abstain set to false.",
+  "bootstrap_seed": 9173,
+  "resamples": 10000
+}

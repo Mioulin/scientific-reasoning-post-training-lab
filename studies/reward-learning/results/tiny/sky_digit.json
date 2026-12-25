@@ -1,0 +1,1 @@
+[{"step":0,"train_correct":4,"train_loss":0.7031097412109375,"train_n":16},{"step":4,"train_correct":16,"train_loss":0.1406344473361969,"train_n":16},{"step":16,"train_correct":16,"train_loss":0.009074068628251553,"train_n":16},{"step":32,"train_correct":16,"train_loss":0.0018624443328008056,"train_n":16}]

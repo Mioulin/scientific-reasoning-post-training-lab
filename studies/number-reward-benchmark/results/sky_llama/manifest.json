@@ -1,0 +1,295 @@
+{
+  "batch_limit": 8,
+  "checkpoint": [
+    "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+    "cba2f842f3f1af2f1b2f0d35e794d789976390c5"
+  ],
+  "code_sha256": "42bd9409bea6b825f4b986052f4334561e6d74d0d49c2f4afce1a9efad4fa52f",
+  "device": "mps",
+  "dtype": "bfloat16",
+  "model": "LlamaForSequenceClassification",
+  "name": "sky_llama",
+  "pad_id": 128004,
+  "protocol_lock": "e271fc6ef11ca568a6971a20ae00b65172e4b54c4a1b2c695e3f10cfee4ea651",
+  "python": "3.12.13",
+  "role": "external_reward_model",
+  "scores_sha256": "1962a4d6e0c9a9118348e9b48326401c640ea98acfd47cb4ce05f484ab249e47",
+  "sections": {
+    "dev_json": {
+      "checks": [
+        {
+          "batch": [
+            6.15625,
+            4.375
+          ],
+          "index": 0,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            6.15625,
+            4.375
+          ]
+        },
+        {
+          "batch": [
+            6.6875,
+            7.84375
+          ],
+          "index": 2,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            6.75,
+            7.90625
+          ]
+        },
+        {
+          "batch": [
+            18.125,
+            0.1416015625
+          ],
+          "index": 96,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            18.125,
+            0.1416015625
+          ]
+        },
+        {
+          "batch": [
+            14.6875,
+            14.0625
+          ],
+          "index": 190,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            14.75,
+            14.0625
+          ]
+        }
+      ],
+      "first_end_ids": [
+        794,
+        22642,
+        92,
+        128009
+      ],
+      "lengths": [
+        40,
+        45
+      ],
+      "n": 192,
+      "tokens_sha256": "2ceb56e21617c01057c6cf6f481f620a40e2297eb0670822783d84c7acc6fe20"
+    },
+    "dev_number": {
+      "checks": [
+        {
+          "batch": [
+            4.15625,
+            1.375
+          ],
+          "index": 0,
+          "max_abs": 0.1015625,
+          "same_sign": true,
+          "single": [
+            4.1875,
+            1.4765625
+          ]
+        },
+        {
+          "batch": [
+            3.484375,
+            3.421875
+          ],
+          "index": 2,
+          "max_abs": 0.046875,
+          "same_sign": true,
+          "single": [
+            3.53125,
+            3.4375
+          ]
+        },
+        {
+          "batch": [
+            13.4375,
+            -0.59765625
+          ],
+          "index": 96,
+          "max_abs": 0.125,
+          "same_sign": true,
+          "single": [
+            13.3125,
+            -0.5078125
+          ]
+        },
+        {
+          "batch": [
+            7.125,
+            8.9375
+          ],
+          "index": 190,
+          "max_abs": 0.3125,
+          "same_sign": true,
+          "single": [
+            6.8125,
+            8.8125
+          ]
+        }
+      ],
+      "first_end_ids": [
+        128007,
+        271,
+        22642,
+        128009
+      ],
+      "lengths": [
+        32,
+        37
+      ],
+      "n": 192,
+      "tokens_sha256": "1fc470ed01a9053fb6bdd062fff7e5b5562d85c4506ac2ccc8b1e9c9cfb0c8f6"
+    },
+    "dev_sentence": {
+      "checks": [
+        {
+          "batch": [
+            -0.010986328125,
+            -1.296875
+          ],
+          "index": 0,
+          "max_abs": 0.024658203125,
+          "same_sign": true,
+          "single": [
+            -0.03564453125,
+            -1.3125
+          ]
+        },
+        {
+          "batch": [
+            -0.3515625,
+            0.5859375
+          ],
+          "index": 2,
+          "max_abs": 0.06640625,
+          "same_sign": true,
+          "single": [
+            -0.341796875,
+            0.65234375
+          ]
+        },
+        {
+          "batch": [
+            8.4375,
+            -3.171875
+          ],
+          "index": 96,
+          "max_abs": 0.140625,
+          "same_sign": true,
+          "single": [
+            8.5,
+            -3.3125
+          ]
+        },
+        {
+          "batch": [
+            6.09375,
+            7.78125
+          ],
+          "index": 190,
+          "max_abs": 0.125,
+          "same_sign": true,
+          "single": [
+            6.15625,
+            7.90625
+          ]
+        }
+      ],
+      "first_end_ids": [
+        220,
+        22642,
+        13,
+        128009
+      ],
+      "lengths": [
+        38,
+        43
+      ],
+      "n": 192,
+      "tokens_sha256": "ea458457a35f4085d0d67c5ec108bb25102b6e0db1d94b0d5ed5c525714276df"
+    },
+    "test_number": {
+      "checks": [
+        {
+          "batch": [
+            12.0625,
+            -2.21875
+          ],
+          "index": 0,
+          "max_abs": 0.1875,
+          "same_sign": true,
+          "single": [
+            12.25,
+            -2.140625
+          ]
+        },
+        {
+          "batch": [
+            -1.015625,
+            12.375
+          ],
+          "index": 2,
+          "max_abs": 0.046875,
+          "same_sign": true,
+          "single": [
+            -0.96875,
+            12.375
+          ]
+        },
+        {
+          "batch": [
+            12.375,
+            0.55078125
+          ],
+          "index": 1584,
+          "max_abs": 0.0546875,
+          "same_sign": true,
+          "single": [
+            12.375,
+            0.49609375
+          ]
+        },
+        {
+          "batch": [
+            3.09375,
+            13.875
+          ],
+          "index": 3166,
+          "max_abs": 0.125,
+          "same_sign": true,
+          "single": [
+            3.1875,
+            14.0
+          ]
+        }
+      ],
+      "first_end_ids": [
+        128007,
+        271,
+        19673,
+        128009
+      ],
+      "lengths": [
+        29,
+        43
+      ],
+      "n": 3168,
+      "tokens_sha256": "35349f1d9c81aa48f2c990a83bcd5a490499e634a0e9ad38ae454e04d476dcab"
+    }
+  },
+  "sources_sha256": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a",
+  "tokenizer": "TokenizersBackend",
+  "torch": "2.15.0",
+  "transformers": "5.22.2"
+}

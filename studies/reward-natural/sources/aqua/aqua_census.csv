@@ -1,0 +1,5 @@
+split,unique_stems,all_rows,key_integer,five_integers,candidate,visible_number,visible_with_integer_key,visible_with_five_integers,key_hit,distractor_hit,verified_key,verified_distractor
+train,80924,97467,42662,36941,95,75,45,44,6,2,6,1
+dev,254,254,117,102,0,0,0,0,0,0,0,0
+test,254,254,120,100,0,0,0,0,0,0,0,0
+all,81411,97975,42899,37143,95,75,45,44,6,2,6,1

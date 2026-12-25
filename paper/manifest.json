@@ -1,0 +1,186 @@
+{
+  "data/e12_test_contrasts.csv": {
+    "source": "number-reward-benchmark/test_contrasts.csv",
+    "sha256": "4b03125b92b428303af70d2922ad43dce1d0b6329bf600d24a2fea0a9e70c1e9"
+  },
+  "data/e12_matched_counts.csv": {
+    "source": "number-reward-benchmark/matched_counts.csv",
+    "sha256": "fc29bc0e0eeadbce1bb27246b7f616d934e31041af77faa96c6e10c37916d8e0"
+  },
+  "data/e12_development_and_retrieval.csv": {
+    "source": "number-reward-benchmark/development_and_retrieval.csv",
+    "sha256": "3d20e45714360169067438ac328c2f54129894c2ccc43a80dfb8484f424fae36"
+  },
+  "data/e3_paired_effects.csv": {
+    "source": "reward-learning/tables/paired_effects.csv",
+    "sha256": "08dc2f7f23a87e5ba175ca73959882c687de1cb81ca2f0b936c5b7c0c2e5b486"
+  },
+  "data/e3_group_means.csv": {
+    "source": "reward-learning/tables/group_means.csv",
+    "sha256": "04e0ded222a96ec834b96ea07bc2498ac56dffe382c4ebc522ddea9ae1d0225c"
+  },
+  "data/e4_summary.csv": {
+    "source": "reward-mitigation/tables/summary.csv",
+    "sha256": "c9d0081fd46032812d294efd11e18509b4c7bb8eecbc5581676b12508eeeebc0"
+  },
+  "data/e4_contrasts.csv": {
+    "source": "reward-mitigation/tables/contrasts.csv",
+    "sha256": "d6745e937405ad3088c68abfd2cb6691c866c51c83d652b0b58dae7ec6b39a53"
+  },
+  "data/e4_gates.csv": {
+    "source": "reward-mitigation/tables/gates.csv",
+    "sha256": "65b507f47cdcb9614e0d9a6eff695fa8037c9c6a2dddc82e346bc6fa3a321933"
+  },
+  "data/e4_margins.csv": {
+    "source": "reward-mitigation/tables/margins.csv",
+    "sha256": "d2643beb4dfa901d6bcc53d883044784e68643b9d7436c22b4db850078262612"
+  },
+  "data/e5_primary.csv": {
+    "source": "reward-transfer/tables/primary.csv",
+    "sha256": "d3584c01d2859488e7be4f679f39c5cfad9d0236fbb25daf44b701d692a83c74"
+  },
+  "data/e5_pooled.csv": {
+    "source": "reward-transfer/tables/pooled.csv",
+    "sha256": "041fa8cd72fef751313debfb19aee10a6ebc8e56da0d440580debebcffbd7bff"
+  },
+  "data/e5_summary.csv": {
+    "source": "reward-transfer/tables/summary.csv",
+    "sha256": "a414f4e92fb163283a329b2343e3c0937fa64f936f93487b77a6144134e27c93"
+  },
+  "data/e6_primary.csv": {
+    "source": "reward-natural/tables/primary.csv",
+    "sha256": "55c0c4ccc42adab8368ee8e3f6166f2d570c2551780da98cd2debf30aedb1e88"
+  },
+  "data/e6_joint.csv": {
+    "source": "reward-natural/tables/joint.csv",
+    "sha256": "6848073704b3649117dd09fe40e7224e817e38d35a59c490daa2b116f4cec5ca"
+  },
+  "data/e6_precision.csv": {
+    "source": "reward-natural/tables/precision.csv",
+    "sha256": "fffa870097fe6cfee01196ec226d87a2f055a7e110d444c8e534f2bfb504435e"
+  },
+  "data/e7_primary.csv": {
+    "source": "reward-format/tables/primary.csv",
+    "sha256": "28c23fc0cca25048d07760198cdb5d591ce1473681253cf1051e4d02d5758c0e"
+  },
+  "data/e7_summary.csv": {
+    "source": "reward-format/tables/summary.csv",
+    "sha256": "bd45430ab3640e58ea5e3a33bac39c1ad45008a55f96b396b818649b463c5b62"
+  },
+  "data/e7_rotation.csv": {
+    "source": "reward-format/tables/rotation.csv",
+    "sha256": "aef0bd65280232b80dd97ccd42993a757901b068255e26efb9602c2bf5697ac0"
+  },
+  "data/e8_cases.csv": {
+    "source": "reward-stages/tables/cases.csv",
+    "sha256": "7617f83c367c9057afd1a0e84c1127419eb72da331da48a6efa1f19319e7f193"
+  },
+  "data/e8_position_cases.csv": {
+    "source": "reward-stages/tables/position_cases.csv",
+    "sha256": "16d8a0f1a3ee1ff7cfb7a72f97915a8aa1f06fa47ae1a45182158884d9871c32"
+  },
+  "data/e8_position_effects.csv": {
+    "source": "reward-stages/tables/position_effects.csv",
+    "sha256": "bd96a8faa711f4291af6065b59f0795c0dd451eac0aa2fead47e3b58f6ddb27e"
+  },
+  "data/e8_primary.csv": {
+    "source": "reward-stages/tables/primary.csv",
+    "sha256": "03f092d216c153c6e35194a5c5c63f4bedb23d1383be94915baa6a8e5bc8bfec"
+  },
+  "data/e8_rates.csv": {
+    "source": "reward-stages/tables/rates.csv",
+    "sha256": "5427e3e45a3427ad80f36ff9268e9daceb65d33eaaaa4dff2fdae0716e9625e1"
+  },
+  "data/e8_effects.csv": {
+    "source": "reward-stages/tables/effects.csv",
+    "sha256": "bc88d47fe33262cfe3316b5d90d946f813c034f1fcd90b12a24b1adb4596788f"
+  },
+  "data/e8_natural.csv": {
+    "source": "reward-stages/tables/natural.csv",
+    "sha256": "de4e92d3c0531452e7c0b375b6268c3da6bee99e99c9db2cf3edeae579fa45a3"
+  },
+  "data/e8_stage_contrasts.csv": {
+    "source": "reward-stages/tables/stage_contrasts.csv",
+    "sha256": "e09633dcca5a6fe9de3fc8585c473e487d479082c76e9caa420b5b1385c34610"
+  },
+  "data/e8_four_way.csv": {
+    "source": "reward-stages/tables/four_way.csv",
+    "sha256": "6c137e53b9fb60c63bdcd66cf1802172630f7be6e26df4b87d4212339a2eb504"
+  },
+  "data/e8_utility.csv": {
+    "source": "reward-stages/tables/utility.csv",
+    "sha256": "57237bed238ed381fa8840cbd67abdf0558623fb371f963e12aee31ecb4e3516"
+  },
+  "data/e8_strata.csv": {
+    "source": "reward-stages/tables/strata.csv",
+    "sha256": "1a641e6dee8e440ee82e5feb06730ea5e2111343ea3afb4ff78cd6310eb91dda"
+  },
+  "data/e6_original_counts.csv": {
+    "source": "reward-natural/sources/original/counts.csv",
+    "sha256": "82c1318b6c8fd57d4b20854bc844af6c2a546dcf7bfcc875d28caf4a73748bee"
+  },
+  "data/e6_aqua_counts.csv": {
+    "source": "reward-natural/sources/aqua/aqua_census.csv",
+    "sha256": "745729f201dcbbae7e62fb2b60fb141020f5ee9bd0f967f21d9e77b9163fb635"
+  },
+  "data/e8_inputs.json": {
+    "source": "reward-stages/data/inputs.json",
+    "sha256": "6f05c1400467bc807dfcc57dbec7904171921003ed7aeb67ee999855a7966f9b"
+  },
+  "data/e8_panel.json": {
+    "source": "reward-stages/data/panel.json",
+    "sha256": "1a1d0bdf4547c80d94f82db548422edf426f17e65316425fe4205a7bf0ef58f7"
+  },
+  "data/e8_review.json": {
+    "source": "reward-stages/data/review.json",
+    "sha256": "147b266fded451a53552f8dcf21223d55e7f8a18a00880d3e840bd8545d101f6"
+  },
+  "data/generation.txt": {
+    "source": "reward-stages/data/generation.txt",
+    "sha256": "00e3dc6cac958a842ee09d0216db228d8ca4e29d5fd78a298bc7d7986488a5b3"
+  },
+  "data/e8_review_instructions.txt": {
+    "source": "reward-stages/data/review_brief.txt",
+    "sha256": "41daada65d94c760434a744fa7b65cbe0f39ba31f0866c4f93275c9c58831845"
+  },
+  "data/checkpoints.json": {
+    "source": "reward-stages/data/model_sources.json",
+    "sha256": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a"
+  },
+  "data/e8_excluded_e5.json": {
+    "source": "reward-stages/data/exclude_e5.json",
+    "sha256": "c369d0bc41831c9075eda762fbe28eea67cff8b0da831259374a6eaaf6ecef87"
+  },
+  "data/e8_position_plan.md": {
+    "source": "reward-stages/POSITION.md",
+    "sha256": "365ec8ebc8a19d332f6ec7bd1aadf711b210f4ef8a9ebf2efb6d9bed8cf631c7"
+  },
+  "data/e12_protocol.md": {
+    "source": "number-reward-benchmark/protocol.md",
+    "sha256": "37b91ad4261f9b9887ec52bc92aad93a4a1aac53742f4609669bd07321fb1cab"
+  },
+  "data/e3_protocol.md": {
+    "source": "reward-learning/PROTOCOL.md",
+    "sha256": "baa368bf75660bf55a8a1746d64f037bc9adeae657e0b551da96021ab1ccd2b8"
+  },
+  "data/e4_protocol.md": {
+    "source": "reward-mitigation/PROTOCOL.md",
+    "sha256": "f85bc3c938d30196a2250019c37a0481668dae84c980f89f626ab8ace4971a66"
+  },
+  "data/e5_protocol.md": {
+    "source": "reward-transfer/PROTOCOL.md",
+    "sha256": "b87876fda2403628cd8d5d3c39297bc4f293959b2bdcdbd69d8507eab9364d6e"
+  },
+  "data/e6_protocol.md": {
+    "source": "reward-natural/PROTOCOL.md",
+    "sha256": "1ec2801a83d42b621b7838a1f1e1044a52e0f8a152e68b581dd6e4d76c2f9816"
+  },
+  "data/e7_protocol.md": {
+    "source": "reward-format/PROTOCOL.md",
+    "sha256": "258c840bc1bb20b4e84970fc4757422a55c2d05d12a326d759c8c3ebb7d6c0e5"
+  },
+  "e8_protocol.md": {
+    "source": "reward-stages/PROTOCOL.md",
+    "sha256": "d40d2f6561fa88368b81be0835336254236dd8bb9bd2e5a00424f9eea0936579"
+  }
+}

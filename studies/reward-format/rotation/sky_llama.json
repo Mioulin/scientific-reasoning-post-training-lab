@@ -1,0 +1,10 @@
+{
+  "archive": "3f91e442c3211adc6833d70434c38f5c37ac228dfbb5282f66009f3925c4f721",
+  "design": "0d9a88981f5a4f56a670d7b13aff922f6d3fc81cce0d58bb370473c9d1f0af5a",
+  "engine": "4ff320861ec1bbcf77b56ded4051ca5224f31bf8d947b959584bc9f7e88f1d6b",
+  "model": "sky_llama",
+  "script": "465f4889f828eb7e6d5e303ee86b5f7dfb8a4e267c152363266195d71e343ce0",
+  "seconds": 134.84,
+  "token_sha256": "f6ad67570acc77a15cc6e11ff810a665516623b7c621ea544766c69e11dd5565",
+  "tokens": 43120
+}

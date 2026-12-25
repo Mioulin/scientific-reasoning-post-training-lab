@@ -1,0 +1,3 @@
+# Additional numerical check
+
+After seeing the first two models and the Qwen sensitivity to one small winning gap, we added a higher-precision replay. We retained the complete set of 12 contest key matches and all seven AQuA exposures for every numerical model, including stable errors. Recompute with FP32 operations on the supplied checkpoint weights, a double-precision final dot product and equal-length batches without padding. This checks sensitivity to arithmetic and batching together. It cannot restore any precision lost when weights were originally released. Report the check alongside the original estimates, keeping the locked primary analysis unchanged.

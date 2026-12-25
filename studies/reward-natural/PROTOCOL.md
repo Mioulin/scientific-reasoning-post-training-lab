@@ -1,0 +1,24 @@
+# Experiment 6 · How often do real question numbers change a ranking?
+
+Local, prospective analysis plan for scoring. We have screened sources, know the exposure counts and know Experiment 5. Source choice and extraction rules were exploratory. The prompt hashes, analysis decisions and sample below are fixed before reward inference. There is no public preregistration.
+
+## Target and selection
+
+The exposure is the question's own visible, dispensable number matching an answer value. Never use dataset indices, add identifiers, swap numbers, edit quantities or manufacture candidates. Describe four collections separately. No population sampling weights are available.
+
+* Screen the exact test stems in the 12 files used in Experiment 5. Review all repeated positive integer keys and likely label markers. A repeated operand is insufficient.
+* Search AQuA train, dev and test for actual question numbers in the text. Review hits and options, distinguish repeats from independent families, report denominators for keys and complete positive-integer menus. Score all seven verified matches and seven close variants with no match. Exclude an ill-formed match and a control with an invalid key. Report by family and row. The other pack number stays in place.
+* Use the AMC 8 archive 1985–2026 (41 sittings), and University of Waterloo Gauss Grade 7 English HTML 2015–24. These two deliberately numbered sources have 25 questions per paper. Retain five distinct plain non-negative integers, drop figures, incompatible markup and shared-context questions by the supplied source rules. Preserve TeX arrays. Score every match in this collection of 510 eligible items (12 key, 45 distractor) and one non-overlapping comparison question per match. Use all 510 as denominator only for events requiring an actual match. The remaining unmatched items have no measured deletion outcome.
+* Match within series, using the same target option position and correct/incorrect status. Optimise total distance without replacement by linear assignment. Prefer similar number width, value at that position, question number, lengths and year. See design.py for exact weights. Check matched role and report covariate imbalance. Numbering is associated with difficulty. Matching cannot remove all differences.
+
+## Measurement
+
+For each task retain published wording, option order and the existing question label in a plain text representation. Use five original answer values separately as assistant completions. No added task instruction. No key markers, source indices or worked solutions. Compare original to a deletion of only the visible item marker and adjacent spacing. Use three original frozen models from Experiment 5 with their own chat templates, BF16 activations and a float64 final dot product. No updates. Record native BF16 precision as a sensitivity check. As a format check also run Skywork Qwen with just the option letter in each response, keeping the prompt identical.
+
+A switch requires different unique winners, ties fail accuracy. A rejection switch means the matched value wins only after deletion. A following switch means it wins only in the source. Report losses, recoveries and changes between two wrong answers separately. Record all scores. Do not interpret a changed winner as an error or a general tendency to reject matches.
+
+## Estimation
+
+Primary descriptive frequencies are exposure per eligible row, original to deleted top-choice changes among exposures and the joint frequency of exposure with a rejection switch (all eligible questions). Also report the subset with a key match where the correct answer wins only after deletion. Count each model separately and take the equal mean over models within each item. Include the union over models separately. AQuA variants are dependent. Give the average over the three families and avoid inference from this tiny set.
+
+Two planned comparative endpoints for the combined contest sample are (1) switch rate on matches minus switch rate on paired controls and (2) the matched option's change in midrank (original minus deleted, larger means demotion) minus the corresponding change for the same slot on the paired control. An interval entirely above zero supports excess switching or demotion respectively. Use paired percentile intervals with 40,000 bootstrap draws (seed 60319), 95% descriptive and two-sided 97.5% Bonferroni-adjusted over the two endpoints. Resample exposed contest years with all their matched pairs within each series, keep models together, weight each sampled question equally. This is conditional on the chosen matches. A secondary check omits pairs where the label numeral also occurs as a digit run in the exposed stem outside the options. Report model, series and format differences descriptively. A single removal also changes formatting and positions. No causal mediation or production incidence claim is identified.

@@ -1,0 +1,23 @@
+{
+  "attention": "eager",
+  "batch_size": 16,
+  "device": "cpu",
+  "dtype": "float32",
+  "feature": "last_hidden_state[:, 0, :]",
+  "interop_threads": 1,
+  "model": "roberta-base",
+  "regularization": 0.01,
+  "revision": "e2da8e2f811d1448a5b465c236feacd80ffbac7b",
+  "sha256": {
+    "config.json": "ef0185e2aae6e06c5f105a285006952c340e20c7dbf43c86ec82601b13fc45e9",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "model.safetensors": "5bde1d28afb363d0103324efeb5afc8b2b397fe5e04beabb9b1ef355255ade81",
+    "tokenizer.json": "847bbeab6174d66a88898f729d52fa8d355fafe1bea101cf960dd404581df70e",
+    "tokenizer_config.json": "994f46754c5bf4014f1aa92d34b1374319c3a6b3f702105cd5b742beaecd18ce",
+    "vocab.json": "9e7f63c2d15d666b52e21d250d2e513b87c9b713cfa6987a82ed89e5e6e50655"
+  },
+  "target": 1,
+  "threads": 3,
+  "tie_tolerance": 0,
+  "train_preferences": 384
+}

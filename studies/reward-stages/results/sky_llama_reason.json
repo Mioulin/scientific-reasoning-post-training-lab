@@ -1,0 +1,13 @@
+{
+  "archive": "f9898dc776e20cd68b62fd73d3071ae570f5dfa26a90318d2dbce6b82b1744bc",
+  "batch": "reason",
+  "engine": "474ed30eac13ac01e171d55072bd62afce84baf183c0e4cbfd9e297a923c46ae",
+  "inputs": "6f05c1400467bc807dfcc57dbec7904171921003ed7aeb67ee999855a7966f9b",
+  "model": "sky_llama",
+  "padded": 173108,
+  "script": "c178f9503140972ccac55f5d46ee7a3960a501a0fe212601dc5bdc0a8d69a053",
+  "seconds": 468.66,
+  "source": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a",
+  "token_sha": "32df9536400f854e08296258eeca2f5fdf92e941fc9e95ecb7af78b5d927f51f",
+  "tokens": "9e388e1add575a95b2f90d00808dc480f1a3167c686181ccc7512fadf0b26c58"
+}

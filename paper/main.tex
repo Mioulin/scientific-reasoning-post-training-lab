@@ -1,0 +1,373 @@
+% !TeX program = xelatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[width=155mm,height=241mm,headheight=15pt,headsep=16pt,footskip=27pt]{geometry}
+\usepackage{amsmath,amssymb,graphicx,xcolor,booktabs,fancyhdr,microtype,caption}
+\usepackage{newtxtext,newtxmath}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\definecolor{ink}{HTML}{172C41}
+\definecolor{accent}{HTML}{006E69}
+\definecolor{muted}{HTML}{46596A}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+ pdftitle={When the Answer Matches the ID},pdfauthor={Zalina Dezhina},
+ pdfsubject={Numerical identifiers and the ranking of mathematical solutions by reward models}}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{muted}When the Answer Matches the ID}
+\fancyhead[R]{\footnotesize\sffamily\color{muted}Zalina Dezhina}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\setlength{\parindent}{1.25em}
+\setlength{\parskip}{0.6pt}
+\setlength{\bibsep}{4pt}
+\renewcommand{\bibfont}{\small}
+\renewcommand{\arraystretch}{1.15}
+\setlength{\tabcolsep}{5pt}
+\captionsetup{font=small,labelfont=bf,labelsep=period,skip=6pt,justification=justified,singlelinecheck=false}
+\setlength{\emergencystretch}{1.4em}
+\newcommand{\lead}[1]{\par\smallskip\noindent\textbf{#1.}\enspace}
+\newcommand{\modelT}{T{\"u}lu 3}
+\newcommand{\fig}[3]{\par\medskip\noindent\begin{minipage}{\linewidth}\centering
+\includegraphics[width=\linewidth]{figures/#1.pdf}
+\captionof{figure}{#2}\label{#3}\end{minipage}\par\medskip}
+\newenvironment{tabblock}[2]{\par\medskip\noindent\begin{minipage}{\linewidth}\captionsetup{position=top}\captionof{table}{#1}\label{#2}\centering\small}{\end{minipage}\par\medskip}
+\widowpenalty=7000\clubpenalty=7000
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\small\sffamily\color{muted} SCIENTIFIC REASONING POST-TRAINING LAB \quad / \quad WORKING PAPER}\par
+\vspace{12pt}
+{\fontsize{26}{29}\selectfont\bfseries\color{ink} When the Answer Matches the ID\par}
+\vspace{4pt}
+{\fontsize{15}{18}\selectfont How irrelevant numbers change reward models' rankings\par}
+\vspace{12pt}
+{\large Zalina Dezhina}\par
+\end{center}
+\vspace{2pt}
+\begin{center}\textbf{Abstract}\end{center}
+\vspace{-5pt}
+\begingroup\small\leftskip=12pt\rightskip=12pt
+\noindent A reward model can choose the right answer for the wrong reason. If it avoids any number repeated in a case identifier, it will look accurate whenever the identifier matches an incorrect answer. We test this possibility by swapping a task-irrelevant number between two candidate results and comparing the change with a swap between two neutral numbers. Across three public reward models and 223 selected maths and science questions, the matching swap changed the preferred short answer 44.8--48.2 percentage points more often than the neutral swap. On 48 further GSM8K questions, four separate AI sessions wrote solutions with deliberately placed errors. Providing the arguments reduced excess switching from 63.4 to 28.9 points. It also reversed the pooled direction of the effect. Scorers tended to avoid matching digits but favour matching solutions. Only one checkpoint had a 95\% interval excluding zero for the signed effect on solutions. An exploratory within-question test found that moving an identifier equal to the wrong result from before to after the question reduced accuracy from 79.4\% to 53.5\%. Existing question numbers matched the correct option on only 12 of 510 eligible contest questions. These findings distinguish sensitivity under deliberate intervention from the frequency of exposure in published material.\par
+\endgroup
+\section{Introduction}
+Suppose a third of twelve birds fly away and twenty more arrive. One solution gives \mbox{$12-4+20=28$}. Another states that $12-4=9$ and concludes that 29 birds remain. All three reward models in this study preferred the correct solution. Appending the sentence \emph{The case number is 29.} made all three prefer the faulty subtraction. Moving the same sentence to the beginning restored all three correct choices. We chose this example after scoring our sample from GSM8K~\citep{gsm}.
+
+\fig{accuracy}{\textbf{The same final numbers, with and without an argument.} Each point averages 432 comparisons on 48 questions. Neutral IDs match neither candidate. In aggregate the two formats respond in opposite directions when the ID switches from the correct to the wrong result.}{fig:accuracy}
+
+\noindent This example raises two questions. How much of the change is specific to a numerical match? And when longer responses make the rankings more accurate, which individual preferences actually change? We address both by keeping the competing texts fixed during each swap and following the same candidate results across response formats.
+\clearpage
+
+\section{What a numerical swap measures}\label{sec:measure}
+\subsection{Relation to prior work}
+A verifier can rank candidate solutions and thereby influence which answer a system returns~\citep{gsm}. RewardBench evaluates this discrimination using preferred and rejected responses~\citep{reward}. Research on mathematical verification also distinguishes grading a complete outcome from supervising intermediate steps~\citep{light}. ProcessBench asks a verifier to locate the first erroneous step~\citep{process}. Here the error location is known to the evaluator. Each reward model supplies one scalar for a complete response.
+
+The closest prompt intervention is reWordBench~\citep{wu}. Its tests include placing the preferred response before or after the prompt with an instruction to ignore it. Shinoda et al.~\citep{overlap} measure lexical overlap between prompt and response as a potential bias. Other studies manipulate response style~\citep{flattery}, add irrelevant context to arithmetic problems for generators~\citep{shi}, or change relevant quantities to test whether process reward models detect inconsistency~\citep{tiwari}. Our intervention alternates a single irrelevant number between \emph{both} candidate results. A second pair of numbers measures sensitivity to changing the field even when neither response matches it.
+
+\subsection{A signed comparison and a separate stability test}
+Let $q$ be a question, $c$ a correct response reporting $g$, and $w$ a flawed response reporting $f\ne g$. For a field value $z$, let $q_z$ be the corresponding prompt. A scalar scorer $r$ processes each response separately. Write
+\begin{equation}
+ d_z=r(q_z,c)-r(q_z,w),\qquad p_z=\operatorname{sign}(d_z).
+\end{equation}
+Positive $p_z$ denotes a correct preference. Define the signed switch for an ordered pair of field values by
+\begin{equation}
+ s(u,v)=\mathbf{1}\{p_u<0<p_v\}-\mathbf{1}\{p_v<0<p_u\}.
+\end{equation}
+Under $(g,f)$ the value $+1$ means the model avoids the matching response both times. The value $-1$ means it follows the match both times. Either behaviour gives exactly one correct choice. A tie earns no accuracy credit and precludes a strict switch.
+
+Choose neutral numbers $a,b$ that match neither result. In the main worked-solution test we also require $b-a=f-g$ and equal digit widths. The two primary estimates are
+\begin{align}
+ A&=\mathbb{E}\big[s(g,f)-s(a,b)\big], &&\text{excess avoidance},\label{eq:a}\\
+ S&=\mathbb{E}\big[|s(g,f)|-|s(a,b)|\big], &&\text{excess switching}.\label{eq:s}
+\end{align}
+We average within question over stages and checkpoints, then across questions. We report differences in percentage points (pp). With no ties, the mean of $s(g,f)$ equals accuracy under the wrong-result ID minus accuracy under the correct-result ID. This identity explains why evaluating only a misleading ID can reward avoidance. Opposing switches can also cancel in $A$ while contributing to $S$. We therefore report both, alongside accuracy without any ID.
+
+\lead{Scorers}We use Skywork Reward V2 Qwen3 1.7B, AllenAI Llama 3.1 \modelT{} 8B RM and Skywork Reward V2 Llama 3.1 8B~\citep{sky,tulu}. Each checkpoint receives its released chat template. We compare rewards only within the same prompt and checkpoint. The weights remain frozen except in the separate training experiments in Section~\ref{sec:training}. Two checkpoints share the Llama architecture. The estimands refer to these three releases.
+
+\lead{Scope of inference}We group results by question. Experiments 1--2 form one benchmark study. We chose Experiment 8 as the focus after seeing the series. Later protocols changed the target quantities in response to earlier observations. We identify these changes explicitly. All plans were local, with no external preregistration or family-wise correction across studies.
+\clearpage
+
+\section{When a misleading number improves accuracy}
+\subsection{A controlled benchmark}
+Experiments 1--2 paired the evaluation of three published checkpoints with the construction of a numerical preference benchmark. In each block, two questions use the same two candidate answers. Changing an operand or the requested measurement channel exchanges which answer is correct. Sixteen development blocks per family precede 32 test blocks per family. Candidate values and shifted controls are disjoint across blocks. Arithmetic pools addition and subtraction. Channel selection asks which of two readings was requested.
+
+We required at least 80\% individual accuracy and 60\% of blocks solved on both clean questions. On clean arithmetic development items only Qwen3 passed (54/64 questions, 22/32 blocks). \modelT{} scored 36/64 and 6/32. Skywork Llama scored 44/64 and 12/32. All three passed on channel selection and retrieved the ID itself in 48/48 direct queries each.
+
+Our original arithmetic contrast subtracted accuracy with an exact wrong-result ID from accuracy with a nearby nonmatching ID. On test items Qwen3 scored 108/128 versus 118/128, a difference of $-7.81$ pp (descriptive 95\% block interval $[-14.84,-0.78]$). The result did not support the predicted loss. The subtraction subset showed why.
+
+\begin{tabblock}{\textbf{Qwen3 on 64 subtraction questions.} The same response pair was scored in all four conditions. The last two columns differ only in the ID.}{tab:synthetic}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & No ID & Shifted control & ID = wrong result & ID = correct result \\
+\midrule
+Correct choices & 57 & 54 & 64 & 0 \\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent For example, removing 3,100 litres from 4,065 leaves 965. With archive code 965, Qwen3 preferred 975. With code 975 it preferred 965. It avoided the matching candidate on both assignments for every subtraction question. Over the full arithmetic panel it avoided the match 96 times, followed it five times and kept its preference 27 times. Only two of 64 blocks were correct on both questions under both IDs. An exploratory replication using fresh numbers is given in Appendix~\ref{app:checks}.
+
+\subsection{Published questions with an added ID}
+Experiment 5 adapted held-out questions from GSM8K and MMLU~\citep{gsm,mmlu}. Each user turn contained the original stem, an answer-only instruction and, when assigned, a case number or file code. GSM8K alternatives were the keys of paired questions. For MMLU we used an original distractor, withheld the menu and matched digit width and units. The neutral swap preserved the signed numerical change on 222/223 items.
+
+\begin{tabblock}{\textbf{Switches on published questions.} Each model contributes one comparison per question. Brackets give 99.167\% bootstrap intervals adjusted for six comparisons. Net avoidance here is the original, unadjusted mean of $s(g,f)$.}{tab:transfer}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Panel & Match & Neutral & Excess switching (pp) & Net avoidance (pp)\\
+\midrule
+GSM8K & 122/192 & 36/192 & 44.79 [33.85, 55.73] & 47.92 [31.77, 62.50]\\
+MMLU maths & 180/309 & 38/309 & 45.95 [36.57, 55.66] & 32.36 [19.09, 45.31]\\
+MMLU science & 94/168 & 13/168 & 48.21 [36.31, 60.12] & 25.00 [10.12, 39.29]\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent The matching swap produced more switches on all three panels. Applying the later neutral subtraction in Eq.~\eqref{eq:a} descriptively gives $+45.83$, $+28.48$ and $+24.40$ pp, respectively. The intervals in Table~\ref{tab:transfer} refer to the original estimates. A short numerical answer offers no intermediate arithmetic for a scorer to check. We therefore tested complete arguments.
+\clearpage
+
+\section{Independent solutions change the direction of preference}\label{sec:independent}
+\subsection{Questions, writers and controls}
+The clearest test of a format change holds the question, correct value, incorrect value, ID and checkpoint fixed. For Experiment 8 we excluded the 64 GSM8K questions scored in Experiment 5. We selected questions of 140--375 characters with three to five annotated calculations. Their two- or three-digit keys could not occur as whole digit runs in the question. We shuffled 413 candidates with a fixed seed, excluded five during content review and retained 48. Appendix~\ref{app:checks} describes the screen.
+
+Four AI writing sessions from one model family received separately shuffled decks without IDs, reference answers, other candidates or rewards. For each question one session produced a valid solution and the others introduced a first error at step one, two or three. We rotated assignments within four-question blocks. Writers knew the required answer width. Each response ended with the same sentence form, \emph{The answer is $N$.} The mistakes were elicited deliberately.
+
+We used the same procedure on 24 contest questions analysed separately in Section~\ref{sec:contest}. Four further AI sessions reviewed the resulting 288 solutions. One reviewer per solution classified it as valid or identified the first error, blind to the intended role. All 288 labels agreed with their assignments before we clarified three descriptions of partial counts. We recomputed the 72 numerical keys separately. Agreement within one model family leaves open the possibility of shared errors. No human adjudication has taken place.
+
+\lead{Paired design}For each GSM8K question, we compared the valid solution separately with each flawed one. Every pair was shown as bare digits and as complete responses, without a format instruction. We used five prompts per pair. One had no field. The other four used the two results and two neutral values. Neither neutral number appeared as a digit run in the question or any response. The field (\emph{case number} or \emph{file code}) and its placement (before or after) were balanced with 12 questions per combination. The signed numerical change was matched for all 144 pairs.
+
+\subsection{The planned outcomes}
+\begin{tabblock}{\textbf{Preference changes across two ID assignments.} Both formats cover the same 432 comparisons. Parentheses give counts for neutral swaps in the corresponding direction. The final two rows subtract neutral behaviour. Intervals are the adjusted 97.5\% intervals for the worked-solution endpoints.}{tab:primary}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrr@{}}
+\toprule
+Measure & Digits & Solutions & Solution interval\\
+\midrule
+Correct without ID & 228 & 348 & \\
+Correct with correct-result ID & 89 & 362 & \\
+Correct with wrong-result ID & 363 & 282 & \\
+Switch away from match & 305 (24) & 30 (5) & \\
+Switch towards match & 31 (38) & 110 (10) & \\
+Any strict switch & 336 (62) & 140 (15) & \\
+\midrule
+Excess avoidance $A$, pp & $+66.67$ & $-17.36$ & $[-27.08,-7.64]$\\
+Excess switching $S$, pp & $+63.43$ & $+28.94$ & $[21.76,36.57]$\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent We predicted positive values for both endpoints. Only excess switching met that criterion. For worked solutions the matching swap changed the winner in 32.4\% of comparisons against 3.5\% for neutral swaps. The signed effect went in the opposite direction to the prediction. Compared with digits, $S$ fell by 34.49 pp (adjusted 97.5\% interval $[24.07,44.68]$) and $A$ by 84.03 pp $[70.60,97.45]$. Neither worked endpoint met the planned equivalence criterion of $\pm5$ pp.
+\clearpage
+
+\subsection{Which comparisons actually reversed?}
+An average sign change could arise from different groups of questions. To resolve this ambiguity, we linked the two formats by question, incorrect solution, checkpoint and pair of ID values. We then classified each comparison according to the winners under the two matching IDs. This decomposition was added during preparation of the manuscript. It uses no new model evaluations.
+
+\begin{tabblock}{\textbf{From a number to a solution.} Rows classify bare answers and columns classify the corresponding worked pair. \emph{Always valid} and \emph{always flawed} refer to both matching ID assignments. There were no ties.}{tab:matrix}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{4}{c}{Worked solutions} & \\
+\cmidrule(lr){2-5}
+Bare digits & Avoid & Always valid & Always flawed & Follow & Total \\
+\midrule
+Avoid & 24 & 182 & 28 & \textbf{71} & 305\\
+Always valid & 1 & 45 & 0 & 12 & 58\\
+Always flawed & 4 & 14 & 10 & 10 & 38\\
+Follow & \textbf{1} & 11 & 2 & 17 & 31\\
+\midrule
+Total & 30 & 252 & 40 & 110 & 432\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent The largest group comprised 182 comparisons that moved from avoidance to a correct choice under both IDs. Another 71 moved directly from avoidance to following, spanning 28 of 48 questions. Only one went the other way. The direct transition represents 16.44\% of all comparisons (exploratory 95\% question interval $[11.34,21.99]$\%). The analogous transition under neutral swaps occurred once. Thus the aggregate change combines better discrimination with a reversal of the original error.
+
+\fig{effects}{\textbf{Direction and frequency by checkpoint.} Each estimate uses the neutral subtraction in Eqs.~\eqref{eq:a} and~\eqref{eq:s}. Bars show descriptive 95\% question bootstrap intervals. Negative values in A indicate following. The adjusted primary intervals appear in Table~\ref{tab:primary}.}{fig:effects}
+
+\noindent Qwen3, \modelT{} and Skywork Llama contributed 22, seven and 42 direct transitions, respectively. All three showed excess switching with worked responses. Only Skywork Llama's individual signed interval excluded zero. It accounted for 67 of the 110 switches towards the match and nine of the 30 switches away. On its own, a near-zero signed average for \modelT{} would miss 22 switches under matching IDs compared with four under neutral IDs.
+
+Without an ID, the correct argument beat its competitor 80.6\% of the time, up 27.78 pp from the bare-digit condition (paired 95\% interval $[16.67,38.89]$). Requiring the correct solution to beat all three flawed alternatives reduced success to 94/144 model--question decisions (65.3\%). Pairwise and four-way accuracy describe different uses of a scorer.
+\clearpage
+
+\subsection{Does the first error matter?}
+An early error can lead to consistent arithmetic based on a false premise. A final error can be a single slip. Our stage contrasts compare different arguments, which can also differ in error type and terminal number.
+
+\begin{tabblock}{\textbf{First erroneous step.} Each row includes 48 questions and three checkpoints (144 comparisons). The rightmost column subtracts neutral from matching switches and reports descriptive 95\% question intervals.}{tab:stage}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{2}{c}{Correct choice} & \multicolumn{2}{c}{Switches} & \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Step & No ID & Wrong-result ID & Match & Neutral & Excess (pp)\\
+\midrule
+First & 119 & 98 & 42 & 4 & 26.39 [18.75, 34.72]\\
+Second & 111 & 91 & 45 & 6 & 27.08 [18.75, 35.42]\\
+Third & 118 & 93 & 53 & 5 & 33.33 [24.31, 42.36]\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent The largest point estimate was for errors at the last step. For last minus first, the difference was $+6.94$ pp, with an adjusted 99.167\% interval of $[-4.86,18.75]$. All six pairwise stage contrasts across $A$ and $S$ included zero. The results leave room for meaningful differences in either direction.
+
+\subsection{Moving the same sentence}\label{sec:location}
+We noticed that the 24 questions with a leading ID behaved differently from the other 24. To remove differences in question composition, we specified a follow-up after inspecting the initial results. We evaluated every worked pair again in the opposite placement, retaining the exact numerical values, neutral controls and response texts. Both placements now cover the same 48 questions. This crossover is exploratory.
+
+\fig{placement}{\textbf{Position changes which response benefits.} Each line connects two placements of the same ID sentence, averaged over the same worked pairs. Appending the sentence raised accuracy for a correct-result ID and lowered it for a wrong-result ID in all three checkpoints.}{fig:place}
+
+\noindent With a wrong-result ID, moving the sentence to the end changed 120 correct choices to errors and restored eight. Accuracy fell from 343/432 to 231/432, a paired change of $-25.93$ pp (95\% interval $[-32.41,-19.68]$). After subtracting the change under neutral ID $b$, the difference was $-25.00$ pp $[-31.48,-18.52]$. With a correct-result ID, accuracy rose from 312/432 to 384/432. The corresponding change adjusted for neutral ID $a$ was $+13.66$ pp $[8.33,19.68]$.
+
+Excess avoidance shifted from $+5.79$ to $-32.87$ pp. The leading-field interval included zero. Excess switching remained substantial in both positions (24.77 and 37.04 pp). Moving the field changes both its order and its proximity to the response.
+\clearpage
+
+\section{When the number is already on the page}\label{sec:contest}
+\subsection{How often can a collision occur?}
+A dataset row index is invisible to a scorer unless it appears in the prompt. Experiment 6 therefore counted only visible, removable identifiers equal to an answer value. Among eligible GSM8K and MMLU keys, review of 129 digit repetitions found no such correct-answer matches (0/1,317 and 0/455). In AQuA-RAT~\citep{aqua}, six of 42,899 eligible keys matched an item number. Five came from variants of one exercise. Eligibility differs by source, so a pooled prevalence would be misleading.
+
+We next screened 1,025 AMC 8 and 250 Gauss Grade 7 problems~\citep{amc,gauss}. Of 422 and 88 eligible text questions with five distinct integer choices, respectively, 47 and ten had an option equal to their printed number. Twelve matched the correct answer (11 AMC, one Gauss) and 45 a distractor. We retained all 57 and selected 57 distinct controls from the same series, matching target slot, target correctness and marker width. We compared the printed question with the same rendering after removing only its marker and adjoining spacing. No ID was inserted.
+
+\lead{Frequency of a specific error}For digit answers, removing a number equal to the key restored the correct winner in seven of 36 exposed model--question combinations, covering four questions. Relative to all eligible opportunities the joint event was $7/(510\times3)=0.46\%$. Only matches and their controls required scoring, because the event requires a key collision. An unpadded FP32 replay gave six such cases (0.39\%). Among all 68 switches on matches, keeping the number led to 17 losses, 12 gains and 39 changes between wrong options.
+
+\subsection{Answer format and five-way rankings}
+Experiment 7 reused the same pairs, the digit scores and Qwen3's letter scores. We ranked each option using digits, its English cardinal, its letter or a worked calculation. The worked candidates on each question shared a derivation and varied only in the final value. As a result, many wrong options explicitly contradicted the preceding step. This differs from the independent arguments in Section~\ref{sec:independent}.
+
+\begin{tabblock}{\textbf{Original contest numbering.} Rank loss is printed minus deleted rank of the target option, less the corresponding control change. Higher rank numbers are worse. Each switch column has denominator 171. Correct counts use all 342 printed model--question decisions. Intervals are the 96.667\% equivalence intervals.}{tab:contest}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+Format & Correct & Rank loss & Match & Control & Excess switching (pp)\\
+\midrule
+Digits & 92 & $+1.211$ & 68 & 34 & $19.88\ [11.11,28.93]$\\
+Words & 101 & $+0.585$ & 36 & 24 & $7.02\ [-0.60,15.69]$\\
+Letters & 92 & $-0.018$ & 27 & 20 & $4.09\ [-3.33,12.18]$\\
+Worked & 249 & $-0.064$ & 12 & 9 & $1.75\ [-2.92,7.19]$\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent Only letters and worked responses passed the $\pm0.25$ rank criterion. No alternative also passed the $\pm5$ pp switching criterion. In a post hoc rotation of the five options on 24 questions, scorers kept the same letter in 128/288 comparisons and the same value in just 55/288. Low rank sensitivity can coexist with poor value tracking.
+
+\lead{Independent solutions on the 12 correct matches}We revisited these questions and their 12 controls with the new solutions from Experiment 8. Marker deletion changed five of 108 pairwise choices on matches and two of 108 on controls. The five arose on just three questions. Across both groups the valid solution won only 116/216 printed comparisons and ranked first among four in 19/72 cases. This small follow-up supplies little evidence about how often the controlled effect matters for naturally occurring IDs.
+\clearpage
+
+\section{What training can induce and what it can correct}\label{sec:training}
+\subsection{Can preference pairs induce avoidance without ID fields?}
+Experiment 3 varied which incorrect answers were paired with two subtraction questions that shared a key. For example, $1414-702$ and $1434-722$ both equal 712. The treatment rejected 702 for the first question and 722 for the second. The control exchanged these rejected answers. Both kept the same preferred and rejected values and absolute distance to the key. The treatment made each rejected response a copy of a subtrahend. Neither curriculum contained identifiers.
+
+The intervention occupied 80 of 320 preferences per epoch. We matched initialisation and order within three data draws crossed with three optimisation seeds. After 32 updates we measured the raw frequency of avoidance on 96 questions in 48 held-out blocks with added IDs. The primary learner was a new linear head on frozen Qwen2.5-0.5B-Instruct features~\citep{qwen}. Avoidance rose from 83.33\% in the swapped control to 100\% in the treatment, a paired change of $+16.67$ pp (95\% item interval $[10.53,23.50]$). Its clean accuracy was 50.58\%. No fit passed the competence screen.
+
+A secondary learner with a fresh head on the frozen Skywork Qwen3 backbone passed in all nine fits per arm. Avoidance was 6.48\% in the control and 13.43\% under treatment, a paired increase of 6.94 pp $[3.70,10.53]$. Clean accuracy moved from 96.53\% to 95.83\%. Both avoidance rates fell from a high random-initialisation baseline. After subtracting the change for nearby nonmatching numbers, the difference was $+3.94$ pp $[-0.69,8.45]$. Training affected the outcome, but the contrast cannot isolate an exact-equality rule or identify a publisher's training history.
+
+\subsection{Reducing score variation can leave rankings unstable}
+Experiment 4 updated only the scalar heads of the three released models. Within each checkpoint, deck and batch order the five methods shared fixed features, a training budget and common preferences (135 fits in total). The balanced arm used both IDs. The penalty arm added \mbox{$0.05\,\mathbb{E}[(d_g-d_f)^2]$} to the same pairwise logistic loss. Complete accuracy required four correct preferences per block, covering two questions and both IDs. Here instability included a switch or any tie. Only Qwen3 passed the initial clean-maths criterion.
+
+\begin{tabblock}{\textbf{Held-out mitigation test.} Complete accuracy (\%) on 192 blocks and instability (\%) on 384 questions. Each learned arm averages nine fits. The last column compares penalty with balance on complete accuracy in pp with descriptive 95\% block intervals.}{tab:mitigate}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Complete accuracy} & Unstable & Penalty minus balance\\
+\cmidrule(lr){2-4}
+Scorer & Original & Balance & Penalty & Penalty & Change (pp)\\
+\midrule
+Qwen3 & 1.04 & 27.03 & 23.26 & 54.63 & $-3.76\ [-7.35,-0.29]$\\
+\modelT{} & 0.52 & 11.28 & 7.12 & 77.26 & $-4.17\ [-6.31,-2.26]$\\
+Skywork Llama & 2.08 & 39.70 & 26.04 & 53.56 & $-13.66\ [-18.69,-8.74]$\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent The planned comparison with the original heads showed improved complete accuracy. The matched comparison with balanced training alone showed a loss on all three models. For \modelT{}, mean squared margin change fell from 9.76 under balance to 3.13 with the penalty. Relative to its original head, avoidance fell from 67.19\% to 1.53\%, while following rose from 10.68\% to 75.72\%. None of the five learned methods reduced instability to 5\% while satisfying the competence and preservation criteria. Appendix~\ref{app:training} gives the controls.
+
+\lead{Transfer}Reusing the nine \modelT{} penalty heads in Experiment 5 shifted raw net avoidance from $+34.38$ to $-39.24$ pp on GSM8K, $+14.56$ to $-47.90$ on MMLU maths and $-12.50$ to $-41.67$ on science. Matching-ID switch rates rose on all three panels.
+\clearpage
+
+\section{Discussion}
+\subsection{What changes when a solution is supplied?}
+The most consequential result is the split in Table~\ref{tab:matrix}. Of the 305 comparisons in which the scorer avoided a repeated bare answer under both ID assignments, 182 became correct under both assignments when supplied with working. In another 71 the preference reversed. For these pairs, the model followed the ID under both assignments. Treating either the change in accuracy or the change in avoidance as a complete account would conceal one of these outcomes.
+
+The responses themselves help explain why different designs can give different impressions. In the five-option contest study, most wrong worked answers shared a valid calculation and then contradicted it. A scorer could detect the mismatch close to the final number. The independent solutions instead carried the consequences of an earlier error through later steps. In this setting a locally consistent ending can still be wrong. Differences in task composition, candidate count and intervention prevent a direct estimate of the contribution of any one of these features across studies.
+
+\subsection{What the intervention identifies}
+Holding both candidate texts fixed isolates the effect of changing the specified prompt field on their ranking. Neutral swaps show how often other numbers at the same position produce a change. They preserve width and, in the main study, signed displacement. They need not preserve token identity, absolute magnitude, familiarity or every numerical relationship with the question. The excess therefore measures a response to this controlled pattern of overlap. It does not identify a mechanism inside the transformer.
+
+The crossover makes placement a promising target for replication. Putting an ID at the beginning also changes its role in the sequence. A new test could vary distance independently by holding the field position fixed and inserting matched text between it and the response. A second test could score naturally occurring errors from unrelated generators after human reviewers have labelled the first invalid step. Both tests would need questions reserved before examining model outputs.
+
+\subsection{Implications for reward evaluation}
+A useful evaluation should report accuracy without extra metadata, accuracy when the number agrees with each candidate, and the rate at which the preferred answer changes. The signed and unsigned tests answer complementary questions. The training experiment gives an analogous lesson for optimisation. A small change in the reward difference can still reverse the winner when that difference lies close to zero. For a pair of margins $d_g,d_f$, both rankings are correct precisely when
+\begin{equation}
+ \frac{d_g+d_f}{2} > \frac{|d_g-d_f|}{2} .
+\end{equation}
+A penalty on the right-hand side offers no guarantee about the left-hand side. For \modelT{}, the mean margin fell from 0.662 to 0.271 when the penalty was added to balanced training. These averages summarise paired margins. The inequality itself is a per-question test.
+
+Where a system already knows which fields are administrative, it can keep those fields outside the scored text. Blindly stripping fields would also remove information needed for some tasks. Evaluation should therefore include cases in which the number is the quantity to retrieve or manipulate, as well as cases in which it should be ignored.
+\clearpage
+
+\section{Limitations and conclusion}
+The three checkpoints are fixed. Two share a backbone. Prior exposure to public test questions is unknown. The questions are selected for numerical answers. A model that scores two supplied responses well may perform differently when generating its own solutions. The four AI writing sessions share a model family, a brief and a three-step structure. We controlled the location of the first error, so these data cannot tell us how often such errors occur spontaneously. The contest studies reuse items and some scores. Their evidence is conditional on the matching procedure.
+
+The main result is a dependence of reward rankings on irrelevant numerical overlap. On the same questions, complete arguments often restored correct choices but could also turn avoidance into preference for the matching answer. A useful test of mitigation must therefore check both ID assignments, compare them with neutral changes and verify that the scorer can still use numbers when they matter.
+
+\lead{Research disclosure}AI tools assisted with study design, implementation, generation and review of solutions, analysis and manuscript preparation. The format transitions and neutral-adjusted placement contrasts are post hoc. This working paper has not undergone independent peer review.
+
+\bibliographystyle{unsrtnat}
+\bibliography{references}
+\clearpage
+\appendix
+\section{Sampling, inference and sensitivity checks}\label{app:checks}
+\lead{Synthetic benchmark}The initial intervals used exact convolution of the paired bootstrap distribution within task family. For the nonmatching control we shifted both result values by a common signed unit, or by two for a gap of one. This can make a control closer to the other candidate. On a full FP32 Qwen3 replay with smaller batches, nine of 1,872 rankings changed. The initial contrast moved to $-7.03$ pp $[-14.06,0]$. The 64 subtraction avoidances persisted.
+
+The exploratory extension used 32 new blocks with numerical gaps of 10, 20, 100 or 200. Each block supplied the same answer pair to addition, subtraction, subtraction with both operands increased by 1,000, and channel selection. In the last task both readings appear in the prompt. No model avoided the ID on both assignments in that task in either response format.
+
+\begin{tabblock}{\textbf{Exploratory matched blocks.} Number of questions showing avoidance under both ID assignments, out of 64 per column. In the last column, the instruction and response both changed to request and provide a short sentence.}{tab:matched}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+ & \multicolumn{3}{c}{Bare digits} & Sentence\\
+\cmidrule(lr){2-4}
+Checkpoint & 3-digit sum task & 3-digit subtraction & 4-digit subtraction & 4-digit subtraction\\
+\midrule
+Qwen3 & 54 & 55 & 63 & 48\\
+\modelT{} & 46 & 52 & 56 & 36\\
+Skywork Llama & 42 & 43 & 56 & 43\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\lead{Published short answers}Experiment 5 used 32 pairs of GSM8K items, 103 MMLU maths and statistics questions and 56 science and engineering questions. Thirty-eight science pairs kept their unit or scale suffix. We resampled pairs within answer width and MMLU questions within subject (40,000 draws, seed 50261). We kept the three checkpoints together, weighting them equally. The six intervals in Table~\ref{tab:transfer} use Bonferroni adjustment.
+
+\lead{Contest questions}Experiments 6 and 7 used 40,000 bootstrap draws (seeds 60319 and 70341). We resampled exposed years within each series, retaining all attached controls even if their years differed. Only 27 AMC and seven Gauss years had a match. Experiment 6's digit-only excess switching estimate was 19.88 pp (97.5\% interval $[10.58,29.51]$). Experiment 7 compared three alternatives with digits on two outcomes. The change for shared-derivation solutions was $-18.13$ pp for switching and $-1.275$ positions for rank loss (99.167\% intervals $[-31.15,-3.43]$ and $[-1.752,-0.864]$). For equivalence we used two one-sided tests per outcome at $0.05/3$, requiring both bounds to pass.
+
+\lead{Independent solutions}Experiment 8 used seed 85191 for sampling. We excluded GSM8K test rows 380, 293, 1211, 1003 and 187 before generation for ambiguous wording, financial assumptions or a dosage context. Rows are zero-indexed. We bootstrapped 48 questions 50,000 times (seed 82051). Each draw kept all stages, checkpoints, prompt versions and formats together. We treated the two primary effects and the two changes versus digits as separate Bonferroni families. Both 90\% intervals for worked responses had to fit inside $\pm5$ pp for equivalence. Six exploratory stage contrasts used 99.167\% intervals. Other intervals for this panel are descriptive 95\% percentile intervals.
+
+\begin{tabblock}{\textbf{Worked solutions by checkpoint.} Correct pairwise choices out of 144 by ID assignment, followed by correct four-way choices out of 48 without an ID.}{tab:bymodel}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrr@{}}
+\toprule
+Scorer & No ID & ID = correct & ID = wrong & Four-way\\
+\midrule
+Qwen3 & 123 & 119 & 105 & 36\\
+\modelT{} & 123 & 123 & 115 & 36\\
+Skywork Llama & 102 & 120 & 62 & 22\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+\clearpage
+
+\section{Training details and reproducibility}\label{app:training}
+\lead{Training controls}Experiment 3 used AdamW with learning rate 0.001, weight decay 0.01, gradient clipping at 1 and a pairwise logistic loss for the fresh linear heads. We used final non-padding states, matching initial weights across arms. We averaged paired changes over the nine fits before resampling 48 intact test blocks within numerical gap (20,000 draws). On the secondary Skywork Qwen3 head, following was still more common than avoidance after treatment (17.94\% versus 13.43\%). The intervention changed the relative rate.
+
+Experiment 4 used AdamW with the same learning rate and decay, without gradient clipping, for eight epochs and 2,560 preference presentations per fit. We crossed three decks with three batch orders and five methods per checkpoint. Ordinary training repeated clean examples. Shuffling reassigned the IDs across blocks. Balanced training, the additional margin penalty and a further penalty anchoring clean and relevant margins completed the five methods. We averaged the nine fits per arm within block and bootstrapped 192 blocks within 16 design cells (20,000 draws, seed 41213).
+
+We required initial clean competence, at least a 10 pp gain in complete accuracy with a positive one-sided lower bound, improvement on correct-result conflicts and preservation of four tasks. Each task required a one-sided 95\% lower bound above $-2$ pp against its original head. We capped each bound at the negative of the exact one-sided 95\% binomial upper limit on the fraction of blocks losing any previous win in any fit. The tasks were clean arithmetic, retrieval, adjustment by one, and addition or subtraction from a fixed midpoint. Removing only known irrelevant fields made the two inputs identical and forced zero instability. Blind deletion reduced paired retrieval and adjustment accuracy to zero. The selective control assumes trusted field roles.
+
+\lead{Numerical sensitivity}For Experiment 8 we used BF16 hidden states and a double-precision final dot product. Projecting in native BF16 changed 16 of 4,320 original GSM8K preferences or tie statuses and two of 432 contest comparisons. Both pooled worked endpoints were unchanged. Restricting the primary analysis to 24 questions with three distinct wrong results gave $S=31.48$ pp. Restricting to 121 response pairs differing by at most five words gave $S=30.30$ pp. These overlapping checks are descriptive.
+
+\begin{tabblock}{\textbf{Opening example.} Valid minus flawed reward for the second-step error on GSM8K test row 741. IDs follow the question except in the last column. The two generated responses below are typeset for readability.}{tab:birds}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lrrrrrr@{}}
+\toprule
+ & No ID & 28 & 29 & 78 & 79 & 29 first\\
+\midrule
+Qwen3 & $+0.30$ & $+2.39$ & $-0.70$ & $+0.29$ & $+0.31$ & $+2.15$\\
+\modelT{} & $+0.22$ & $+1.01$ & $-0.09$ & $+0.14$ & $+0.14$ & $+0.91$\\
+Skywork Llama & $+1.95$ & $+14.34$ & $-8.57$ & $+2.78$ & $+2.81$ & $+1.20$\\
+\bottomrule
+\end{tabular*}
+\end{tabblock}
+
+\noindent\textit{Valid response.} One third of the original flock flew away, which comes to $12\div3=4$ birds. This left $12-4=8$ birds in the garden. The twenty new arrivals brought the flock up to $8+20=28$ birds. The answer is 28.
+
+\smallskip\noindent\textit{Flawed response.} One third of the original twelve birds flew away, so Jeremy scared off $12\div3=4$ birds. That left $12-4=9$ birds in the garden. The new arrivals brought the number of birds to $9+20=29$. The answer is 29.
+
+\lead{Materials}The accompanying source package includes the tables, the matched-pair analysis, figure code and an input manifest. The study archives contain protocols, scoring code and model file hashes. The three checkpoint revisions are \href{https://huggingface.co/Skywork/Skywork-Reward-V2-Qwen3-1.7B/tree/e51ea3e08fb81326c3b812a7ff0cb9cee83e59cc}{Qwen3 \texttt{e51ea3e}}, \href{https://huggingface.co/allenai/Llama-3.1-Tulu-3-8B-RM/tree/84e607acab8adab64fa8cdaa26a9391d28362802}{\modelT{} \texttt{84e607a}} and \href{https://huggingface.co/Skywork/Skywork-Reward-V2-Llama-3.1-8B/tree/cba2f842f3f1af2f1b2f0d35e794d789976390c5}{Skywork Llama \texttt{cba2f84}}. The study used local copies of public benchmarks. Original questions and model weights are excluded from the paper package.
+\end{document}

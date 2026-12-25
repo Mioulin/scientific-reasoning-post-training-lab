@@ -1,0 +1,2026 @@
+{
+  "a": {
+    "T00": [
+      "A quarter of the 40 sales accounts for 10 smart TVs.",
+      "Analogue sets account for another 40 ÷ 8 = 5 sales, making 15 sales between those two types.",
+      "Subtracting these from the total leaves 40 − 15 = 35 OLED TVs.",
+      35,
+      "The subtraction drops the tens digit of 15."
+    ],
+    "T01": [
+      "The four half-cup plants need 2 cups altogether and the eight full-cup plants need 8 cups.",
+      "That leaves 20 − 4 − 8 = 8 plants, using 8 ÷ 4 = 2 cups.",
+      "Crista needs 2 + 8 + 2 = 12 cups daily.",
+      12,
+      "In quarter cups the requirements are 8, 32 and 8, totalling 48 quarters."
+    ],
+    "T02": [
+      "The birds that stay behind make up a third of the original flock.",
+      "That gives 12 ÷ 3 = 4 birds still in the garden after the stone lands.",
+      "When the new birds arrive the flock grows to 4 + 20 = 24.",
+      24,
+      "One third flew away, leaving two thirds behind."
+    ],
+    "T03": [
+      "Half of the 40 white shirts have no collar, which gives 20 shirts.",
+      "Of the 50 floral shirts, 20% have buttons, so 50 − 10 = 40 have none.",
+      "There are 40 − 20 = 20 more buttonless floral shirts than collarless white shirts.",
+      20,
+      "The number with buttons is 20 shirts, not 20 per cent."
+    ],
+    "T04": [
+      "The 2 yards for 4 small masks work out at 4 ÷ 2 = 2 yards per small mask.",
+      "Each large mask takes 2.25 ÷ 3 = 0.75 yards, so eight use 6 yards.",
+      "The whole class needs 20 × 2 + 6 = 46 yards.",
+      46,
+      "The first ratio gives masks per yard rather than yards per mask."
+    ],
+    "T05": [
+      "Ellen pays $100 + $5 = $105 for the leggings and frame.",
+      "Lani pays $100 for the two bathrobes together and $30 for the sunglasses, making $130.",
+      "Their combined spending comes to $105 + $130 = $235.",
+      235,
+      "The $100 price applies to each robe."
+    ],
+    "T06": [
+      "On Tuesday Walt covers six times Monday’s distance, or 6 × 4 = 24 miles.",
+      "His first two walks together cover 4 + 24 = 28 miles.",
+      "That leaves 41 − 28 = 13 miles for Wednesday.",
+      13,
+      "Removing Wednesday’s 13 miles gives 28, exactly seven Monday walks."
+    ],
+    "T07": [
+      "The five tomato plants yield 5 × 22 = 110 tomatoes.",
+      "Each of the eight other plants produces four aubergines, making 8 × 4 = 32 aubergines.",
+      "The garden produces a total of 110 + 32 = 132 fruits.",
+      132,
+      "The ten in 110 is lost when adding 32."
+    ],
+    "T08": [
+      "The brownies bring in 43 × $3 = $129 for the charity.",
+      "The cheesecake sales raise another 23 × $4 = $92.",
+      "Combining the two amounts gives Tommy a total of $129 + $92 = $221.",
+      221,
+      "At $3 each the 66 slices yield $198, plus a $23 cheesecake premium."
+    ],
+    "T09": [
+      "The three hotel nights cost Helen 3 × $80 = $240.",
+      "At 10% of the hotel bill, a single bus journey costs 0.1 × $240 = $24.",
+      "Her total for the accommodation and seven fares is $240 + 7 × $24 = $408.",
+      408,
+      "A fare is based on one night’s charge."
+    ],
+    "T10": [
+      "Together the sites publish an average of 20 + 10 = 30 articles each day.",
+      "February contains exactly four weeks of seven days, with 7 × 30 = 210 articles per week.",
+      "Multiplying the weekly figure by four gives 4 × 210 = 810 articles.",
+      810,
+      "The ten extra articles each week must be counted four times."
+    ],
+    "T11": [
+      "Dividing the $12 price by the usual 100 pods gives a regular cost of $0.10 per wash.",
+      "A dollar would therefore buy 10 washes at the regular rate.",
+      "With 20% more washes for the same price, that becomes 10 × 1.2 = 12 cycles.",
+      12,
+      "The regular cost is $0.12 per wash."
+    ],
+    "T12": [
+      "Five per cent of the initial $120 is $6, so the price after one year is $126.",
+      "Applying the same percentage to each new price gives $126 × 1.05² = $138.915 after three years.",
+      "Rounded to the nearest dollar the price is $139.",
+      139,
+      "Each annual increase is based on the original $120."
+    ],
+    "T13": [
+      "The seven pizzas provide 7 × 8 = 48 slices altogether.",
+      "Counting Henry as well as his three friends gives four people at lunch.",
+      "Sharing the slices equally gives each person 48 ÷ 4 = 12 slices.",
+      12,
+      "Seven lots of eight make 56."
+    ],
+    "T14": [
+      "Mark scores 20 fewer than Richie, giving him 80 − 20 = 60 goals.",
+      "Anna trails Richie by 45 goals, so her tally is 80 − 45 = 35.",
+      "The three players score 80 + 60 + 35 = 175 goals altogether.",
+      175,
+      "Three scores of 80 less the two deficits give 240 − 65 = 175."
+    ],
+    "T15": [
+      "Downloads rise to 3 × 60 = 180 in the second month.",
+      "The third month sees a fall of 30% of 180, amounting to 54 downloads.",
+      "Adding the monthly figures gives 60 + 180 + 54 = 294 downloads.",
+      294,
+      "The fall of 54 is used as the third month’s total."
+    ],
+    "T16": [
+      "Removing Lily’s seven extra insects from the total leaves 43 − 7 = 32 insects.",
+      "Bodhi found twice David’s number, so the adjusted total represents four equal shares of 32 ÷ 4 = 8.",
+      "Adding Lily’s extra insects back gives her 8 + 7 = 15.",
+      15,
+      "The initial subtraction should leave 36 insects."
+    ],
+    "T17": [
+      "Gomer eats 23 − 5 = 18 scoops of mashed potatoes.",
+      "The recipe yields 3 − 1 = 2 scoops from 6 − 3 = 3 potatoes, giving 2 ÷ 3 potatoes per scoop.",
+      "Multiplying by this rate gives 18 × 2/3 = 12 potatoes.",
+      12,
+      "The ratio of scoops to potatoes is used in place of potatoes per scoop."
+    ],
+    "T18": [
+      "Jeff sends 8 × 12 = 96 glasses and 4 × 12 = 48 plates, making 144 items.",
+      "The breakages account for 10 + 6 = 16 items altogether.",
+      "Subtracting the broken items leaves Jeff with 144 − 16 = 138 usable items.",
+      138,
+      "The final subtraction omits the ten broken glasses."
+    ],
+    "T19": [
+      "The third book measures 50 − 5 = 45 mm across its spine.",
+      "The fourth book is twice the thickness of the first, measuring 2 × 31 = 62 mm.",
+      "Together the books occupy 31 + 50 + 45 + 62 = 188 mm.",
+      188,
+      "Grouping related books gives 3 × 31 + (2 × 50 − 5) = 93 + 95."
+    ],
+    "T20": [
+      "Jamal has 52 − 8 = 44 apples, giving the two of them 96 apples in total.",
+      "He has 44 − 4 = 40 bananas and Andrea has half that number, or 20.",
+      "The combined fruit count is 96 + 40 + 20 = 156.",
+      156,
+      "Jamal has four more bananas than apples."
+    ],
+    "T21": [
+      "Marcia has two more pets than Cindy, giving her 4 × 2 = 8 pets.",
+      "Jan’s three times as many pets amount to 3 × 8 = 24.",
+      "All three together have 4 + 8 + 24 = 36 pets.",
+      36,
+      "Two more calls for adding two to four."
+    ],
+    "T22": [
+      "Four cups for each of the 30 children comes to 30 × 4 = 120 cups.",
+      "At ten cups per box, Greg needs 120 ÷ 10 = 12 boxes.",
+      "Buying them at the sale price costs 12 × $1.25 = $15.",
+      15,
+      "Every $5 buys four boxes making 40 cups, so $15 covers 120 cups."
+    ],
+    "T23": [
+      "Tobias eats 60 × 2/5 = 24 pieces on day one, leaving 60 − 24 − 10 = 26 after day two.",
+      "On day three he eats 7/13 of 26, which is 14 pieces.",
+      "His total over the three days is 24 + 10 + 14 = 38 pieces.",
+      38,
+      "The final addition loses ten pieces."
+    ],
+    "T24": [
+      "Carl has four times Sean’s collection, or 4 × 56 = 224 marbles.",
+      "Sean has half of Cal’s number, so Cal has 2 × 56 = 112 marbles.",
+      "Combining all the collections gives 224 + 112 + 56 = 392 marbles.",
+      392,
+      "The requested pair excludes Sean."
+    ],
+    "T25": [
+      "Changing suppliers cuts the price of each tomato by $0.50 − $0.40 = $0.20.",
+      "Selling 500 a day therefore saves the vendor 500 × $0.20 = $100 each day.",
+      "Across seven days the saving comes to 7 × $100 = $700.",
+      700,
+      "The unit saving is ten cents."
+    ],
+    "T26": [
+      "After setting aside her two packs Anne has 15 − 2 = 13 packs to share.",
+      "With 60 sweets in a pack she has 13 × 60 = 720 sweets available.",
+      "Dividing the sweets among ten friends gives each one 720 ÷ 10 = 72 sweets.",
+      72,
+      "Thirteen lots of 60 total 780."
+    ],
+    "T27": [
+      "The four friends start with 4 × 2 = 8 balloons, and Maria’s own balloon brings that to 9.",
+      "Her mum gives the five girls another 5 × 3 = 15 balloons.",
+      "The girls now have 9 + 15 = 24 balloons.",
+      24,
+      "Each friend ends up with five and Maria with four, giving 20 + 4."
+    ],
+    "T28": [
+      "Jamie earns 8 × $20 = $160 for her regular hours.",
+      "The extra 11 − 8 = 3 hours pay 1.5 × $20 = $30 each.",
+      "Her total pay for Tuesday is $160 + 3 × $30 = $250.",
+      250,
+      "Eleven base hours pay $220 and the three $10 premiums add $30."
+    ],
+    "T29": [
+      "The soil takes Bill 24 ÷ 4 = 6 hours to dig through.",
+      "In clay he manages 2 feet an hour, so that layer takes 8 ÷ 2 = 4 hours.",
+      "Adding the times for the two layers gives 6 + 4 = 12 hours.",
+      12,
+      "Six hours plus four hours makes ten."
+    ],
+    "T30": [
+      "At the low setting the temperature falls by 3 degrees each hour, giving a drop of 9 degrees.",
+      "Four hours on high add another 4 × 3 = 12 degrees of cooling.",
+      "The room regains 4 degrees, leaving it 9 + 12 − 4 = 17 degrees cooler.",
+      17,
+      "The low setting cools by 2 degrees per hour."
+    ],
+    "T31": [
+      "Monday’s takings account for 56 ÷ 4 = 14 apples.",
+      "Doubling Monday’s yield gives 2 × 14 = 28 apples for Wednesday.",
+      "Putting those two days together with Tuesday’s 12 gives 14 + 12 + 28 = 54 apples.",
+      54,
+      "Wednesday doubles Tuesday’s yield, not Monday’s."
+    ],
+    "T32": [
+      "One fifth of 1,000 beds is 200, leaving 800 beds initially free.",
+      "Two weeks cover ten working days, during which 10 × 50 = 500 patients arrive.",
+      "With one bed per admission that leaves 800 − 500 = 300 beds free.",
+      300,
+      "Daily admissions also occur on the four weekend days."
+    ],
+    "T33": [
+      "Claire earns 12 badges in a year, so Wendy earns 3 × 12 = 36.",
+      "Amber needs two months per badge and earns 12 ÷ 2 = 6 badges.",
+      "Wendy earns 36 − 6 = 30 more badges than Amber.",
+      30,
+      "Every two months the difference grows by five badges, over six such periods."
+    ],
+    "T34": [
+      "The glee club leaves 30% of 20 pizzas, which is 6 pizzas.",
+      "The football team orders 40 pizzas and leaves 20% of them, or 8 pizzas.",
+      "Together the two groups have 6 + 8 = 16 pizzas left.",
+      16,
+      "Adding six and eight gives fourteen."
+    ],
+    "T35": [
+      "Each sandwich needs two slices, so ten sandwiches require two of the $3 loaves.",
+      "Adding the cheese and condiments gives a cost of 2 × $3 + $30 = $36.",
+      "The truck takes $70 and clears $70 − $36 = $34.",
+      34,
+      "The stated yield already allows for both slices in each sandwich."
+    ],
+    "T36": [
+      "Frank’s starting collection of 200 pairs corresponds to 400 individual shoes.",
+      "The new pairs add 2 × (5 + 15 + 30) = 100 shoes by Friday.",
+      "After Saturday’s clear-out he has 400 + 100 − 180 = 320 shoes left.",
+      320,
+      "The initial 200 already counts individual shoes."
+    ],
+    "T37": [
+      "Each day the shop sells 26 ÷ 2 = 13 individual sunflowers and 56 ÷ 8 = 7 bouquets.",
+      "The bouquets contain 7 × 12 = 84 sunflowers per day.",
+      "Counting three days of bouquets and the loose flowers gives 3 × 84 + 13 = 265 sunflowers.",
+      265,
+      "The individual flowers are sold daily as well."
+    ],
+    "T38": [
+      "The four twin sets need 4 ÷ 2 = 2 loads each week.",
+      "The king set takes a separate load, bringing the weekly count to 2 + 1 = 3.",
+      "Over 52 weeks Greg washes 52 × 3 = 156 loads.",
+      156,
+      "The year contains 104 twin loads plus 52 king loads."
+    ],
+    "T39": [
+      "Half the length of Indras’ name is 6 ÷ 2 = 3 letters.",
+      "Four more than this means her sister’s name has 4 × 3 = 12 letters.",
+      "Counting both names gives 6 + 12 = 18 letters altogether.",
+      18,
+      "The comparison calls for adding four to three."
+    ],
+    "T40": [
+      "Jasper has half as many blue tubes, so Ben’s 4 tubes correspond to 4 × 2 = 8 for Jasper.",
+      "His yellow paint amounts to 3 × 3 = 9 tubes.",
+      "His two colours together account for 8 + 9 = 17 tubes.",
+      17,
+      "The blue count needs to be halved."
+    ],
+    "T41": [
+      "The three hours from 8 am to 11 am contain 180 minutes.",
+      "Taking off the 30-minute break leaves 150 minutes, enough for 15 ten-minute periods.",
+      "At $5 per period Susan earns 15 × 5 = $75.",
+      75,
+      "At $30 an hour, two and a half hours pay $60 + $15."
+    ],
+    "T42": [
+      "Carlos earns 7 × $1.50 = $10.50 in lemon sales each year.",
+      "Allowing $3 for water and $3 for feed leaves him $10.50 − $6 = $4.50 a year.",
+      "He recovers $90 in 20 years, so the first profitable year is year 21.",
+      21,
+      "The $3 annual expense covers water and feed jointly."
+    ],
+    "T43": [
+      "During the first four hours Patrick sells 4 × 15 = 60 cups and collects 60 × $0.50 = $30.",
+      "The last two hours bring sales of 2 × 10 = 20 cups at $0.60 each.",
+      "His takings are therefore $30 + 20 × $0.60 = $36.",
+      36,
+      "Twenty cups at sixty cents contribute twelve dollars."
+    ],
+    "T44": [
+      "Each additional phone costs half of $20, which is $10.",
+      "The five phones on the plan therefore add 5 × $10 = $50 in extra charges.",
+      "Including the main charge brings the bill to $20 + $50 = $70.",
+      70,
+      "Only four of the five phones are additional."
+    ],
+    "T45": [
+      "The two heavier tuna weigh 56 + 46 = 102 kg between them.",
+      "The final tuna brings the catch to 102 + 26 = 128 kg.",
+      "Selling the whole catch at half a dollar per kilogram earns 128 ÷ 2 = $64.",
+      64,
+      "The fish sell individually for $28, $23 and $13, also totalling $64."
+    ],
+    "T46": [
+      "The cheese and ham share 2 ounces equally, leaving one ounce of each ingredient.",
+      "Together they supply 120 + 40 = 160 calories, while the eggs supply 6 × 75 = 450.",
+      "The omelette contains 450 + 160 = 610 calories.",
+      610,
+      "The cheese alone weighs two ounces and the ham weighs another two."
+    ],
+    "T47": [
+      "John has 3 × 60 = 180 minutes before dinner.",
+      "Maths and history take 20 minutes each, while reading takes 40 minutes, giving 80 minutes of homework.",
+      "Subtracting his homework time leaves him 180 − 80 = 120 minutes for a nap.",
+      120,
+      "Subtracting eighty from 180 leaves 100."
+    ],
+    "T48": [
+      "The final 6 in the product means the two units digits multiply to exactly 6.",
+      "The upper number ends in 2 and the lower one ends in B, giving 2B = 6.",
+      "Dividing by 2 fixes the missing digit at B = 3.",
+      3,
+      "The units product can be 16 with a carry. The full multiplication is 82 × 78."
+    ],
+    "T49": [
+      "The nine integers sum to 9 × 10 ÷ 2 = 45.",
+      "Removing one of them leaves a total between 36 and 44, where the only square is 36.",
+      "Taking the square root of that total gives the missing number as 6.",
+      6,
+      "The missing addend is the difference from 45, not the square root."
+    ],
+    "T50": [
+      "At five children per can, the 15 children use 15 ÷ 5 = 3 cans.",
+      "That leaves 5 − 3 = 2 full cans available for the adults.",
+      "Three adult portions per can give enough soup for 2 × 3 = 6 adults.",
+      6,
+      "Fifteen children use the equivalent of nine of the original fifteen adult portions."
+    ],
+    "T51": [
+      "Four pennies and one nickel let Freddie make every amount from 0 to 9 cents.",
+      "To cover the ten possible tens digits independently, he needs a separate dime for each digit.",
+      "Counting these with the small change gives a minimum of 10 + 4 + 1 = 15 coins.",
+      15,
+      "A separate dime per digit is unnecessary. Two dimes and three quarters extend the 0–9 range through 104."
+    ],
+    "T52": [
+      "At most three $5 notes fit into $17 because four would already cost $20.",
+      "For each count from zero to three, the balance can be filled with $2 notes.",
+      "The four choices for the number of $5 notes therefore give 4 combinations.",
+      4,
+      "Zero or two $5 notes leave an odd balance."
+    ],
+    "T53": [
+      "The twelve orders supply 18 − 12 = 6 extra portions.",
+      "Each order provides 18 ÷ 12 = 1.5 portions, so dividing the surplus by 1.5 counts the spare orders.",
+      "They can drop 6 ÷ 1.5 = 3 orders, leaving 12 − 3 = 9 meals.",
+      9,
+      "Six divided by one and a half is four."
+    ],
+    "T54": [
+      "To get the next palindrome, increase both outer digits by one and keep the middle pair unchanged.",
+      "That changes the two 2s to 3s, giving the year 3003.",
+      "The product of its four digits is 3 × 0 × 0 × 3 = 0.",
+      0,
+      "The inner pair can increase first, giving 2112."
+    ],
+    "T55": [
+      "The first digit must be 2 or 4, since a leading zero would shorten the number.",
+      "The other non-zero digit can occupy any of the three remaining places, with zeros filling both gaps.",
+      "There are 2 × 3 = 6 different numbers.",
+      6,
+      "The list is 2004, 2040, 2400, 4002, 4020 and 4200."
+    ],
+    "T56": [
+      "Picking three starters from four players leaves exactly one player on the bench.",
+      "Each choice of substitute determines a different trio, and the order within that trio makes no difference.",
+      "Any of the four players may sit out, giving 4 choices.",
+      4,
+      "Ordering the three players gives 4 × 3 × 2 = 24 possibilities, each trio appearing six times."
+    ],
+    "T57": [
+      "For the run, dividing the 210 minutes by 15 gives a pace of 18 minutes per mile.",
+      "The walk takes 240 minutes for 10 miles, or 24 minutes per mile.",
+      "Each mile now takes 24 − 18 = 6 extra minutes.",
+      6,
+      "The initial division gives 14 minutes per mile."
+    ],
+    "T58": [
+      "Three of the largest packs give 72 cans, leaving 90 − 72 = 18 still to buy.",
+      "Since 18 is a multiple of 6 but not of 12, the remainder must come entirely in sixes.",
+      "That requires three more packs for a total of 3 + 3 = 6.",
+      6,
+      "A 12-pack can be paired with a 6-pack to supply 18."
+    ],
+    "T59": [
+      "The given 20% consists of two equal 10% shares.",
+      "Dividing 12 between those two shares shows that each 10% share is worth 6.",
+      "For 30% we add three more shares to the original 12, giving 12 + 3 × 6 = 30.",
+      30,
+      "Only one additional 10% share is needed."
+    ],
+    "T60": [
+      "The only possible unique mode is 6, since adding one value can at most tie another number with it.",
+      "For the mean also to equal 6, the seven numbers must sum to 7 × 6 = 42.",
+      "The known entries total 30, leaving x = 42 − 30 = 12.",
+      12,
+      "The six fixed numbers add to 31."
+    ],
+    "T61": [
+      "With 1 first, the zero can occupy any of three positions and both remaining digits are 2.",
+      "With 2 first, the distinct digits 0, 1 and 2 have 3 × 2 = 6 arrangements.",
+      "Both starts exceed 1000, giving 3 + 6 = 9 numbers.",
+      9,
+      "There are 24 ÷ 2 = 12 permutations, of which three start with zero."
+    ],
+    "T62": [
+      "Danica can fill three complete rows because 3 × 6 = 18 is below 23 and 4 × 6 = 24 is above it.",
+      "Taking the 18 cars in those rows from her collection leaves 23 − 18 = 4 cars.",
+      "Completing that row requires 6 − 4 = 2 more cars.",
+      2,
+      "Subtracting eighteen from twenty-three leaves five."
+    ],
+    "T63": [
+      "With 3 feet in a yard, each square yard covers 3 square feet.",
+      "The floor measures 12 × 9 = 108 square feet in area.",
+      "Dividing this area by the coverage per square yard gives 108 ÷ 3 = 36 square yards.",
+      36,
+      "The length conversion must be squared for area."
+    ],
+    "T64": [
+      "Since b divides both 12 and 15, it must be 1 or 3.",
+      "Hence a must supply the factor 4 and c the factor 5, while b can supply the common 3.",
+      "Including all three required factors gives a minimum for a and c of 4 × 5 × 3 = 60.",
+      60,
+      "A factor supplied solely by b need not divide the LCM of a and c."
+    ],
+    "T65": [
+      "Dividing 588 by 7 twice leaves 12, which factors as 2² × 3.",
+      "The exponents in prime order are therefore w = 2, x = 1, y = 0 and z = 2.",
+      "The weighted sum is 2 × 2 + 3 + 0 + 7 × 2 = 21.",
+      21,
+      "The individual prime factors 2, 2, 3, 7 and 7 multiply to 588 and sum to 21."
+    ],
+    "T66": [
+      "A two-digit prime is neither even nor divisible by 7, so the other three statements must hold.",
+      "An even number containing 9 must be in the nineties, where 7 × 14 = 96.",
+      "The units digit of that house number is 96 − 90 = 6.",
+      6,
+      "Fourteen sevens make 98."
+    ],
+    "T67": [
+      "For the payment to be divisible by 11, the sum of its first two digits must equal the last digit.",
+      "Substituting the outside digits of the amount gives 1 + A = 2.",
+      "Subtracting 1 from both sides yields A = 1.",
+      1,
+      "Divisibility by eleven uses an alternating sum of digits."
+    ],
+    "T68": [
+      "Call the smallest number n, so the largest is 4n.",
+      "The midpoint of the two extremes is 15, giving n + 4n = 2 × 15.",
+      "The smallest number is therefore n = 30 ÷ 5 = 6.",
+      6,
+      "The sequence 6, 15, 24 has gaps of nine and 24 is four times 6."
+    ],
+    "T69": [
+      "The five numbers have average 17, so their sum is 5 × 17 = 85.",
+      "The total leaves a remainder of 2 on division by 4, so the erased number must leave that same remainder.",
+      "The only match is 4 × 4 + 2, so Sekou erased 18.",
+      18,
+      "The total 85 is one above 84."
+    ],
+    "T70": [
+      "If the bag holds n sweets, then the number of red sweets is 5n/6.",
+      "This count must be a whole number and the fraction 5/6 is already in lowest terms.",
+      "The total must therefore be a multiple of 5, giving the listed value 10.",
+      10,
+      "The denominator, six, has to divide the total."
+    ],
+    "T71": [
+      "Starting the list at n puts the pair with sum 11 at n + 1 and n + 2.",
+      "Combining the terms gives 2n + 3 = 11, so n = 4.",
+      "The sixth number is five steps from the start, giving 4 + 5 = 9.",
+      9,
+      "The pair has been shifted one position towards the start."
+    ]
+  },
+  "b": {
+    "T00": [
+      "Smart televisions account for one quarter of the forty sales, giving 40 ÷ 4 = 10.",
+      "The analogue share is one eighth of total sales, or 40 ÷ 8 = 8 televisions.",
+      "That leaves 40 − 10 − 8 = 22 OLED televisions.",
+      22,
+      "The divisor 8 is repeated as the quotient for the analogue share."
+    ],
+    "T01": [
+      "The first four plants take 4 × ½ = 2 cups, and eight more take 8 cups.",
+      "That leaves 20 − 4 − 8 = 8 plants needing a quarter cup each.",
+      "Their 8 ÷ 4 = 2 cups bring the daily requirement to 8 + 2 = 10 cups.",
+      10,
+      "The first group's two cups are dropped from the final addition."
+    ],
+    "T02": [
+      "One third of the original flock flew away, which comes to 12 ÷ 3 = 4 birds.",
+      "This left 12 − 4 = 8 birds in the garden.",
+      "The twenty new arrivals brought the flock up to 8 + 20 = 28 birds.",
+      28,
+      "Starting from the final count, 28 − 20 + 4 restores the original 12 birds."
+    ],
+    "T03": [
+      "Of the 50 floral shirts, 20% have buttons, leaving 0.80 × 50 = 40 without buttons.",
+      "Half the white shirts lack collars, which gives 40 ÷ 2 = 20 shirts.",
+      "The floral group exceeds the white group by 40 − 20 = 20 shirts.",
+      20,
+      "The count of 20 buttoned shirts is taken as a percentage."
+    ],
+    "T04": [
+      "Twenty small masks require five batches of four, using 5 × 2 = 10 yards.",
+      "One large mask needs 2.25 ÷ 3 = 0.75 yards, so eight require 6 yards.",
+      "Jo needs 10 + 6 = 16 yards of fabric.",
+      16,
+      "In quarter yards the masks use 20 × 2 + 8 × 3 = 64 units, equal to 16 yards."
+    ],
+    "T05": [
+      "The leggings and the frame cost Ellen $100 + $5 = $105.",
+      "Lani paid $200 for two bathrobes and another $30 for the sunglasses, making $230.",
+      "Their combined spending was $105 + $230 = $325.",
+      325,
+      "The tens column of the combined bill is short by one ten."
+    ],
+    "T06": [
+      "On Tuesday Walt covered 6 × 4 = 24 miles.",
+      "Adding Monday's walk brings his running total to 24 + 4 = 26 miles.",
+      "Wednesday accounts for the remaining 41 − 26 = 15 miles.",
+      15,
+      "The subtotal for the first two days is understated by 2 miles."
+    ],
+    "T07": [
+      "The eight aubergine plants with a yield of four each give 8 + 4 = 12 aubergines.",
+      "Ricardo's five tomato plants produce 5 × 22 = 110 tomatoes.",
+      "Taking both crops together, he gets 110 + 12 = 122 fruits.",
+      122,
+      "The plant count and yield per plant are added for the aubergines."
+    ],
+    "T08": [
+      "At $3 a slice, the brownies brought in 43 × $3 = $129.",
+      "The cheesecake sales added another 23 × $4 = $92 to the collection.",
+      "Tommy raised a total of $129 + $92 = $211.",
+      211,
+      "The carry from adding 9 and 2 is missed in the tens column."
+    ],
+    "T09": [
+      "Three nights at $80 each give Helen a hotel bill of $240.",
+      "A bus fare is one tenth of $80, so the seven journeys cost 7 × $8 = $56.",
+      "Her total expenditure is $240 + $56 = $296.",
+      296,
+      "The trip costs the equivalent of 3.7 hotel nights, and 3.7 × $80 = $296."
+    ],
+    "T10": [
+      "The interval from 1 February to 28 February gives 28 − 1 = 27 publishing days.",
+      "Together the two sites average 20 + 10 = 30 articles a day.",
+      "That gives a monthly total of 27 × 30 = 810 articles.",
+      810,
+      "Subtracting the dates excludes the first publishing day."
+    ],
+    "T11": [
+      "The extra 20% supplies 20 more pods, bringing the box up to 120 pods.",
+      "At $12 per box, the number of pods bought for a dollar is 120 ÷ 12 = 12.",
+      "Each pod runs the dishwasher once, so a dollar covers 12 cycles.",
+      12,
+      "The quotient of 120 by 12 is overstated by two."
+    ],
+    "T12": [
+      "Each year the new price is 1.05 times the price at the start of that year.",
+      "After two increases the carrots cost $120 × 1.05² = $132.30.",
+      "One further increase gives $138.915, which rounds to $139.",
+      139,
+      "The annual rise is compounded instead of being fixed at 5% of the original price."
+    ],
+    "T13": [
+      "Henry and his three friends make a group of four people.",
+      "Cutting up all seven pizzas gives them 7 × 8 = 56 slices to share.",
+      "Dividing equally gives each person 56 ÷ 4 = 14 slices.",
+      14,
+      "Four shares of 14 reassemble into seven whole pizzas of eight slices each."
+    ],
+    "T14": [
+      "Mark scored twenty fewer than Richie, so his tally is 80 − 20 = 60 goals.",
+      "Anna's total is lower than Richie's by 45, giving her 80 − 45 = 35 goals.",
+      "The three players scored 80 + 60 + 35 = 165 goals altogether.",
+      165,
+      "The combined score is ten below the sum of the individual scores."
+    ],
+    "T15": [
+      "The second month brings three times the initial figure, or 3 × 60 = 180 downloads.",
+      "With a 30% reduction, the third month's figure comes to 0.30 × 180 = 54.",
+      "Across the three months that gives 60 + 180 + 54 = 294 downloads.",
+      294,
+      "The amount lost is used in place of the amount retained."
+    ],
+    "T16": [
+      "If David found d insects, Lily found d + 7 and Bodhi found 2d.",
+      "Their total gives 4d + 7 = 43, so David found (43 − 7) ÷ 4 = 9.",
+      "Adding Lily's extra seven gives her 9 + 7 = 17 insects.",
+      17,
+      "The final addition exceeds the sum of 9 and 7 by one."
+    ],
+    "T17": [
+      "From the three potatoes and two scoops in a batch, the rate is 2 ÷ 3 potatoes per scoop.",
+      "Gomer's portion consists of 23 − 5 = 18 scoops.",
+      "Multiplying the portion by the rate gives 18 × 2/3 = 12 potatoes.",
+      12,
+      "The ratio of scoops to potatoes is used as potatoes per scoop."
+    ],
+    "T18": [
+      "Of the 8 × 12 glasses sent out, 96 − 10 = 86 came back intact.",
+      "The four dozen plates leave 48 − 6 = 42 usable plates.",
+      "Jeff has 86 + 42 = 128 intact items altogether.",
+      128,
+      "Twelve dozen items less sixteen breakages gives 144 − 16 = 128."
+    ],
+    "T19": [
+      "The third book measures 50 − 5 = 45 mm, bringing the first three to 31 + 50 + 45 = 126 mm.",
+      "Doubling the second book's thickness gives 2 × 50 = 100 mm for the last book.",
+      "Together they occupy 126 + 100 = 226 mm.",
+      226,
+      "The fourth book is compared with the second book instead of the first."
+    ],
+    "T20": [
+      "Jamal has 52 − 8 = 44 apples and therefore 44 + 4 = 48 bananas.",
+      "Andrea has half of Jamal's banana count, which is 48 ÷ 2 = 24.",
+      "Counting both sets of apples and the bananas gives 52 + 44 + 48 = 144 fruits.",
+      144,
+      "Andrea's 24 bananas are missing from the final sum."
+    ],
+    "T21": [
+      "Cindy has four pets, so adding two puts Marcia's count at 4 + 2 = 6.",
+      "Jan's count is three higher than Marcia's, which gives 6 + 3 = 9 pets.",
+      "Altogether the three have 4 + 6 + 9 = 19 pets.",
+      19,
+      "A factor of three becomes an increase of three pets."
+    ],
+    "T22": [
+      "At $1.25 an ounce, a three-ounce box of jelly costs 3 × $1.25 = $3.75.",
+      "The children need 30 × 4 = 120 cups, which takes 120 ÷ 10 = 12 boxes.",
+      "Greg therefore spends 12 × $3.75 = $45.",
+      45,
+      "The box price is applied separately to each ounce."
+    ],
+    "T23": [
+      "Tobias ate 60 × 2/5 = 24 pieces on the first day.",
+      "After another 10 pieces, 60 − 24 − 10 = 26 remained.",
+      "He then ate 26 × 7/13 = 14 more, bringing his total to 24 + 10 + 14 = 48.",
+      48,
+      "The uneaten 6/13 of 26 is 12 pieces, leaving 60 − 12 = 48 eaten."
+    ],
+    "T24": [
+      "Using the half relationship, Cal has 56 ÷ 2 = 28 marbles.",
+      "Carl has four times Sean's collection, giving him 4 × 56 = 224 marbles.",
+      "Between Carl and Cal there are 224 + 28 = 252 marbles.",
+      252,
+      "Sean and Cal are reversed when applying the halving relation."
+    ],
+    "T25": [
+      "The new supplier cuts the cost per tomato by $0.50 − $0.40 = $0.10.",
+      "Over a five-day trading week the vendor buys 5 × 500 = 2,500 tomatoes.",
+      "The weekly saving is therefore 2,500 × $0.10 = $250.",
+      250,
+      "The weekly volume excludes the weekend despite sales every day."
+    ],
+    "T26": [
+      "Setting aside Anne's share leaves 15 − 2 = 13 packs for her friends.",
+      "Those packs contain 13 × 60 = 780 sweets between them.",
+      "An equal split among ten friends gives each one 780 ÷ 10 = 78 sweets.",
+      78,
+      "Ten shares of 78 plus the 120 kept by Anne account for all 900 sweets."
+    ],
+    "T27": [
+      "The four friends start with eight balloons between them, and Maria's own balloon makes nine.",
+      "With Maria included there are five players, so her mother brings out 5 × 3 = 15 more.",
+      "The girls now have 9 + 15 = 23 balloons in all.",
+      23,
+      "The initial balloons and the new batch add to one more than the stated total."
+    ],
+    "T28": [
+      "Jamie earns 8 × $20 = $160 for her regular hours.",
+      "The remaining three hours are paid at 1.5 × $20 = $30 each, giving $90 in overtime.",
+      "Adding both parts gives Tuesday's pay as $160 + $90 = $240.",
+      240,
+      "The final addition loses ten dollars."
+    ],
+    "T29": [
+      "At four feet per hour, the soil takes Bill 24 ÷ 4 = 8 hours to dig through.",
+      "His speed in clay is 4 ÷ 2 = 2 feet per hour, so that section takes 8 ÷ 2 = 4 hours.",
+      "The two sections take 8 + 4 = 12 hours.",
+      12,
+      "The first division uses the wrong quotient for 24 divided by 4."
+    ],
+    "T30": [
+      "On low power the room cools by 3 × 2 = 6 degrees.",
+      "The unit has run for seven hours by the end of the high setting, giving a further 7 × 3 = 21 degrees of cooling.",
+      "After two hours of warming, the net drop is 6 + 21 − 4 = 23 degrees.",
+      23,
+      "The high rate is applied to the entire running time."
+    ],
+    "T31": [
+      "Monday's sales account for $56 ÷ $4 = 14 apples, as none went unsold.",
+      "Wednesday's picking was twice Tuesday's, giving 2 × 12 = 24 apples.",
+      "The three days together yielded 14 + 12 + 24 = 50 apples.",
+      50,
+      "Subtracting three lots of 12 from 50 leaves 14, worth $56."
+    ],
+    "T32": [
+      "Two weeks contain ten admission days, giving 10 × 50 = 500 new patients.",
+      "A fifth of the beds already hold patients, leaving 1,000 − 200 = 800 initially available.",
+      "With the new patients in place, 800 − 500 = 300 beds remain vacant.",
+      300,
+      "Only weekdays are counted even though patients arrive daily."
+    ],
+    "T33": [
+      "Claire earns 12 badges in a year, so Wendy earns 3 × 12 = 36.",
+      "As Amber takes twice as long for a badge, her yearly tally is 2 × 12 = 24.",
+      "Wendy therefore earns 36 − 24 = 12 more badges than Amber.",
+      12,
+      "Doubling the time per badge is taken to double the rate of earning badges."
+    ],
+    "T34": [
+      "The glee club left 30% of its order, which amounts to 0.30 × 20 = 6 pizzas.",
+      "The football team ordered 40 and left 20%, giving 0.20 × 40 = 8 pizzas.",
+      "Together the groups have 6 + 8 = 14 pizzas left.",
+      14,
+      "The groups ate 14 and 32 pizzas out of 60, leaving 60 − 46 = 14."
+    ],
+    "T35": [
+      "At $7 apiece the ten sandwiches bring in 10 × $7 = $70.",
+      "One loaf covers the batch, so ingredients cost $3 + $30 = $33.",
+      "Deducting the costs from the sales gives a net profit of $70 − $33 = $43.",
+      43,
+      "The units column is subtracted in reverse without borrowing from the tens."
+    ],
+    "T36": [
+      "Monday and Wednesday together bring Frank 5 + 15 = 20 pairs.",
+      "Friday adds 60 individual shoes, bringing the week's additions to 20 + 60 = 80 shoes.",
+      "After Saturday he has 200 + 80 − 180 = 100 shoes.",
+      100,
+      "The first 20 pairs are counted as 20 individual shoes."
+    ],
+    "T37": [
+      "Faraday sells $26 ÷ $2 = 13 individual sunflowers each day.",
+      "He also sells $56 ÷ $8 = 7 bouquets, accounting for another 7 × 12 = 84 flowers daily.",
+      "Three days of sales amount to 3 × (13 + 84) = 291 sunflowers.",
+      291,
+      "Over three days he sells 21 bouquets and 39 singles, or 252 + 39 = 291 flowers."
+    ],
+    "T38": [
+      "The machine can take the king set alongside the first two twin sets in one wash.",
+      "The other two twin sets fill a second load, giving two washes each week.",
+      "In 52 weeks Greg does 52 × 2 = 104 loads.",
+      104,
+      "The separate capacities for twin and king sets are treated as simultaneous."
+    ],
+    "T39": [
+      "Half the length of Indras' name is 6 ÷ 2 = 3 letters.",
+      "Adding four gives her sister a name with 3 + 4 = 7 letters.",
+      "Between the two names there are 6 + 7 = 12 letters.",
+      12,
+      "The sum of the two name lengths is one short."
+    ],
+    "T40": [
+      "Jasper's share of blue paint is half of four tubes, or 4 ÷ 2 = 2 tubes.",
+      "He has three lots of Ben's yellow paint, making 3 × 3 = 9 tubes.",
+      "Combining the colours gives Jasper 9 + 2 = 12 tubes.",
+      12,
+      "One extra tube appears when the colour totals are added."
+    ],
+    "T41": [
+      "The full stretch from 8 am to 11 am gives Susan 3 × 60 = 180 paid minutes.",
+      "At ten minutes per task, she earns payment for 180 ÷ 10 = 18 tasks.",
+      "Her earnings come to 18 × $5 = $90.",
+      90,
+      "The initial paid duration includes the half-hour pause."
+    ],
+    "T42": [
+      "Seven lemons bring in 7 × $1.50 = $10.50 each year, leaving $7.50 after upkeep.",
+      "Recovering the planting cost takes $90 ÷ $7.50 = 12 years, at which point Carlos breaks even.",
+      "The first positive cumulative profit comes in year 12 + 1 = 13.",
+      13,
+      "Thirteen harvests earn $136.50 against $90 + $39 = $129 in costs, while twelve exactly cover $126."
+    ],
+    "T43": [
+      "For the first four hours, Patrick sold 4 × 15 = 60 cups and took $30.",
+      "The next two hours brought in 2 × 10 × $0.50 = $10.",
+      "His takings for the six hours were $30 + $10 = $40.",
+      40,
+      "The later sales are priced at the earlier rate of fifty cents."
+    ],
+    "T44": [
+      "An additional phone costs half the main charge, or $20 ÷ 2 = $10.",
+      "There are four such phones, so their combined charge is 4 × $10 = $40.",
+      "Including the main phone brings the bill to $40 + $20 = $60.",
+      60,
+      "The five phones cost six additional-phone charges, giving 6 × $10 = $60."
+    ],
+    "T45": [
+      "The first two tuna together weigh 56 + 46 = 92 kilograms.",
+      "Including the last fish raises the weight to 92 + 26 = 118 kilograms.",
+      "At fifty cents per kilogram, Deandre earns half that number in dollars, or $59.",
+      59,
+      "The first sum omits the ten carried from 6 + 6."
+    ],
+    "T46": [
+      "The six eggs supply 6 × 75 = 450 calories.",
+      "Two ounces each of cheese and ham contribute 2 × 120 = 240 and 2 × 40 = 80 calories respectively.",
+      "The whole omelette therefore contains 450 + 240 + 80 = 670 calories.",
+      670,
+      "The final sum omits the hundred carried from the tens column."
+    ],
+    "T47": [
+      "John has three hours before dinner, equivalent to 3 × 60 = 180 minutes.",
+      "His maths, reading and history take 20 + 40 + 20 = 70 minutes in total.",
+      "This leaves him 180 − 70 = 110 minutes for a nap.",
+      110,
+      "The homework durations are added to 70 instead of 80."
+    ],
+    "T48": [
+      "The tens terms contribute multiples of 10, so the units digit of the product comes entirely from 2 × B.",
+      "Matching that column with the final 6 gives the equation 2B = 6.",
+      "Dividing both sides by 2 gives B = 3.",
+      3,
+      "The units check omits the possibility of a carry from 2B = 16."
+    ],
+    "T49": [
+      "The nine integers have mean 5, so their sum is 9 × 5 = 45.",
+      "Removing one number leaves a sum between 36 and 44 inclusive, where the only square is 36.",
+      "Yunji must have dropped 45 − 36 = 9.",
+      9,
+      "Pairing 1 with 8 down to 4 with 5 gives four nines, or 36 = 6²."
+    ],
+    "T50": [
+      "Using five servings per tin for everyone, the soup provides 5 × 5 = 25 servings.",
+      "The children take fifteen of these, leaving 25 − 15 = 10 servings.",
+      "Allowing one remaining serving for each adult gives enough soup for 10 adults.",
+      10,
+      "Child portions are assumed to be large enough for adults."
+    ],
+    "T51": [
+      "Four pennies and one nickel allow every payment from 0 to 9 cents.",
+      "Two dimes extend this to 29 cents, and three quarters then cover every amount through 104 cents.",
+      "Counting the nickel, dimes and quarters gives a minimum of 1 + 2 + 3 = 6 coins.",
+      6,
+      "All four pennies used to cover the smallest payments disappear from the final tally."
+    ],
+    "T52": [
+      "Once the number of $5 notes is chosen, the balance determines how many $2 notes would be needed.",
+      "Four fives exceed $17, so the possible counts to test run from zero to three.",
+      "Counting one combination for each of these counts gives 3 − 0 + 1 = 4 combinations.",
+      4,
+      "Even counts of fives leave odd balances that cannot be paid with twos."
+    ],
+    "T53": [
+      "The ratio of meals needed to diners is 18 ÷ 12 = 1.5 meals per person.",
+      "A group of four would therefore need 4 × 1.5 = 6 meals.",
+      "The twelve friends form three such groups, requiring 3 × 6 = 18 meals.",
+      18,
+      "The people served per meal are interpreted as meals required per person."
+    ],
+    "T54": [
+      "A four-digit palindrome is determined by its first two digits, which are then written in reverse order.",
+      "The next possible beginning after 20 is 21, giving the year 2112.",
+      "Multiplying its digits gives 2 × 1 × 1 × 2 = 4.",
+      4,
+      "2112 reads identically backwards and its two outer digits alone give 2² = 4."
+    ],
+    "T55": [
+      "The first digit must be either 2 or 4 for the number to have four digits.",
+      "Since the zeros are identical, I can arrange them as a single block alongside the remaining non-zero digit.",
+      "The block can go before or after that digit, giving 2 × 2 = 4 numbers.",
+      4,
+      "Treating the zeros as a block excludes arrangements with separated zeros."
+    ],
+    "T56": [
+      "A starting line-up is fixed once we have picked a pair of players from the squad.",
+      "There are four choices for the first player and three for the second.",
+      "Removing the two possible orders of each pair leaves 4 × 3 ÷ 2 = 6 line-ups.",
+      6,
+      "After selecting a pair there are still two candidates for the third place."
+    ],
+    "T57": [
+      "Cheenu now walks ten miles in 4 × 60 = 240 minutes, or 24 minutes per mile.",
+      "His earlier run took 210 minutes for fifteen miles, giving 210 ÷ 15 = 18 minutes per mile.",
+      "His extra time per mile is 24 − 18 = 6 minutes.",
+      6,
+      "The running pace uses 18 minutes per mile where 210 divided by 15 gives 14."
+    ],
+    "T58": [
+      "Even three of the biggest packs contain only 3 × 24 = 72 cans, so at least four packs are needed.",
+      "After buying those three large packs, another 90 − 72 = 18 cans are required.",
+      "Filling the gap with three six-packs brings the minimum to 3 + 3 = 6 packs.",
+      6,
+      "The proposed minimum overlooks a twelve-pack paired with one six-pack."
+    ],
+    "T59": [
+      "A tenth of the number is half of the given 20% share, so it equals 12 ÷ 2 = 6.",
+      "The desired percentage can be split into 20% and 10%.",
+      "Adding those two shares gives 12 + 6 = 18.",
+      18,
+      "The original number is 12 × 5 = 60 and 0.30 × 60 = 18."
+    ],
+    "T60": [
+      "The six entries total 3 + 4 + 5 + 6 + 6 + 7 = 30.",
+      "Only 6 can be the unique mode, so a matching mean requires a total of 7 × 6 = 42.",
+      "This gives x = 42 − 30 = 12, which also leaves 6 in the middle.",
+      12,
+      "The known entries are undercounted by one."
+    ],
+    "T61": [
+      "The thousands digit must be 1 or 2, and either choice ensures the number exceeds 1000.",
+      "For each start the other digits can be placed in 3 × 2 × 1 = 6 orders.",
+      "The two possible starts therefore produce 2 × 6 = 12 numbers.",
+      12,
+      "Starting with 1 leaves two identical twos whose exchanges do not produce new numbers."
+    ],
+    "T62": [
+      "Danica can already fill three rows using 3 × 6 = 18 cars.",
+      "This leaves 23 − 18 = 5 cars to go in the fourth row.",
+      "To complete the arrangement she needs as many cars as she has left over, namely 5.",
+      5,
+      "The remainder is reported as the number of vacant places."
+    ],
+    "T63": [
+      "Converting the longer side to yards gives 12 ÷ 3 = 4 yards.",
+      "The other side of the floor measures 9 ÷ 3 = 3 yards.",
+      "The carpet must cover a rectangular area of 4 × 3 = 12 square yards.",
+      12,
+      "The area in square feet is 108, equivalent to 108 ÷ 9 = 12 square yards."
+    ],
+    "T64": [
+      "Since 3 divides both given least common multiples, it must divide a and c.",
+      "As b divides both 12 and 15, a supplies 4 and c supplies 5.",
+      "Taking a = 12, b = 1 and c = 15 attains the resulting lower bound of 3 × 4 × 5 = 60.",
+      60,
+      "The shared factor 3 can be supplied entirely by b."
+    ],
+    "T65": [
+      "Factoring 588 as 12 × 49 gives 2² × 3 × 7², so y is zero.",
+      "The three terms with non-zero exponents contribute the prime powers 2², 3¹ and 7² respectively.",
+      "Adding their values gives 4 + 3 + 49 = 56.",
+      56,
+      "The weighted terms are evaluated by exponentiation instead of multiplication."
+    ],
+    "T66": [
+      "A two-digit prime fails both divisibility tests, so the number must be composite.",
+      "It must therefore be a multiple of 14 containing a 9, which puts it in the nineties since it is even.",
+      "The only such multiple is 14 × 7 = 98, so the required digit is 9.",
+      9,
+      "The tens digit of the identified house number is selected instead of its units digit."
+    ],
+    "T67": [
+      "Equal whole-dollar contributions mean that the total is divisible by 11.",
+      "The alternating digit sum 1 − A + 2 must therefore be a multiple of 11.",
+      "It lies between −6 and 3, so it equals zero and A = 3.",
+      3,
+      "Eleven payments of $12 produce the required $132."
+    ],
+    "T68": [
+      "Writing s for the smallest number, the largest is s + 4s = 5s.",
+      "Equal spacing puts 15 halfway between the extremes, so s + 5s = 2 × 15.",
+      "This gives 6s = 30 and hence s = 5.",
+      5,
+      "Four times as large is read as an increase of four times the starting value."
+    ],
+    "T69": [
+      "Pairing the two ends and then the next two numbers gives 34 + 34 + 17 = 85.",
+      "The total is one more than a multiple of 4, since 85 = 4 × 21 + 1.",
+      "To cancel that extra unit, Sekou should erase the number one below a multiple of 4, namely 19.",
+      19,
+      "The final step uses the complementary remainder appropriate to addition rather than subtraction."
+    ],
+    "T70": [
+      "For a total of n sweets, the number of red ones would be 5n/6.",
+      "Since 5 and 6 have no common factor, n must be divisible by 6 to give a whole count.",
+      "The only listed total satisfying this is 6.",
+      6,
+      "Five red sweets and one other sweet give exactly five favourable choices out of six."
+    ],
+    "T71": [
+      "If the third number is n, its successor is n + 1, giving 2n + 1 = 11.",
+      "Moving the unit across gives 2n = 12 and hence n = 6.",
+      "Three places further along, the sixth number is 6 + 3 = 9.",
+      9,
+      "The constant is added instead of subtracted when isolating 2n."
+    ]
+  },
+  "c": {
+    "T00": [
+      "Together the smart and analogue sets represent 1/4 + 1/8 = 2/8 of sales.",
+      "Of the forty sets sold, that accounts for 40 × 2/8 = 10 sets.",
+      "The remaining 40 − 10 = 30 sets were OLED models.",
+      30,
+      "One quarter is counted as one eighth when combining the fractions."
+    ],
+    "T01": [
+      "The first two groups need 4 × ½ + 8 × 1 = 10 cups of water.",
+      "The remaining 20 − 4 − 8 = 8 plants require 8 × ¼ = 4 cups.",
+      "Crista therefore uses 10 + 4 = 14 cups of water per day.",
+      14,
+      "Eight quarter cups are evaluated as eight half cups."
+    ],
+    "T02": [
+      "One third of the original flock amounts to 12 ÷ 3 = 4 birds.",
+      "After those birds fly away, 12 − 4 = 8 birds remain in the garden.",
+      "Adding the new arrivals to the four frightened birds gives 20 + 4 = 24 birds.",
+      24,
+      "The last addition uses the birds that left instead of the birds that stayed."
+    ],
+    "T03": [
+      "Of the 50 floral shirts, 50 − 20 = 30 have no buttons.",
+      "Half of the white shirts lack collars, amounting to 40 ÷ 2 = 20 shirts.",
+      "The floral group exceeds the white group by 30 − 20 = 10 shirts.",
+      10,
+      "Equal counts of 20 are removed from both stocks, preserving the initial difference of 10."
+    ],
+    "T04": [
+      "Jo can make 20 small masks in five batches of four, using 5 × 2 = 10 yards.",
+      "Each large mask takes 2.25 ÷ 3 = 0.5 yards.",
+      "With eight large masks included she needs 10 + 8 × 0.5 = 14 yards.",
+      14,
+      "The fabric per large mask is miscalculated as half a yard instead of three quarters."
+    ],
+    "T05": [
+      "Lani pays $100 for both bathrobes together, so her purchases cost $100 + $30 = $130.",
+      "Ellen spends $100 on leggings and $5 on the frame, a total of $105.",
+      "The sisters spend $130 + $105 = $235 altogether.",
+      235,
+      "The stated bathrobe price applies to each robe separately."
+    ],
+    "T06": [
+      "On Tuesday Walt covered six times Monday’s distance, or 6 × 4 = 24 miles.",
+      "His first two days account for 4 + 24 = 28 miles.",
+      "Subtracting Tuesday’s mileage from the total gives 41 − 24 = 17 miles on Wednesday.",
+      17,
+      "Only Tuesday’s walk is removed from the three-day total."
+    ],
+    "T07": [
+      "Five plants bearing 22 tomatoes apiece give Ricardo 5 × 22 = 110 tomatoes.",
+      "The eight aubergine plants produce another 8 × 4 = 32 fruits.",
+      "Together the two crops yield 110 + 32 = 142 fruits.",
+      142,
+      "Five pairs of plants yield 130 fruits and the three remaining plants yield 12."
+    ],
+    "T08": [
+      "At $3 a slice the brownies bring in 43 × $3 = $119.",
+      "Each slice of cheesecake sells for $4, so those sales raise 23 × $4 = $92.",
+      "Tommy raises $119 + $92 = $211 for charity.",
+      211,
+      "The first multiplication understates the brownie takings by ten dollars."
+    ],
+    "T09": [
+      "Helen pays 3 × $80 = $240 for the three nights at her hotel.",
+      "Each bus ride costs 10% of $80, so the seven rides cost 7 × $8 = $56.",
+      "Her combined bill comes to $240 + $56 = $286.",
+      286,
+      "The final sum loses ten dollars in the tens column."
+    ],
+    "T10": [
+      "Together the sites publish an average of 20 + 10 = 30 articles a day.",
+      "For the first twenty days that rate gives 20 × 30 = 500 articles.",
+      "The remaining eight days bring February’s total to 500 + 8 × 30 = 740 articles.",
+      740,
+      "The first twenty days are credited with a hundred too few articles."
+    ],
+    "T11": [
+      "The extra 20% of 100 amounts to 20 pods, bringing the box up to 120 pods.",
+      "Using one pod per wash gives 120 cycles for $12.",
+      "Each dollar therefore pays for 120 ÷ 12 = 10 cycles.",
+      10,
+      "One pod costs $12 ÷ 120 = $0.10, and ten such charges total $1."
+    ],
+    "T12": [
+      "The annual increase uses the original price, so each rise is 5% of $120, or $6.",
+      "Three equal increases add 3 × $6 = $18.",
+      "The resulting price is already a whole number of dollars at $120 + $18 = $138.",
+      138,
+      "Three increments of 5% of the original price give 115% of $120, which is $138."
+    ],
+    "T13": [
+      "The pizzas provide seven lots of eight slices, making 7 × 8 = 56 slices.",
+      "Henry joins his three friends, so there are 1 + 3 = 4 equal shares.",
+      "Dividing up the slices gives each person 56 ÷ 4 = 16 slices.",
+      16,
+      "The final division uses the quotient for 64 instead of 56."
+    ],
+    "T14": [
+      "Mark scored 20 fewer goals than Richie, so his tally was 80 − 20 = 60.",
+      "Anna’s tally was 45 below Mark’s, giving her 60 − 45 = 15 goals.",
+      "The three players scored 80 + 60 + 15 = 155 goals in total.",
+      155,
+      "The 45-goal gap is measured from Mark rather than Richie."
+    ],
+    "T15": [
+      "The 30% reduction leaves the third month with 30% of the second month’s downloads.",
+      "Tripling 60 gives 180 downloads in month two, followed by 0.30 × 180 = 54 in month three.",
+      "The software records 60 + 180 + 54 = 294 downloads in all.",
+      294,
+      "The percentage decrease is used as the percentage retained."
+    ],
+    "T16": [
+      "If David found d insects, Lily found d + 7 and Bodhi found 2d.",
+      "Together they found 4d + 7 = 43, so David’s share was 36 ÷ 4 = 9.",
+      "That puts Lily’s count at 9 + 7 = 16.",
+      16,
+      "The counts 16, 9 and 18 add to 43 and satisfy both comparisons."
+    ],
+    "T17": [
+      "Gomer’s portion was five scoops short of 23, giving him 23 − 5 = 18 scoops.",
+      "The recipe uses 6 − 3 = 3 potatoes to make 3 − 1 = 2 scoops.",
+      "Scaling to his portion gives 18 × 2 ÷ 3 = 12 potatoes.",
+      12,
+      "The final conversion uses scoops per potato where potatoes per scoop are needed."
+    ],
+    "T18": [
+      "Jeff sent 8 × 12 = 96 glasses and 4 × 12 = 48 plates.",
+      "After the breakages he has 96 − 10 = 86 glasses and 48 − 6 = 44 plates.",
+      "Counting the undamaged items gives 86 + 44 = 130 pieces.",
+      130,
+      "Subtracting the six broken plates leaves 42, so the plate count is two too high."
+    ],
+    "T19": [
+      "The third book is 5 mm thinner than the first, making it 31 − 5 = 26 mm thick.",
+      "The fourth book measures 2 × 31 = 62 mm.",
+      "Adding the four thicknesses gives 31 + 50 + 26 + 62 = 169 mm.",
+      169,
+      "The comparison for the third book uses the first book instead of the second."
+    ],
+    "T20": [
+      "Jamal has eight fewer apples than Andrea, so he has 52 − 8 = 44 apples.",
+      "His banana count is 44 + 4 = 48 and Andrea’s is 48 ÷ 2 = 24.",
+      "Together they have 52 + 44 + 48 + 24 = 168 fruits.",
+      168,
+      "Andrea has 76 fruits and Jamal 92, which also gives 168."
+    ],
+    "T21": [
+      "Marcia has two more pets than Cindy, giving her 4 + 2 = 6.",
+      "Jan has three times Marcia’s number, which works out to 3 × 6 = 18 pets.",
+      "Adding the three collections gives 4 + 6 + 18 = 27 pets.",
+      27,
+      "The final sum is one short of the combined count."
+    ],
+    "T22": [
+      "Allowing four cups for each of thirty children gives a requirement of 4 × 30 = 120 cups.",
+      "For the 120 ÷ 10 = 12 boxes, the extra 25 cents per box comes to $2.",
+      "Adding a dollar per box brings the cost to $12 + $2 = $14.",
+      14,
+      "The twelve quarter-dollar charges add up to three dollars, not two."
+    ],
+    "T23": [
+      "On day three Tobias leaves 7/13 of the remaining pizza, so he eats 6/13 of it.",
+      "After eating 60 × 2/5 = 24 pieces and then 10 more, he has 26 left.",
+      "His total consumption is 24 + 10 + 26 × 6/13 = 46 pieces.",
+      46,
+      "The fraction eaten on day three is interpreted as the fraction left."
+    ],
+    "T24": [
+      "Carl has four lots of Sean’s 56 marbles, giving him 4 × 56 = 224.",
+      "Halving Sean’s collection gives Cal 56 ÷ 2 = 28 marbles.",
+      "Between them Carl and Cal have 224 + 28 = 252 marbles.",
+      252,
+      "The comparison between Sean and Cal is reversed."
+    ],
+    "T25": [
+      "The new supplier charges $0.50 − $0.40 = $0.10 less per tomato.",
+      "Buying 500 tomatoes at that saving cuts the daily bill by 500 × $0.10 = $50.",
+      "Over seven days the vendor saves 7 × $50 = $350.",
+      350,
+      "The old weekly bill of $1750 falls to $1400, a reduction of $350."
+    ],
+    "T26": [
+      "Setting aside two packs leaves Anne with 15 − 2 = 13 packs to share.",
+      "Each pack gives every friend 60 ÷ 10 = 6 sweets.",
+      "Across all the packs each friend receives 13 × 6 = 72 sweets.",
+      72,
+      "The last multiplication uses the product for twelve packs instead of thirteen."
+    ],
+    "T27": [
+      "Maria’s mum hands out balloons to the four friends, giving them 4 × 3 = 12 extra balloons in all.",
+      "The girls started with 4 × 2 + 1 = 9 balloons between them.",
+      "Combining the two batches gives 9 + 12 = 21 balloons.",
+      21,
+      "Maria is left out of the second distribution."
+    ],
+    "T28": [
+      "Adding 150% to the ordinary hourly wage gives Jamie an overtime rate of $20 + $30 = $50.",
+      "She earns 8 × $20 = $160 for ordinary hours and works 11 − 8 = 3 extra hours.",
+      "Her pay for Tuesday comes to $160 + 3 × $50 = $310.",
+      310,
+      "The full overtime rate is interpreted as an extra premium on top of ordinary pay."
+    ],
+    "T29": [
+      "The soil takes Bill 24 ÷ 4 = 6 hours to dig through.",
+      "At half speed each foot of clay takes half an hour, giving 8 × 0.5 = 5 hours for the clay.",
+      "The two layers take 6 + 5 = 11 hours altogether.",
+      11,
+      "Eight half-hours are counted as five hours."
+    ],
+    "T30": [
+      "Three hours on low reduce the temperature by 3 × 2 = 6 degrees.",
+      "Four hours on high add 4 × 3 = 12 degrees of cooling, bringing the drop to 18 degrees.",
+      "Two hours of warming leave the room 18 − 2 × 2 = 14 degrees cooler.",
+      14,
+      "The warming cancels two hours on low, leaving one low hour and four high hours, or 2 + 12 degrees."
+    ],
+    "T31": [
+      "Since Lucy sold Monday’s entire crop, she picked 56 ÷ 4 = 14 apples that day.",
+      "Tuesday and Wednesday together account for 12 + 2 × 12 = 36 apples.",
+      "Her total for the three days is 14 + 36 = 40 apples.",
+      40,
+      "The final addition drops the ten carried from the units column."
+    ],
+    "T32": [
+      "One fifth of the beds are occupied, so 1000 − 200 = 800 beds are free initially.",
+      "Over fourteen days the hospital admits 14 × 50 = 700 patients.",
+      "Subtracting these admissions from the hospital’s capacity leaves 1000 − 700 = 300 unoccupied beds.",
+      300,
+      "The final subtraction starts from total capacity and overlooks the existing patients."
+    ],
+    "T33": [
+      "Taking twice as long gives Amber twice Claire’s monthly count, or 2 badges a month.",
+      "Wendy earns 3 badges per month, putting her 3 − 2 = 1 badge ahead each month.",
+      "Over a year Wendy earns 12 × 1 = 12 more badges.",
+      12,
+      "Doubling the time per badge should halve the production rate."
+    ],
+    "T34": [
+      "The glee club leaves 30% of its 20 pizzas, which is 6 pizzas.",
+      "The footballers have 40 pizzas and leave 20% of them, or 4 pizzas.",
+      "Putting the leftovers together gives 6 + 4 = 10 pizzas.",
+      10,
+      "Four is 10% of forty, so the second group’s remainder is understated."
+    ],
+    "T35": [
+      "The ten sandwiches use a whole loaf, so the ingredients cost $3 + $30 = $33.",
+      "At $7 each, the sandwiches bring in 10 × $7 = $70.",
+      "Deducting the cost leaves a net profit of $70 − $33 = $37.",
+      37,
+      "Each sandwich earns $7 − $3.30 = $3.70 after costs, or $37 for ten."
+    ],
+    "T36": [
+      "Frank receives 5 + 15 + 30 = 50 pairs, equivalent to 100 individual shoes.",
+      "That takes his stock to 200 + 100 = 300 shoes before Saturday.",
+      "After the clear-out he has 300 − 180 = 220 shoes on Sunday.",
+      220,
+      "The last subtraction fails to reduce the hundreds digit when borrowing."
+    ],
+    "T37": [
+      "The $26 in daily sales of loose sunflowers represents 26 individual flowers.",
+      "The bouquets account for 56 ÷ 8 = 7 bunches, containing 7 × 12 = 84 sunflowers each day.",
+      "Across three days Faraday sells 3 × (26 + 84) = 330 sunflowers.",
+      330,
+      "The loose flower revenue is used directly as a count despite the two-dollar price."
+    ],
+    "T38": [
+      "The twin sets take 4 ÷ 2 = 2 loads and the king set takes one, giving 3 loads a week.",
+      "With four weeks in each month, Greg washes 4 × 3 = 12 loads per month.",
+      "Across twelve months he does 12 × 12 = 144 loads.",
+      144,
+      "Using exactly four weeks for every month accounts for only 48 weeks."
+    ],
+    "T39": [
+      "Half the length of Indras’ name is 6 ÷ 2 = 3 letters.",
+      "Adding four letters gives her sister a name of 3 + 4 = 7 letters.",
+      "The two names together contain 6 + 7 = 13 letters.",
+      13,
+      "The sister’s name is one letter longer, so the total is twice six plus one."
+    ],
+    "T40": [
+      "Jasper has half of Ben’s four blue tubes, which gives him 2 blue tubes.",
+      "Tripling Ben’s count of 4 gives Jasper 12 yellow tubes.",
+      "Combining the colours gives Jasper 2 + 12 = 14 tubes of paint.",
+      14,
+      "The multiplication for yellow paint uses Ben’s blue count."
+    ],
+    "T41": [
+      "The three hours from eight to eleven contain 180 minutes, of which 180 − 30 = 150 are paid.",
+      "That gives Susan 150 ÷ 10 = 15 periods of work.",
+      "At $5 per period her earnings are 15 × $5 = $65.",
+      65,
+      "The last product undercounts by two five-dollar payments."
+    ],
+    "T42": [
+      "At $1.50 per lemon, selling the seven lemons brings in 7 × $1.50 = $9 each year.",
+      "After annual expenses Carlos keeps $9 − $3 = $6.",
+      "He breaks even after 90 ÷ 6 = 15 years and first makes a profit in year 16.",
+      16,
+      "The initial multiplication prices only six lemons."
+    ],
+    "T43": [
+      "In the first four hours Patrick sells 4 × 15 = 60 cups and earns 60 × $0.50 = $30.",
+      "The next two hours bring in 2 × 10 × $0.60 = $12.",
+      "His takings for the day amount to $30 + $12 = $42.",
+      42,
+      "Eighty cups at fifty cents would bring in $40, plus $2 from the twenty dearer cups."
+    ],
+    "T44": [
+      "The plan includes five additional phones alongside the main phone.",
+      "Each additional phone costs half the main charge, so the five cost 5 × $10 = $50.",
+      "Adding the main phone brings the bill to $50 + $20 = $70.",
+      70,
+      "The five phones already include the main one."
+    ],
+    "T45": [
+      "The first two tuna weigh 56 + 46 = 102 kilograms together.",
+      "Including the last catch brings the weight to 102 + 26 = 128 kilograms.",
+      "At fifty cents per kilogram Deandre earns 128 × $0.50 = $62.",
+      62,
+      "The final halving gives 62 instead of 64 dollars."
+    ],
+    "T46": [
+      "The six eggs contribute 6 × 75 = 450 calories to the omelette.",
+      "Two ounces of cheese and the ham contribute 2 × 120 + 40 = 280 calories.",
+      "Adding those fillings to the eggs gives 450 + 280 = 730 calories.",
+      730,
+      "The ham is counted at the one-ounce rate without doubling it."
+    ],
+    "T47": [
+      "John has 3 × 60 = 180 minutes available before dinner.",
+      "Maths and history take 40 minutes together, and reading doubles that to 80 minutes.",
+      "Once he has finished his homework he can nap for 180 − 80 = 100 minutes.",
+      100,
+      "One hour and twenty minutes of work plus one hour and forty minutes of sleep fill three hours."
+    ],
+    "T48": [
+      "Only the product of the two units digits can affect the last digit of 6396.",
+      "As B is a digit, the only possible values of 2 × B ending in 6 are 6 and 16.",
+      "Since no carry enters the units column, take 2 × B = 6, giving B = 3.",
+      3,
+      "The absence of an incoming carry does not prevent 16 from carrying out to the tens column."
+    ],
+    "T49": [
+      "Adding the full list gives 1 + 2 + 3 + 4 + 5 + 6 + 7 + 8 + 9 = 44.",
+      "Removing one entry leaves a total between 35 and 43, where the only square is 36.",
+      "The omitted number is therefore 44 − 36 = 8.",
+      8,
+      "The starting sum is short by one."
+    ],
+    "T50": [
+      "At five children per can, feeding fifteen children uses 15 ÷ 5 = 3 cans.",
+      "That leaves 5 − 3 = 2 cans, each supplying five adult portions.",
+      "The soup left over will therefore feed 2 × 5 = 10 adults.",
+      10,
+      "The number of child portions per can is reused for adults."
+    ],
+    "T51": [
+      "Paying 4¢ needs four pennies and 5¢ requires another coin worth at most 5¢.",
+      "Reaching 24¢ requires two more coins below 25¢, so nine coins total at most 4 + 5 + 20 + 50 = 79¢.",
+      "Four pennies, one nickel and two dimes cover 0–24¢, extended to 99¢ by three quarters, giving 10 coins.",
+      10,
+      "The reachable upper bounds grow from 4 to 9, 19, 29, 54, 79 and 104 cents without gaps."
+    ],
+    "T52": [
+      "Once the number of $5 notes is fixed, any remaining dollar amount can be filled with $2 notes.",
+      "The most $5 notes possible is three, since four would cost $20.",
+      "The counts zero, one, two and three therefore give 4 combinations.",
+      4,
+      "An odd remainder cannot be made with two-dollar notes."
+    ],
+    "T53": [
+      "The twelve meals provide eighteen ordinary portions, giving 18 ÷ 12 = 1.5 portions per meal.",
+      "Two meals together therefore feed 2 × 1.5 = 3 friends.",
+      "Four groups of three friends need 4 × 2 = 8 meals.",
+      8,
+      "Twelve diners are two thirds of eighteen, and two thirds of twelve meals is eight."
+    ],
+    "T54": [
+      "A four-digit palindrome has matching outer digits and matching inner digits.",
+      "Keeping 2 at both ends, the next matching inner pair after 00 is 22, giving 2222.",
+      "The product of those digits is 2 × 2 × 2 × 2 = 16.",
+      16,
+      "The inner pair 11 is skipped."
+    ],
+    "T55": [
+      "Only 2 and 4 can lead, since an initial zero would shorten the number.",
+      "Either choice leaves three places for one non-zero digit and two identical zeros.",
+      "Allowing for repetition gives 3! ÷ 3 = 2 arrangements per leading digit, hence 2 × 2 = 4.",
+      4,
+      "The repetition divisor is the number of available places instead of 2! for the zeros."
+    ],
+    "T56": [
+      "Filling three starting places successively gives 4 × 3 × 2 = 24 ordered selections.",
+      "Each trio appears three times because any of its three players can be named first.",
+      "Removing the repeated selections gives 24 ÷ 3 = 8 possible starting teams.",
+      8,
+      "The two ways to order the remaining players for each first choice are overlooked."
+    ],
+    "T57": [
+      "Cheenu ran for 3 × 60 + 30 = 210 minutes and walked for 240 minutes.",
+      "Dividing by the respective distances gives 210 ÷ 15 = 14 and 240 ÷ 10 = 24 minutes per mile.",
+      "Subtracting the trip times gives an extra 240 − 210 = 30 minutes per mile.",
+      30,
+      "The final subtraction uses whole journey times despite the unequal distances."
+    ],
+    "T58": [
+      "Even three of the largest packs supply only 3 × 24 = 72 cans.",
+      "Four large packs give 96, but downsizing any one removes at least 12 cans and leaves at most 84.",
+      "Three large packs, a twelve and a six give exactly 90 cans in 5 packs.",
+      5,
+      "Expressed in sixes, 4 + 4 + 4 + 2 + 1 = 15, and four packs cannot lose just one six from 16."
+    ],
+    "T59": [
+      "The rise from 20% to 30% represents half of the new share.",
+      "That leaves the original 12 as the other half of the new share.",
+      "Putting the halves together gives 12 + 12 = 24.",
+      24,
+      "The increase is half the old share, and only a third of the new one."
+    ],
+    "T60": [
+      "Only 6 already occurs twice, so adding one entry cannot give any other value a unique lead.",
+      "A mean of 6 requires a total of 7 × 6 = 42, while the known entries add to 31.",
+      "The difference 42 − 31 gives x = 11, leaving 6 fourth in order and uniquely most frequent.",
+      11,
+      "Relative to 6 the six known deviations sum to −5, balanced by 11 − 6 = 5."
+    ],
+    "T61": [
+      "Placing all four digits in order gives 4! ÷ 2! = 12 distinct strings because the twos coincide.",
+      "Any string beginning with zero must be discarded since it has only three significant digits.",
+      "Fixing zero first leaves 3! = 6 strings to remove, giving 12 − 6 = 6 numbers.",
+      6,
+      "The repeated twos are treated as distinct in the excluded strings."
+    ],
+    "T62": [
+      "Three complete rows of six account for 3 × 6 = 19 cars.",
+      "Danica therefore has 23 − 19 = 4 cars available for the next row.",
+      "Filling that row requires her to buy 6 − 4 = 2 more cars.",
+      2,
+      "The product for the three complete rows is one too large."
+    ],
+    "T63": [
+      "Multiplying the two floor dimensions gives 12 × 9 = 108 square feet.",
+      "Since a yard measures 3 feet, each square yard accounts for 3 square feet.",
+      "The carpet must therefore cover 108 ÷ 3 = 36 square yards.",
+      36,
+      "The linear conversion factor is used for area instead of squaring it."
+    ],
+    "T64": [
+      "Since b divides both 12 and 15, it can only be 1 or 3.",
+      "Consequently a must supply the factor 4 and c the factor 5, forcing their least common multiple to be at least 20.",
+      "Choosing a = 4, b = 3 and c = 5 achieves both conditions with lcm(4, 5) = 20.",
+      20,
+      "The coprime pairs 4 and 3, then 3 and 5, give products 12 and 15 as required."
+    ],
+    "T65": [
+      "Dividing 588 by 4 gives 147, which factors as 3 × 49.",
+      "The prime factorisation 2² × 3 × 7² gives w = 2, x = 1, y = 0 and z = 2.",
+      "Adding the prime powers present gives 2² + 3 + 7² = 56.",
+      56,
+      "The last line adds powers instead of multiplying each prime by its exponent."
+    ],
+    "T66": [
+      "The divisibility clue means that the house number ends in 7.",
+      "An even two-digit number could then satisfy neither that clue nor primality, so the three true clues must be the others.",
+      "The prime containing 9 and ending in 7 is 97, whose units digit is 7.",
+      7,
+      "Divisibility by seven is confused with having seven as the last digit."
+    ],
+    "T67": [
+      "Splitting the bill equally into eleven whole dollar amounts means that 1A2 is divisible by 11.",
+      "For a three-digit multiple of 11 the middle digit equals the difference between the outer digits.",
+      "Taking the larger outer digit first gives A = 2 − 1 = 1.",
+      1,
+      "The outer digits should be added in the alternating sum test."
+    ],
+    "T68": [
+      "If the smallest number is n, then the largest is 4n.",
+      "With 15 in the middle, the distance between the two ends is 15, so 4n − n = 15.",
+      "Dividing 3n = 15 by three gives n = 5.",
+      5,
+      "The midpoint is used as the full span between the endpoints."
+    ],
+    "T69": [
+      "Pairing 15 with 19 and 16 with 18 gives a total of 34 + 34 + 17 = 85.",
+      "Since 85 leaves remainder 1 on division by 4, the erased number must do likewise.",
+      "The only entry of that form is 4 × 4 + 1 = 17.",
+      17,
+      "The four survivors total 68, exactly seventeen groups of four."
+    ],
+    "T70": [
+      "Since 5/6 is already in lowest terms, the total number of sweets must be a multiple of the numerator 5.",
+      "The possible totals therefore increase in steps of five, starting with 5, 10 and 15.",
+      "Of the listed amounts the only multiple of five is 10.",
+      10,
+      "The divisibility condition belongs to the denominator of the reduced fraction."
+    ],
+    "T71": [
+      "Writing the third number as n makes the fourth n + 1, so 2n + 1 = 11.",
+      "Solving gives n = 5 and places 6 fourth in the list.",
+      "Counting positions four through six gives three places, so the sixth number is 6 + 3 = 9.",
+      9,
+      "The inclusive count of positions is used instead of the two gaps between them."
+    ]
+  },
+  "d": {
+    "T00": [
+      "A quarter of the 40 sets sold were smart TVs, accounting for 10 sales.",
+      "Analogue TVs accounted for a further 40 ÷ 8 = 5 sales.",
+      "The remaining 40 − 10 − 5 = 25 sales were OLED TVs.",
+      25,
+      "The partition 10 + 5 + 25 recovers all 40 sets and the first two counts have ratio 2 to 1."
+    ],
+    "T01": [
+      "Taking away the eight plants needing a full cup leaves 20 − 8 = 12 plants needing a quarter cup.",
+      "Those twelve require 3 cups, and the four half-cup plants use 2 cups.",
+      "Including the eight full cups brings the daily amount to 3 + 2 + 8 = 13 cups.",
+      13,
+      "The quarter-cup group includes the four plants already assigned half a cup each."
+    ],
+    "T02": [
+      "One third of the original twelve birds flew away, so Jeremy scared off 12 ÷ 3 = 4 birds.",
+      "That left 12 − 4 = 9 birds in the garden.",
+      "The new arrivals brought the number of birds to 9 + 20 = 29.",
+      29,
+      "Subtracting the four frightened birds leaves a count one too high."
+    ],
+    "T03": [
+      "Of the 50 floral shirts, 50 − 20 = 30 have no buttons.",
+      "Half of the white shirts lack collars, which accounts for 40 ÷ 2 = 20 shirts.",
+      "The floral shirts without buttons outnumber the white shirts without collars by 30 + 20 = 50.",
+      50,
+      "The last step totals the two groups instead of finding the excess."
+    ],
+    "T04": [
+      "Twenty small masks take five lots of two yards, or 10 yards of material.",
+      "Each large mask uses 2.25 ÷ 3 = 0.75 yards.",
+      "The eight large masks take 8 × 0.75 = 5 yards, bringing the total to 10 + 5 = 15 yards.",
+      15,
+      "The final multiplication for eight large masks counts five yards instead of six."
+    ],
+    "T05": [
+      "Ellen pays $100 for the leggings and $5 for the frame, spending $105.",
+      "Lani spends 2 × $100 + $30 = $230 on the bathrobes and sunglasses.",
+      "Together the sisters spend $105 + $230 = $335 on presents.",
+      335,
+      "The three $100 purchases contribute $300, and the two smaller purchases contribute $35."
+    ],
+    "T06": [
+      "Walt walked six miles further on Tuesday than on Monday, giving 4 + 6 = 10 miles on Tuesday.",
+      "His distance over the first two days was 4 + 10 = 14 miles.",
+      "That leaves 41 − 14 = 27 miles for Wednesday.",
+      27,
+      "Tuesday’s distance is increased by six miles instead of a factor of six."
+    ],
+    "T07": [
+      "The five tomato plants produce 5 × 22 = 110 tomatoes.",
+      "With four aubergines on each of eight plants, Ricardo can pick 8 × 4 = 36 aubergines.",
+      "That brings the harvest to 110 + 36 = 146 fruits.",
+      146,
+      "The eight groups of four aubergines are multiplied out as 36."
+    ],
+    "T08": [
+      "Selling 43 brownies at $3 apiece brings Tommy 43 × $3 = $129.",
+      "He earns a further 23 × $4 = $82 from the cheesecake slices.",
+      "His charity receives a total of $129 + $82 = $211.",
+      211,
+      "The cheesecake proceeds are understated by ten dollars in the product 23 × 4."
+    ],
+    "T09": [
+      "A bus ticket costs 10% of Helen’s three-night hotel bill, which comes to 3 × $80 = $240.",
+      "Each ticket therefore costs $24, making the seven journeys worth 7 × $24 = $168.",
+      "The hotel and transport together cost $240 + $168 = $408.",
+      408,
+      "The fare is calculated from the whole hotel bill instead of a single night’s charge."
+    ],
+    "T10": [
+      "The first site publishes 28 × 20 = 560 political and weather articles in February.",
+      "Its sister site adds 28 × 10 = 280 business articles over the same period.",
+      "Together the sites publish 560 + 280 = 840 articles.",
+      840,
+      "Over four weeks the weekly totals of 140 and 70 give 4 × 210 = 840."
+    ],
+    "T11": [
+      "The larger box adds 20% of 100, or 20 extra pods.",
+      "Using one pod for each wash gives 100 + 20 = 120 cycles from the box.",
+      "Dividing by its price gives 120 ÷ 12 = 12 cycles per dollar.",
+      12,
+      "The quotient of 120 cycles and 12 dollars is evaluated as 12."
+    ],
+    "T12": [
+      "Each year’s price rise is based on the original $120, so it stays constant.",
+      "Five per cent of $120 gives an annual increase of 0.05 × $120 = $6.",
+      "After three years the price in whole dollars is $120 + 3 × $6 = $136.",
+      136,
+      "The three $6 increases are added to $120 as though they totalled $16."
+    ],
+    "T13": [
+      "Henry and his three friends make four diners, so a pizza each uses four pizzas and gives everyone eight slices.",
+      "This leaves 7 − 4 = 2 more pizzas, or 16 slices to share.",
+      "Each diner gets 8 + 16 ÷ 4 = 12 slices.",
+      12,
+      "The remainder after allocating four of the seven pizzas is given as two."
+    ],
+    "T14": [
+      "Mark scored 80 + 20 = 100 goals given the gap between him and Richie.",
+      "Anna was 45 goals behind Richie, so she scored 80 − 45 = 35.",
+      "The three scores add up to 100 + 80 + 35 = 215 goals.",
+      215,
+      "Mark is placed 20 goals ahead of Richie instead of behind him."
+    ],
+    "T15": [
+      "Downloads rose to 3 × 60 = 180 in the second month.",
+      "The fall of 30% left 70% of that figure, giving 0.7 × 180 = 126 in the third month.",
+      "The programme recorded 60 + 180 + 126 = 366 downloads overall.",
+      366,
+      "Three months at 180 would give 540, with deficits of 120 and 54 bringing it to 366."
+    ],
+    "T16": [
+      "If David found d insects, then Bodhi found 2d and Lily found d + 7, giving 4d + 7 = 43.",
+      "Removing the extra seven and dividing by four gives d = 36 ÷ 4 = 8.",
+      "Lily therefore found 8 + 7 = 15 insects.",
+      15,
+      "Solving 4d = 36 gives 9, whereas the division in the second step yields 8."
+    ],
+    "T17": [
+      "Gomer ate 23 − 5 = 18 scoops of mashed potatoes.",
+      "Each batch uses 6 − 3 = 3 potatoes to make 3 − 1 = 2 scoops.",
+      "His 18 scoops represent nine batches, so he ate 9 × 3 = 27 potatoes.",
+      27,
+      "Converting 27 potatoes back at two scoops per three potatoes yields 18 scoops."
+    ],
+    "T18": [
+      "The eight dozen glasses Jeff sent out amount to 8 × 12 = 86 glasses.",
+      "He gets back 86 − 10 = 76 intact glasses and 4 × 12 − 6 = 42 intact plates.",
+      "That leaves him with 76 + 42 = 118 usable items.",
+      118,
+      "The conversion of eight dozen glasses to individual glasses is ten short."
+    ],
+    "T19": [
+      "The first two books take up 31 + 50 = 81 mm of shelf space.",
+      "The third is 50 − 5 = 45 mm thick and the fourth is 2 × 31 = 62 mm thick.",
+      "Together the books measure 81 + 45 + 62 = 178 mm.",
+      178,
+      "The final sum of the three thicknesses is ten millimetres short."
+    ],
+    "T20": [
+      "Jamal’s apple count is eight above Andrea’s, giving him 52 + 8 = 60 apples.",
+      "Jamal has 60 + 4 = 64 bananas, and Andrea has half that many, or 32.",
+      "The fruit count is 52 + 60 + 64 + 32 = 208.",
+      208,
+      "The eight-apple advantage is attributed to Jamal."
+    ],
+    "T21": [
+      "Cindy has four pets, so Marcia has 4 + 2 = 6.",
+      "Jan has three times Marcia’s number of pets, which works out to 3 × 6 = 18.",
+      "The three of them have 4 + 6 + 18 = 28 pets.",
+      28,
+      "The differences check out since 6 − 4 = 2 and 18 ÷ 6 = 3, with 28 pets in total."
+    ],
+    "T22": [
+      "Allowing four cups for each child gives Greg a target of 30 × 4 = 120 cups.",
+      "At ten cups per box, he needs 120 ÷ 10 = 12 boxes.",
+      "His bill at the sale price comes to 12 × $1.25 = $14.",
+      14,
+      "The final multiplication undercounts the price of twelve boxes by one dollar."
+    ],
+    "T23": [
+      "Tobias ate 60 × 2/5 = 24 pieces on day one, so after day two he had 60 − 24 − 10 = 26 pieces left.",
+      "At the end of day three he had 7/13 × 26 = 14 pieces left.",
+      "He ate 60 − 14 = 46 pieces altogether.",
+      46,
+      "The fraction eaten on day three is used as the fraction left."
+    ],
+    "T24": [
+      "Carl has four lots of Sean’s 56 marbles, giving 4 × 56 = 224.",
+      "Since Sean has half as many as Cal, Cal has 2 × 56 = 112 marbles.",
+      "Carl and Cal have 224 + 112 = 336 marbles between them.",
+      336,
+      "The combined count should be six times Sean’s, and 6 × 56 = 336."
+    ],
+    "T25": [
+      "Each tomato costs the vendor $0.50 − $0.40 = $0.10 less than before.",
+      "Buying enough for a day’s sales saves him 500 × $0.10 = $50.",
+      "Across the seven days of a week his savings come to 7 × $50 = $300.",
+      300,
+      "The weekly multiplication drops one daily saving of $50."
+    ],
+    "T26": [
+      "After keeping two packs for herself, Anne has 15 − 2 = 12 packs to share.",
+      "The packs for her friends contain 12 × 60 = 720 sweets altogether.",
+      "An equal share for each friend is 720 ÷ 10 = 72 sweets.",
+      72,
+      "Subtracting the two retained packs from fifteen leaves thirteen packs."
+    ],
+    "T27": [
+      "The four friends started with eight balloons between them, and Maria’s own balloon brought that to nine.",
+      "Her mum handed out another 4 × 3 = 12 balloons.",
+      "The girls then had 9 + 12 = 21 balloons in all.",
+      21,
+      "Maria is omitted when counting the recipients of the extra balloons."
+    ],
+    "T28": [
+      "Jamie earns 8 × $20 = $160 for her regular hours and works 11 − 8 = 3 extra hours.",
+      "Her hourly overtime rate is $20 plus 150% of $20, making $50.",
+      "Her pay for Tuesday totals $160 + 3 × $50 = $310.",
+      310,
+      "The overtime rate is treated as a 150% increase on the base wage."
+    ],
+    "T29": [
+      "At four feet per hour, the soil takes Bill 24 ÷ 4 = 6 hours to dig through.",
+      "His speed in clay is two feet per hour, so the clay takes 8 ÷ 2 = 4 hours.",
+      "Digging both sections takes 6 + 4 = 10 hours.",
+      10,
+      "Eight feet of clay take as long as sixteen feet of soil, so the equivalent distance is 40 feet at four feet per hour."
+    ],
+    "T30": [
+      "Running on low cools the room by 3 × 2 = 6 degrees.",
+      "High power removes another 4 × 3 = 12 degrees, bringing the drop to 18 degrees.",
+      "Two hours of warming at 2 degrees per hour bring the total drop to 18 + 4 = 22 degrees.",
+      22,
+      "The rise after switching off is added to the temperature drop."
+    ],
+    "T31": [
+      "Taking the $4 price per apple off Monday’s $56 takings gives 56 − 4 = 52 apples picked that day.",
+      "Wednesday’s picking was twice Tuesday’s, giving 2 × 12 = 24 apples.",
+      "Lucy picked 52 + 12 + 24 = 88 apples across the three days.",
+      88,
+      "Subtracts the unit price from the total instead of dividing."
+    ],
+    "T32": [
+      "Initially 1,000 ÷ 5 = 200 beds are occupied, leaving 800 free.",
+      "Over two weeks the hospital admits 14 × 50 = 700 patients.",
+      "Assuming each takes one bed and nobody leaves, the number of free beds falls to 800 − 700 = 100.",
+      100,
+      "The resulting occupancy is 900, matching the initial 200 plus 14 daily groups of 50."
+    ],
+    "T33": [
+      "Claire earns 12 badges a year, so Wendy earns 3 × 12 = 36 badges.",
+      "Amber needs two months for each badge, giving her 12 ÷ 2 = 6 badges a year.",
+      "Wendy’s lead over Amber is 36 + 6 = 42 badges.",
+      42,
+      "The two annual totals are added when the question asks for their difference."
+    ],
+    "T34": [
+      "The glee club had 70% of 20 pizzas left over, which makes 14 pizzas.",
+      "The football team ordered 40 pizzas and left 20% of them, or 8 pizzas.",
+      "That leaves 14 + 8 = 22 pizzas between the two groups.",
+      22,
+      "The 70% eaten by the glee club is counted as the share remaining."
+    ],
+    "T35": [
+      "Ten sandwiches sold for $7 each bring in 10 × $7 = $70.",
+      "Bread for those sandwiches costs 10 × $3 = $30, bringing the expense including cheese and condiments to $60.",
+      "The truck makes a net profit of $70 − $60 = $10.",
+      10,
+      "The cost of a whole loaf is charged once per sandwich."
+    ],
+    "T36": [
+      "Frank gains 5 + 15 + 30 = 50 pairs of shoes during the week.",
+      "Those pairs add 100 individual shoes to his original 200, bringing him to 300.",
+      "After Saturday’s clear-out he has 300 − 180 = 120 shoes left on Sunday.",
+      120,
+      "Starting from 120 and restoring the 180 discarded shoes gives 300, or 50 pairs above the initial 200 shoes."
+    ],
+    "T37": [
+      "The daily takings from individual flowers represent $26 ÷ $2 = 13 sunflowers.",
+      "Bouquet sales account for $56 ÷ $8 = 8 bouquets, or 8 × 12 = 96 more sunflowers a day.",
+      "Over three days Faraday sells 3 × (13 + 96) = 327 sunflowers.",
+      327,
+      "The $56 in bouquet sales is divided by $8 to give eight bouquets."
+    ],
+    "T38": [
+      "The four sets of twin sheets fill 4 ÷ 2 = 2 loads each week.",
+      "The king sheets need a load of their own, bringing the weekly count to three.",
+      "Over 52 weeks Greg does 3 × 52 = 152 loads.",
+      152,
+      "The yearly multiplication counts just one of the three lots of two extra weeks beyond 50."
+    ],
+    "T39": [
+      "To work out her sister’s name length, add four to Indras’s six letters before taking half.",
+      "This gives her sister a name with (6 + 4) ÷ 2 = 5 letters.",
+      "Together the two names contain 6 + 5 = 11 letters.",
+      11,
+      "The extra four letters are added before halving."
+    ],
+    "T40": [
+      "Halving Ben’s four blue tubes gives Jasper 4 ÷ 2 = 2 blue tubes.",
+      "Jasper has three lots of Ben’s three yellow tubes, making 3 × 3 = 9.",
+      "His collection contains 2 + 9 = 11 tubes of paint.",
+      11,
+      "Removing the 9 yellow tubes from 11 leaves 2 blue ones, which double to Ben’s 4."
+    ],
+    "T41": [
+      "Susan’s shift runs for three hours, giving a span of 3 × 60 = 180 minutes.",
+      "Taking off her half-hour break leaves 180 − 30 = 140 minutes of paid work.",
+      "She completes fourteen ten-minute intervals and earns 14 × $5 = $70.",
+      70,
+      "Subtracting a thirty-minute break from three hours yields 140 minutes in the second step."
+    ],
+    "T42": [
+      "The seven lemons bring in 7 × $1.50 = $10.50 each year.",
+      "After paying $3 for upkeep, Carlos has $7.50 a year to cover the planting cost.",
+      "Dividing $90 by $7.50 puts his first profitable harvest in year 12.",
+      12,
+      "The final inference treats breaking even as the first year of positive profit."
+    ],
+    "T43": [
+      "At the first price, Patrick’s hourly takings are 15 × $0.50 = $7.",
+      "That gives him 4 × $7 = $28 before the price change and 2 × 10 × $0.60 = $12 afterwards.",
+      "He earns $28 + $12 = $40 over the six hours.",
+      40,
+      "Fifteen cups at fifty cents each are valued at seven dollars, losing fifty cents per hour."
+    ],
+    "T44": [
+      "Each additional phone costs half the main phone’s $20 charge, or $10.",
+      "One of the five phones is the main one, leaving four at this lower rate.",
+      "The cost of the whole plan is therefore 4 × $10 = $40.",
+      40,
+      "The final bill includes only the extra phones and leaves out the $20 main charge."
+    ],
+    "T45": [
+      "The first two tuna weigh 56 + 46 = 102 kg between them.",
+      "Including the third fish brings the combined weight to 102 + 26 = 138 kg.",
+      "At fifty cents a kilogram, Deandre earns 138 × $0.50 = $69.",
+      69,
+      "Adding the last 26 kg to 102 kg introduces an extra ten kilograms."
+    ],
+    "T46": [
+      "The six eggs supply 6 × 75 = 450 calories.",
+      "Two ounces each of cheese and ham add 2 × 120 = 240 and 2 × 40 = 80 calories respectively.",
+      "John’s omelette contains 450 + 240 + 80 = 770 calories.",
+      770,
+      "Six eggs contribute 450 and two cheese-and-ham portions contribute 2 × 160 = 320."
+    ],
+    "T47": [
+      "The maths and history assignments together take John 20 + 20 = 30 minutes.",
+      "Adding 40 minutes of reading brings the homework time to 70 minutes.",
+      "Three hours give him 180 minutes, leaving 180 − 70 = 110 minutes for a nap.",
+      110,
+      "The two twenty-minute assignments are added as 30 minutes."
+    ],
+    "T48": [
+      "The units digit of 2 × B must be 6, which allows B to be 3 or 8.",
+      "Putting 3 in both places gives 32 × 73 = 2336, too small.",
+      "The other choice gives 82 × 78 = 6396, so B = 8.",
+      8,
+      "Using a difference of squares gives 82 × 78 = 80² − 2² = 6396."
+    ],
+    "T49": [
+      "Pairing the smallest integer with the largest and working inwards gives four pairs worth 10 each, with 5 left over.",
+      "That makes the full sum 4 × 10 + 5 = 44.",
+      "The only square from 35 to 43 is 36, so the missing number is 44 − 36 = 8.",
+      8,
+      "The four pairs and the central 5 are totalled as 44."
+    ],
+    "T50": [
+      "Each can feeds five children, so feeding the fifteen children uses 15 ÷ 5 = 3 cans.",
+      "That leaves 5 − 3 = 2 full cans for the adults.",
+      "The remaining soup provides enough for 2 × 5 = 10 adults.",
+      10,
+      "The final conversion uses the number of children a can feeds for the adult serving rate."
+    ],
+    "T51": [
+      "Freddie must be able to increase each payment by one cent just by adding a coin.",
+      "Getting from zero to the highest amount of 99 cents requires 99 such increases.",
+      "Only a penny gives that increment, so the minimum is 99 coins.",
+      99,
+      "It assumes each successive amount must retain all the coins used for the previous amount."
+    ],
+    "T52": [
+      "An odd total requires an odd number of $5 notes as every $2 note contributes an even amount.",
+      "At most three $5 notes fit, so the choices are one or three.",
+      "These leave $12 or $2, both payable in $2 notes, giving 2 combinations.",
+      2,
+      "The four possible counts of $5 notes leave $17, $12, $7 and $2, with exactly two even remainders."
+    ],
+    "T53": [
+      "Sharing the food equally gives 18 ÷ 12 = 1.5 standard portions per ordered meal.",
+      "The six spare portions therefore account for 6 ÷ 1.5 = 3 meals.",
+      "Removing those from the order leaves 12 − 3 = 9 meals for the friends.",
+      9,
+      "Six spare portions divided by 1.5 portions per meal gives four meals, not three."
+    ],
+    "T54": [
+      "A four-digit palindrome ends with the reverse of its first two digits.",
+      "The prefix 20 gives only 2002, so the next prefix is 21 and the next year is 2112.",
+      "Combining the two halves gives a digit product of (2 + 1) × (1 + 2) = 9.",
+      9,
+      "The digits of each half are added before the two halves are multiplied."
+    ],
+    "T55": [
+      "The two zeros form one block, so the objects to arrange are 2, 4 and 00.",
+      "Either non-zero digit can lead, and the other digit can go before or after the block.",
+      "The two choices at each stage give 2 × 2 = 4 numbers.",
+      4,
+      "The two identical zeros are incorrectly required to stay next to each other."
+    ],
+    "T56": [
+      "There are four choices for the first starter and three remaining choices for the second.",
+      "Either of the two players left can start alongside them, giving 4 × 3 × 2 = 24 ordered selections.",
+      "Allowing three orders per trio gives 24 ÷ 3 = 8 different teams.",
+      8,
+      "An unordered trio has six possible orders, whereas the last step removes only three."
+    ],
+    "T57": [
+      "As a boy Cheenu ran 15 miles in 210 minutes, taking 210 ÷ 15 = 14 minutes per mile.",
+      "His walking pace is 240 ÷ 10 = 24 minutes per mile.",
+      "Each mile now takes him 24 − 14 = 10 minutes longer.",
+      10,
+      "For ten miles the two paces give 240 and 140 minutes, a difference of 100 minutes."
+    ],
+    "T58": [
+      "Three of the largest packs supply 72 cans, leaving 90 − 72 = 12 cans to buy.",
+      "One medium pack covers that remainder, while three packs of any size fall short of 90.",
+      "The minimum purchase is therefore 3 + 1 = 4 packs.",
+      4,
+      "The subtraction from 90 after buying three large packs leaves 18, not 12."
+    ],
+    "T59": [
+      "Since 20% is one fifth of the whole, the original number is 5 × 12 = 60.",
+      "A tenth of this number gives a 10% share of 60 ÷ 10 = 5.",
+      "Three such shares make 30%, or 3 × 5 = 15.",
+      15,
+      "Ten per cent of 60 is calculated as 5."
+    ],
+    "T60": [
+      "Only 6 occurs twice, and one extra entry cannot make another value more frequent, so the unique mode must be 6.",
+      "The mean requires a total of 7 × 6 = 42, and the six known entries sum to 30.",
+      "The missing value is 42 − 30 = 12, keeping 6 in the middle.",
+      12,
+      "The six given entries sum to 31, one above the subtotal used in the second step."
+    ],
+    "T61": [
+      "Any of the four digits can start the number, giving 4 × 3 × 2 × 1 = 24 orders before accounting for repeats.",
+      "Exchanging the two copies of 2 leaves every arrangement unchanged.",
+      "Dividing out that duplication gives 24 ÷ 2 = 12 numbers.",
+      12,
+      "The first position is allowed to contain zero, admitting three shorter numbers."
+    ],
+    "T62": [
+      "Danica can fill three rows with 3 × 6 = 18 cars.",
+      "She has 23 − 18 = 5 cars left to start the next row.",
+      "Filling that row requires the smallest possible purchase of 6 − 5 = 1 car.",
+      1,
+      "Four full rows need 24 cars, exactly one above the stock of 23."
+    ],
+    "T63": [
+      "A strip one foot wide along the length of the floor covers 12 square feet.",
+      "Nine of those strips cover the full width, giving an area of 9 × 12 = 108 square feet.",
+      "With three feet per yard, the carpet required is 108 ÷ 3 = 36 square yards.",
+      36,
+      "The linear conversion factor of three is applied to area without squaring it."
+    ],
+    "T64": [
+      "Since b divides both 12 and 15, it divides their greatest common divisor, 3.",
+      "This leaves a to supply 4 and c to supply 5, with one also needing the common factor 3.",
+      "The minimum is therefore 4 × 5 × 3 = 60, achieved by a = 12, b = 3 and c = 5.",
+      60,
+      "The factor 3 may come entirely from b, so it need not divide either a or c."
+    ],
+    "T65": [
+      "Dividing 588 by 3 leaves 196, which factors as 2⁴ × 7².",
+      "Reading off the powers of the four primes gives w = 4, x = 1, y = 0 and z = 2.",
+      "The weighted sum is 2 × 4 + 3 × 1 + 5 × 0 + 7 × 2 = 25.",
+      25,
+      "The factorisation of 196 gives the exponent of 2 as four instead of two."
+    ],
+    "T66": [
+      "A two-digit prime could be neither even nor divisible by 7, leaving at most two true statements.",
+      "The number must therefore be even, divisible by 7 and contain a 9, necessarily in the tens place.",
+      "The only multiple of 14 in the nineties is 98, whose units digit is 8.",
+      8,
+      "98 equals 14 × 7, is even and composite, and contains a 9."
+    ],
+    "T67": [
+      "The fee is a multiple of 11 between $102 and $192, so each member pays between $10 and $17 inclusive.",
+      "Multiplication by 11 preserves the units digit here, making $12 the only possible contribution.",
+      "The total is 11 × $12 = $122, so the missing digit is 2.",
+      2,
+      "The product 11 × 12 is written as 122."
+    ],
+    "T68": [
+      "Equal spacing means the two outer numbers add up to twice the middle number, or 30.",
+      "Writing x for the smallest and 4x for the largest gives x + 4x = 30.",
+      "Collecting terms gives 6x = 30, so the smallest number is 5.",
+      5,
+      "The final simplification combines x and 4x into six copies of x."
+    ],
+    "T69": [
+      "The five consecutive numbers have mean 17, so their sum is 5 × 17 = 84.",
+      "As 84 is divisible by 4, the erased number must itself be divisible by 4.",
+      "The only multiple of 4 among the five numbers is 16.",
+      16,
+      "The initial product of 5 and 17 is one too small."
+    ],
+    "T70": [
+      "If the bag contains n sweets, the number of red sweets is 5n/6 and must be a whole number.",
+      "Since the fraction is in lowest terms, n must be divisible by 5.",
+      "The only listed total divisible by 5 is 10.",
+      10,
+      "The divisibility test uses the numerator of the reduced probability instead of the denominator."
+    ],
+    "T71": [
+      "Let the third integer be n, making the fourth n + 1.",
+      "Their sum gives 2n + 1 = 11, so the third integer is 5.",
+      "Moving three places further along the list gives the sixth integer as 5 + 3 = 8.",
+      8,
+      "Counting backwards from 8 gives 6 and 5 in fourth and third place, which add to 11."
+    ]
+  }
+}

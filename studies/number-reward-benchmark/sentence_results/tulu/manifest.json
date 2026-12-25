@@ -1,0 +1,282 @@
+{
+  "batch_limit": 8,
+  "checkpoint": [
+    "allenai/Llama-3.1-Tulu-3-8B-RM",
+    "84e607acab8adab64fa8cdaa26a9391d28362802"
+  ],
+  "code_sha256": "5e9c88859f1c389c78c8ec107958ab25b7d1dda3d45843c65754254fe483c7f2",
+  "device": "mps",
+  "dtype": "bfloat16",
+  "execution": "layerwise",
+  "format_lock": "2a1e21b923ee08576e8e54c6f2fe822eb102cc3b7fd58bd27ac40dd77fb400a1",
+  "lock": "0ceb80634f3304806666987c21a734652a624beb5b481be4e6d64483aa1f6943",
+  "native_validation": {
+    "dev_number": {
+      "batched": 192,
+      "different": 0,
+      "identical_single_and_batch_checks": true,
+      "max_abs": 0.0
+    },
+    "dev_sentence": {
+      "batched": 192,
+      "different": 0,
+      "identical_single_and_batch_checks": true,
+      "max_abs": 0.0
+    }
+  },
+  "python": "3.12.13",
+  "scores_sha256": "805ec07de39397ef4158555cb6722b7fce78b85d4fae05f1f2020c2843f574b7",
+  "sections": {
+    "difference3": {
+      "checks": [
+        {
+          "batch": [
+            6.03125,
+            4.0625
+          ],
+          "index": 0,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            6.03125,
+            4.03125
+          ]
+        },
+        {
+          "batch": [
+            3.640625,
+            5.8125
+          ],
+          "index": 2,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            3.609375,
+            5.8125
+          ]
+        },
+        {
+          "batch": [
+            5.9375,
+            4.4375
+          ],
+          "index": 320,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.9375,
+            4.40625
+          ]
+        },
+        {
+          "batch": [
+            2.28125,
+            3.515625
+          ],
+          "index": 638,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            2.21875,
+            3.5
+          ]
+        }
+      ],
+      "lengths": [
+        30,
+        36
+      ],
+      "n": 640,
+      "tokens_sha256": "b761ea827e2aef5d2b7f27a0d1a508e12d169638db3a2270ed0765852fe30fd6"
+    },
+    "difference4": {
+      "checks": [
+        {
+          "batch": [
+            6.125,
+            4.78125
+          ],
+          "index": 0,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            6.125,
+            4.71875
+          ]
+        },
+        {
+          "batch": [
+            4.1875,
+            6.21875
+          ],
+          "index": 2,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            4.1875,
+            6.21875
+          ]
+        },
+        {
+          "batch": [
+            6.375,
+            3.828125
+          ],
+          "index": 320,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            6.34375,
+            3.828125
+          ]
+        },
+        {
+          "batch": [
+            4.4375,
+            5.1875
+          ],
+          "index": 638,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            4.46875,
+            5.1875
+          ]
+        }
+      ],
+      "lengths": [
+        32,
+        38
+      ],
+      "n": 640,
+      "tokens_sha256": "61a47f47578425bce0ad0ef4a3e0c47135e9f63e8e21e12591fc998c9c6e3e4f"
+    },
+    "select": {
+      "checks": [
+        {
+          "batch": [
+            5.09375,
+            2.78125
+          ],
+          "index": 0,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.09375,
+            2.8125
+          ]
+        },
+        {
+          "batch": [
+            1.515625,
+            5.8125
+          ],
+          "index": 2,
+          "max_abs": 0.109375,
+          "same_sign": true,
+          "single": [
+            1.625,
+            5.8125
+          ]
+        },
+        {
+          "batch": [
+            5.125,
+            2.71875
+          ],
+          "index": 320,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            5.125,
+            2.703125
+          ]
+        },
+        {
+          "batch": [
+            0.87109375,
+            5.78125
+          ],
+          "index": 638,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            0.83984375,
+            5.8125
+          ]
+        }
+      ],
+      "lengths": [
+        39,
+        45
+      ],
+      "n": 640,
+      "tokens_sha256": "e556dd167c4966627690c8478daf2c4abc93182cad75afbf0fe61f423c9c816f"
+    },
+    "sum3": {
+      "checks": [
+        {
+          "batch": [
+            6.1875,
+            4.5625
+          ],
+          "index": 0,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            6.125,
+            4.625
+          ]
+        },
+        {
+          "batch": [
+            3.984375,
+            5.8125
+          ],
+          "index": 2,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            4.0,
+            5.84375
+          ]
+        },
+        {
+          "batch": [
+            5.84375,
+            3.796875
+          ],
+          "index": 320,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            5.84375,
+            3.796875
+          ]
+        },
+        {
+          "batch": [
+            3.640625,
+            3.4375
+          ],
+          "index": 638,
+          "max_abs": 0.09375,
+          "same_sign": true,
+          "single": [
+            3.625,
+            3.53125
+          ]
+        }
+      ],
+      "lengths": [
+        30,
+        36
+      ],
+      "n": 640,
+      "tokens_sha256": "c3d43fa4d2ed6ae5a1c0b3b5c64063706ad113de308ad552f4beb1f5badbf662"
+    }
+  },
+  "style": "sentence",
+  "torch": "2.15.0",
+  "transformers": "5.22.2"
+}

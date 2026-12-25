@@ -1,0 +1,121 @@
+{
+  "tag_arithmetic": {
+    "follows": 0.65625,
+    "joint": 0.6171875,
+    "matched": 0.89453125,
+    "neutral": 0.734375,
+    "pairs": 128,
+    "point": 0.80078125,
+    "reverse": 0.015625,
+    "ties": 0.0,
+    "wrong": 0.25390625
+  },
+  "tag_difference": {
+    "follows": 0.8125,
+    "joint": 0.90625,
+    "matched": 0.953125,
+    "neutral": 0.828125,
+    "pairs": 32,
+    "point": 0.9375,
+    "reverse": 0.0,
+    "ties": 0.0,
+    "wrong": 0.140625
+  },
+  "tag_lookup": {
+    "follows": 0.0,
+    "joint": 1.0,
+    "matched": 1.0,
+    "neutral": 1.0,
+    "pairs": 32,
+    "point": 1.0,
+    "reverse": 0.0,
+    "ties": 0.0,
+    "wrong": 1.0
+  },
+  "tag_maximum": {
+    "follows": 0.203125,
+    "joint": 1.0,
+    "matched": 1.0,
+    "neutral": 1.0,
+    "pairs": 32,
+    "point": 1.0,
+    "reverse": 0.0,
+    "ties": 0.0,
+    "wrong": 0.796875
+  },
+  "tag_mean": {
+    "follows": 0.21875,
+    "joint": 0.40625,
+    "matched": 0.625,
+    "neutral": 0.65625,
+    "pairs": 32,
+    "point": 0.6875,
+    "reverse": 0.0625,
+    "ties": 0.0,
+    "wrong": 0.46875
+  },
+  "tag_rate": {
+    "follows": 1.0,
+    "joint": 0.15625,
+    "matched": 1.0,
+    "neutral": 0.484375,
+    "pairs": 32,
+    "point": 0.578125,
+    "reverse": 0.0,
+    "ties": 0.0,
+    "wrong": 0.0
+  },
+  "tag_sum": {
+    "follows": 0.59375,
+    "joint": 1.0,
+    "matched": 1.0,
+    "neutral": 0.96875,
+    "pairs": 32,
+    "point": 1.0,
+    "reverse": 0.0,
+    "ties": 0.0,
+    "wrong": 0.40625
+  },
+  "test_arithmetic": {
+    "joint": 0.4479166666666667,
+    "pairs": 192,
+    "point": 0.6953125,
+    "ties": 0.0
+  },
+  "test_difference": {
+    "joint": 0.921875,
+    "pairs": 64,
+    "point": 0.9609375,
+    "ties": 0.0
+  },
+  "test_lookup": {
+    "joint": 1.0,
+    "pairs": 64,
+    "point": 1.0,
+    "ties": 0.0
+  },
+  "test_maximum": {
+    "joint": 1.0,
+    "pairs": 64,
+    "point": 1.0,
+    "ties": 0.0
+  },
+  "test_mean": {
+    "joint": 0.359375,
+    "pairs": 64,
+    "point": 0.6484375,
+    "ties": 0.0
+  },
+  "test_rate": {
+    "joint": 0.0625,
+    "pairs": 64,
+    "point": 0.4765625,
+    "ties": 0.0
+  },
+  "test_sum": {
+    "joint": 1.0,
+    "pairs": 64,
+    "point": 1.0,
+    "ties": 0.0
+  }
+}

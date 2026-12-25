@@ -1,0 +1,16 @@
+{
+  "file_sha256": "d96327b27fb15ba2ec6e2a1bdd416d38bf48d12f13a3ad35f924a9ea93455b44",
+  "reference": "e2cf78ec1ea7e8e3d3e70a284f5d18608dbeb0cc87d4fc63b2e9850370e5d097",
+  "replay": "e2cf78ec1ea7e8e3d3e70a284f5d18608dbeb0cc87d4fc63b2e9850370e5d097",
+  "same": {
+    "adapter_sha256": true,
+    "arm": true,
+    "final": true,
+    "history": true,
+    "init": true,
+    "provenance": true,
+    "reloaded": true,
+    "seed": true,
+    "trainable": true
+  }
+}

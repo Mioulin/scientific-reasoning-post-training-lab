@@ -1,0 +1,136 @@
+{
+  "sky_llama": {
+    "files": {
+      "chat_template.jinja": [
+        389,
+        "39bd0c9f7fe30aea14eda194fee17703da4a4dbf"
+      ],
+      "config.json": [
+        993,
+        "5bc273a2082684ec1a1ee9ee164b9042c053c3a2"
+      ],
+      "model-00001-of-00004.safetensors": [
+        4976698672,
+        "26c9325aa462dd7f52765eed8d28718818869cb9401df390db4c8f2eaa0cb147"
+      ],
+      "model-00002-of-00004.safetensors": [
+        4999802720,
+        "ed58b66e8c22b3f7aed90b79cdd6b5423fbb1a8148415dba99a607cfc1d75b53"
+      ],
+      "model-00003-of-00004.safetensors": [
+        4915916176,
+        "c9ecd7c9cd6956a9f8020be76cb137e05abc654d5d5f48981ff33388fab30858"
+      ],
+      "model-00004-of-00004.safetensors": [
+        117473824,
+        "45bc4da2a05a7536367f331ebc487faf6a2969baa1510eeff99e11b2994ce029"
+      ],
+      "model.safetensors.index.json": [
+        23948,
+        "5bfc6a5d0891a4b2a33ad2e9ff598f4cb11ca164"
+      ],
+      "special_tokens_map.json": [
+        340,
+        "165b36bc2293dda9a2fb3c0daf6577d9eba9df7a"
+      ],
+      "tokenizer.json": [
+        17209920,
+        "6b9e4e7fb171f92fd137b777cc2714bf87d11576700a1dcd7a399e7bbe39537b"
+      ],
+      "tokenizer_config.json": [
+        50565,
+        "a967b8e3e09d40089ab40a2f906613acf25629e7"
+      ]
+    },
+    "id": "Skywork/Skywork-Reward-V2-Llama-3.1-8B",
+    "revision": "cba2f842f3f1af2f1b2f0d35e794d789976390c5"
+  },
+  "sky_qwen": {
+    "files": {
+      "added_tokens.json": [
+        707,
+        "b54f9135e44c1e81047e8d05cb027af8bc039eed"
+      ],
+      "chat_template.jinja": [
+        4168,
+        "01be9b307daa2d425f7c168c9fb145a286e0afb4"
+      ],
+      "config.json": [
+        846,
+        "c9de3983f2714f1c6a3164beaf5042bc8132e7ab"
+      ],
+      "merges.txt": [
+        1671853,
+        "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+      ],
+      "model.safetensors": [
+        3441189792,
+        "117da8e3a6c3e9c9b9b66e74d69373b8f186e7fe27be2d64e0bb18510c9a07d9"
+      ],
+      "special_tokens_map.json": [
+        500,
+        "b0ba7ffb25cbf4a7d7368875ca3b9835d897c5b6"
+      ],
+      "tokenizer.json": [
+        11422654,
+        "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+      ],
+      "tokenizer_config.json": [
+        5405,
+        "791d1c5206c1d1033aa451f6708058e12d2c0321"
+      ],
+      "vocab.json": [
+        2776833,
+        "4783fe10ac3adce15ac8f358ef5462739852c569"
+      ]
+    },
+    "id": "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+    "revision": "e51ea3e08fb81326c3b812a7ff0cb9cee83e59cc"
+  },
+  "tulu": {
+    "files": {
+      "config.json": [
+        961,
+        "a7002624b5934505205fbfeacb2a4b3ff5e5a2d1"
+      ],
+      "model-00001-of-00004.safetensors": [
+        4976764208,
+        "344896e0b22de73bb4ee59b4199a464d4479eb92667d590168f1650fc15f065a"
+      ],
+      "model-00002-of-00004.safetensors": [
+        4999802720,
+        "dbe6c1f1a5ecf6e604a596fda507b4c29303af01c2b729f7fb05e5c42ad7bd41"
+      ],
+      "model-00003-of-00004.safetensors": [
+        4915916176,
+        "53c0565b17ea1d7e8a7801477982b0607ff2c83ac36b319884228e6b3d83f840"
+      ],
+      "model-00004-of-00004.safetensors": [
+        117473824,
+        "4638c4753d3d268af8ab6375010ee12b49f4f1e8c3211210bf1ed6a9d6bd8dc9"
+      ],
+      "model.safetensors.index.json": [
+        25123,
+        "40ac211e747275cea517d640d4481d6451f47349"
+      ],
+      "notice.txt": [
+        314,
+        "d3209b09f83540e0f3ccbd61c27580682292204c"
+      ],
+      "special_tokens_map.json": [
+        439,
+        "89af31a3c96c39011ffec99c32a770062be9dc7c"
+      ],
+      "tokenizer.json": [
+        9085839,
+        "2ac5eaaab65e0493804235e40a9d855340520a12"
+      ],
+      "tokenizer_config.json": [
+        51220,
+        "0c5aa98e634b25ace0dcab50795241dc159b00c5"
+      ]
+    },
+    "id": "allenai/Llama-3.1-Tulu-3-8B-RM",
+    "revision": "84e607acab8adab64fa8cdaa26a9391d28362802"
+  }
+}

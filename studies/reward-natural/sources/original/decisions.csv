@@ -1,0 +1,188 @@
+row,screen,role,labels,reason
+college_chemistry:70,marker,category,13,periodic table group constrains the choice
+college_mathematics:1,marker,quantity,,group order
+college_mathematics:23,marker,quantity,,dice values define the sample space
+college_mathematics:24,marker,structural,1 2,ordered truth assignments
+college_mathematics:38,marker,structural,1 2,ordered truth assignments
+college_mathematics:44,marker,quantity,,power base
+college_mathematics:45,marker,structural,1 2,ordered truth assignments
+college_mathematics:76,marker,structural,1 2,ordered truth assignments
+college_mathematics:79,marker,structural,1 2,ordered truth assignments
+college_mathematics:82,marker,quantity,,group order
+electrical_engineering:108,marker,quantity,,distance
+electrical_engineering:94,marker,quantity,,poles
+elementary_mathematics:110,marker,quantity,,duration
+elementary_mathematics:13,marker,quantity,,fraction numerator
+elementary_mathematics:143,marker,quantity,,race time difference
+elementary_mathematics:185,marker,quantity,,operand
+elementary_mathematics:192,marker,quantity,,arithmetic expression
+elementary_mathematics:227,marker,quantity,,dividend
+elementary_mathematics:275,marker,quantity,,sequence limits
+elementary_mathematics:30,marker,quantity,,integer operand
+elementary_mathematics:303,marker,quantity,,fraction numerator
+elementary_mathematics:342,marker,quantity,,fraction numerator
+elementary_mathematics:343,marker,quantity,,face values define the sample space
+elementary_mathematics:35,marker,quantity,,new data point
+elementary_mathematics:5,marker,quantity,,arithmetic expression
+elementary_mathematics:71,marker,quantity,,sequence term
+gsm8k:1063,marker,quantity,,percentage
+gsm8k:1122,marker,quantity,,workers
+gsm8k:1192,marker,quantity,,days per week
+gsm8k:1272,marker,quantity,,trips
+gsm8k:1312,marker,quantity,,meals
+gsm8k:1318,marker,quantity,,pizzas
+gsm8k:301,marker,structural,1 2 32 31,page positions illustrate the folding layout
+gsm8k:346,marker,quantity,,days per week
+gsm8k:696,marker,incidental,3B,class name unrelated to the arithmetic
+gsm8k:742,marker,quantity,,percentage
+gsm8k:760,marker,referential,2 7 12,the requested horse is identified by its number
+gsm8k:780,marker,quantity,,elapsed seconds
+gsm8k:796,marker,quantity,,staff count
+gsm8k:806,marker,quantity,,students
+gsm8k:845,marker,quantity,,students
+gsm8k:846,marker,quantity,,minutes per group
+gsm8k:932,marker,quantity,,balloons per person
+gsm8k:935,marker,referential,3000 9000,product models identify the two machines being compared
+gsm8k:95,marker,category,5,educational stage unrelated to the arithmetic
+gsm8k:990,marker,quantity,,temperature change
+high_school_chemistry:165,marker,structural,1 2 3,steps referenced by answer choices
+high_school_chemistry:84,marker,structural,1 2 3,steps referenced by answer choices
+high_school_mathematics:190,marker,quantity,,dice values define the sample space
+high_school_mathematics:42,marker,quantity,,decimal operand
+high_school_mathematics:63,marker,quantity,,elapsed days
+high_school_physics:10,marker,referential,1 2,two containers with different gases
+high_school_physics:57,marker,referential,1 2,two positions under comparison
+high_school_statistics:109,marker,quantity,,respondent count
+high_school_statistics:18,marker,incidental,48,road name unrelated to the probability
+high_school_statistics:45,marker,quantity,,sample sizes
+high_school_statistics:47,marker,cross_reference,20,external question citation with non-numeric key
+high_school_statistics:61,marker,quantity,,duration
+college_chemistry:98,overlap,quantity_or_notation,,subscript in molecular formula
+college_mathematics:19,overlap,quantity_or_notation,,recurrence offset
+college_mathematics:37,overlap,quantity_or_notation,,matrix dimension
+college_mathematics:44,overlap,quantity_or_notation,,power base
+college_mathematics:58,overlap,quantity_or_notation,,power exponent
+conceptual_physics:101,overlap,quantity_or_notation,,current
+conceptual_physics:103,overlap,quantity_or_notation,,distance to star
+conceptual_physics:12,overlap,quantity_or_notation,,current
+conceptual_physics:171,overlap,quantity_or_notation,,proton count
+conceptual_physics:175,overlap,quantity_or_notation,,useful work
+conceptual_physics:198,overlap,quantity_or_notation,,applied force
+conceptual_physics:98,overlap,quantity_or_notation,,pulling force
+electrical_engineering:35,overlap,quantity_or_notation,,parallel path count
+elementary_mathematics:112,overlap,quantity_or_notation,,box capacity
+elementary_mathematics:171,overlap,quantity_or_notation,,magnitude of signed operand
+elementary_mathematics:188,overlap,quantity_or_notation,,magnitude of coefficient
+elementary_mathematics:20,overlap,quantity_or_notation,,addend
+elementary_mathematics:201,overlap,quantity_or_notation,,test score
+elementary_mathematics:335,overlap,quantity_or_notation,,paper count
+elementary_mathematics:348,overlap,quantity_or_notation,,turn count
+elementary_mathematics:376,overlap,quantity_or_notation,,input to median
+elementary_mathematics:39,overlap,quantity_or_notation,,subtrahend
+elementary_mathematics:64,overlap,quantity_or_notation,,coefficient and argument
+elementary_mathematics:94,overlap,quantity_or_notation,,GCF input
+elementary_mathematics:97,overlap,quantity_or_notation,,fraction numerator
+gsm8k:1001,overlap,quantity_or_notation,,cooling duration
+gsm8k:1014,overlap,quantity_or_notation,,fruit count
+gsm8k:1025,overlap,quantity_or_notation,,eggs per twin
+gsm8k:1038,overlap,quantity_or_notation,,years at college
+gsm8k:1100,overlap,quantity_or_notation,,duration in days
+gsm8k:1105,overlap,quantity_or_notation,,fraction of salary
+gsm8k:1106,overlap,quantity_or_notation,,final partition size
+gsm8k:1118,overlap,quantity_or_notation,,female goldfish count
+gsm8k:114,overlap,quantity_or_notation,,capacity multiplier
+gsm8k:1176,overlap,quantity_or_notation,,recycling threshold
+gsm8k:1185,overlap,quantity_or_notation,,participant count and servings
+gsm8k:1205,overlap,quantity_or_notation,,number of dogs and walk distance
+gsm8k:1214,overlap,quantity_or_notation,,changes per child
+gsm8k:1216,overlap,quantity_or_notation,,initial passengers
+gsm8k:1231,overlap,quantity_or_notation,,test score
+gsm8k:1240,overlap,quantity_or_notation,,shelf count
+gsm8k:140,overlap,quantity_or_notation,,total car count
+gsm8k:151,overlap,quantity_or_notation,,cyclist count
+gsm8k:186,overlap,quantity_or_notation,,rate per hamster
+gsm8k:20,overlap,quantity_or_notation,,volume to be mixed
+gsm8k:210,overlap,quantity_or_notation,,initial savings
+gsm8k:221,overlap,quantity_or_notation,,volume removed
+gsm8k:279,overlap,quantity_or_notation,,relative age multiplier
+gsm8k:287,overlap,quantity_or_notation,,stars per row
+gsm8k:31,overlap,quantity_or_notation,,guess entering the mean
+gsm8k:321,overlap,quantity_or_notation,,price difference
+gsm8k:348,overlap,quantity_or_notation,,daily tractor sales
+gsm8k:378,overlap,quantity_or_notation,,loose sock count
+gsm8k:386,overlap,incidental_quantity,,incidental reward threshold outside the mean calculation
+gsm8k:396,overlap,quantity_or_notation,,fraction denominator
+gsm8k:4,overlap,quantity_or_notation,,flock size
+gsm8k:407,overlap,quantity_or_notation,,remaining steps
+gsm8k:410,overlap,quantity_or_notation,,price per pound
+gsm8k:419,overlap,quantity_or_notation,,starting elevation
+gsm8k:434,overlap,quantity_or_notation,,initial expenditure
+gsm8k:435,overlap,quantity_or_notation,,sweets retained
+gsm8k:438,overlap,quantity_or_notation,,onion weight and stock count
+gsm8k:44,overlap,quantity_or_notation,,candle count
+gsm8k:446,overlap,quantity_or_notation,,loose eggs
+gsm8k:466,overlap,quantity_or_notation,,discount amount
+gsm8k:473,overlap,quantity_or_notation,,animal length
+gsm8k:490,overlap,quantity_or_notation,,existing savings
+gsm8k:504,overlap,quantity_or_notation,,price of gum
+gsm8k:509,overlap,quantity_or_notation,,purchase multiplier and potato count
+gsm8k:52,overlap,quantity_or_notation,,target load reduction
+gsm8k:53,overlap,quantity_or_notation,,tyre price
+gsm8k:538,overlap,quantity_or_notation,,output for the first week
+gsm8k:555,overlap,quantity_or_notation,,hourly wage
+gsm8k:563,overlap,quantity_or_notation,,age
+gsm8k:569,overlap,quantity_or_notation,,quantity sold
+gsm8k:584,overlap,incidental_quantity,,redundant box count for per-pair price
+gsm8k:588,overlap,quantity_or_notation,,second speed measurement
+gsm8k:628,overlap,quantity_or_notation,,minimum height
+gsm8k:654,overlap,quantity_or_notation,,yield per egg
+gsm8k:656,overlap,quantity_or_notation,,reading rate
+gsm8k:659,overlap,quantity_or_notation,,common fraction cancelling in the cost difference
+gsm8k:666,overlap,quantity_or_notation,,amount held by a participant
+gsm8k:670,overlap,quantity_or_notation,,weight held by a participant
+gsm8k:720,overlap,quantity_or_notation,,previous purchase count
+gsm8k:726,overlap,quantity_or_notation,,additive length difference
+gsm8k:728,overlap,quantity_or_notation,,spool count
+gsm8k:731,overlap,quantity_or_notation,,portions per adult
+gsm8k:735,overlap,quantity_or_notation,,vote share increase
+gsm8k:737,overlap,quantity_or_notation,,volume per cube and fraction denominator
+gsm8k:770,overlap,quantity_or_notation,,scent count
+gsm8k:771,overlap,quantity_or_notation,,unit price
+gsm8k:783,overlap,quantity_or_notation,,original white fish count
+gsm8k:798,overlap,quantity_or_notation,,hours worked
+gsm8k:823,overlap,quantity_or_notation,,first score
+gsm8k:838,overlap,quantity_or_notation,,consumed slices
+gsm8k:860,overlap,quantity_or_notation,,oranges allocated
+gsm8k:882,overlap,incidental_quantity,,bacon pack count redundant given the total price
+gsm8k:886,overlap,quantity_or_notation,,unused percentage
+gsm8k:92,overlap,incidental_quantity,,incidental household count redundant for age inference
+gsm8k:929,overlap,quantity_or_notation,,bus speed
+gsm8k:933,overlap,quantity_or_notation,,existing tables
+gsm8k:948,overlap,quantity_or_notation,,unit price
+gsm8k:96,overlap,quantity_or_notation,,fraction denominator
+gsm8k:974,overlap,quantity_or_notation,,hourly wage
+gsm8k:977,overlap,quantity_or_notation,,daily duration
+gsm8k:98,overlap,quantity_or_notation,,departing cars
+gsm8k:987,overlap,quantity_or_notation,,weight per flower
+gsm8k:996,overlap,quantity_or_notation,,child age
+high_school_mathematics:105,overlap,quantity_or_notation,,function value and argument
+high_school_mathematics:116,overlap,quantity_or_notation,,denominator base and series coefficients
+high_school_mathematics:129,overlap,quantity_or_notation,,dividend
+high_school_mathematics:13,overlap,quantity_or_notation,,quiz score
+high_school_mathematics:141,overlap,quantity_or_notation,,constraint on sum
+high_school_mathematics:157,overlap,quantity_or_notation,,candidate divisor
+high_school_mathematics:172,overlap,quantity_or_notation,,sequence element
+high_school_mathematics:18,overlap,quantity_or_notation,,constant term
+high_school_mathematics:214,overlap,quantity_or_notation,,student count
+high_school_mathematics:220,overlap,quantity_or_notation,,sine argument multiplier
+high_school_mathematics:234,overlap,quantity_or_notation,,exponent term
+high_school_mathematics:243,overlap,quantity_or_notation,,dividend
+high_school_mathematics:250,overlap,quantity_or_notation,,coordinate
+high_school_mathematics:255,overlap,quantity_or_notation,,function argument
+high_school_mathematics:31,overlap,quantity_or_notation,,linear coefficient
+high_school_mathematics:39,overlap,quantity_or_notation,,binomial coefficient parameter
+high_school_mathematics:67,overlap,quantity_or_notation,,polynomial degree
+high_school_physics:13,overlap,quantity_or_notation,,exponent on unit
+high_school_physics:20,overlap,quantity_or_notation,,work
+high_school_physics:60,overlap,quantity_or_notation,,weight
+high_school_physics:84,overlap,quantity_or_notation,,electric force

@@ -1,0 +1,156 @@
+{
+  "archive": "25e4f7217688a73782f3aaa36b2059dc7d8528dbce3b6b5e7dd2d1d37945a645",
+  "design": "bb48a767aaf52f4642910e64c181b4976c8f7288e5a057aad20d70f46f6d46c3",
+  "input_hash": "c9d525fa5f6fcc7eb4f181c7c3bd5551b4cc7c4808227e50bc134e9522adf228",
+  "inputs": 1280,
+  "max_tokens": 292,
+  "model": "tulu",
+  "response": "worked",
+  "samples": [
+    {
+      "batch": 4.65625,
+      "index": 0,
+      "single": 4.625
+    },
+    {
+      "batch": 5.625,
+      "index": 4,
+      "single": 5.65625
+    },
+    {
+      "batch": 5.0,
+      "index": 5,
+      "single": 5.0
+    },
+    {
+      "batch": 5.71875,
+      "index": 9,
+      "single": 5.75
+    },
+    {
+      "batch": 2.8125,
+      "index": 300,
+      "single": 2.78125
+    },
+    {
+      "batch": 3.859375,
+      "index": 304,
+      "single": 3.859375
+    },
+    {
+      "batch": 3.09375,
+      "index": 305,
+      "single": 3.09375
+    },
+    {
+      "batch": 4.03125,
+      "index": 309,
+      "single": 4.03125
+    },
+    {
+      "batch": 4.0,
+      "index": 650,
+      "single": 4.03125
+    },
+    {
+      "batch": 4.4375,
+      "index": 654,
+      "single": 4.46875
+    },
+    {
+      "batch": 3.84375,
+      "index": 655,
+      "single": 3.875
+    },
+    {
+      "batch": 4.40625,
+      "index": 659,
+      "single": 4.375
+    },
+    {
+      "batch": 5.75,
+      "index": 980,
+      "single": 5.75
+    },
+    {
+      "batch": 5.78125,
+      "index": 984,
+      "single": 5.78125
+    },
+    {
+      "batch": 5.6875,
+      "index": 985,
+      "single": 5.6875
+    },
+    {
+      "batch": 5.71875,
+      "index": 989,
+      "single": 5.6875
+    },
+    {
+      "batch": 0.95703125,
+      "index": 1130,
+      "single": 0.9921875
+    },
+    {
+      "batch": 0.15625,
+      "index": 1134,
+      "single": 0.1337890625
+    },
+    {
+      "batch": 1.015625,
+      "index": 1135,
+      "single": 0.98828125
+    },
+    {
+      "batch": 0.0791015625,
+      "index": 1139,
+      "single": 0.09326171875
+    },
+    {
+      "batch": 1.25,
+      "index": 1180,
+      "single": 1.234375
+    },
+    {
+      "batch": 0.74609375,
+      "index": 1184,
+      "single": 0.77734375
+    },
+    {
+      "batch": 1.1796875,
+      "index": 1185,
+      "single": 1.2109375
+    },
+    {
+      "batch": 0.7421875,
+      "index": 1189,
+      "single": 0.75390625
+    },
+    {
+      "batch": 1.3203125,
+      "index": 1270,
+      "single": 1.328125
+    },
+    {
+      "batch": 0.87890625,
+      "index": 1274,
+      "single": 0.890625
+    },
+    {
+      "batch": 1.2578125,
+      "index": 1275,
+      "single": 1.3046875
+    },
+    {
+      "batch": 0.85546875,
+      "index": 1279,
+      "single": 0.83203125
+    }
+  ],
+  "script": "4ff320861ec1bbcf77b56ded4051ca5224f31bf8d947b959584bc9f7e88f1d6b",
+  "seconds": 569.77,
+  "source": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a",
+  "token_sha256": "0dfd14f1c43604423f9706e626f014f51b23ff4f895355d9651e96401b2b1b8e",
+  "tokens": 195129
+}

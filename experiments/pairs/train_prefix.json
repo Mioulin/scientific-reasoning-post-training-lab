@@ -1,0 +1,7 @@
+{
+  "elapsed_s": 13.453473041998222,
+  "max_abs_error": 1.9073486328125e-06,
+  "reference_checks": 4,
+  "sequences": 1056,
+  "width": 73
+}

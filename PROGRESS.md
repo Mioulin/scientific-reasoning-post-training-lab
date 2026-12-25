@@ -1,4 +1,16 @@
-# Persistent experiment ledger
+# Research history
+
+The [working paper](paper/When_the_Answer_Matches_the_ID.pdf) brings together [eight experiments](studies/README.md). The earlier pilot and optimisation studies below are separate from the paper.
+
+## Paired pilot
+
+The [numerical preference study](reports/pairs/research_report.md) includes 15 new reward fits, a frozen-encoder probe with two heads, a digit likelihood baseline, an older model replay and an offline audit. [Reproduce the checks](docs/reproduce_pairs.md). The original positive hypothesis failed. The follow-up intervention yielded little protection on an unseen suffix.
+
+## Historical ledger
+
+The publication notices, authorizations and CI results below refer only to earlier revisions. They do not describe or authorize publication of the new study.
+
+### Original experiment ledger
 
 Primary dataset: scireason-synthetic-v2. Protocol: reports/preregistered_protocol.md.
 Pilot v1 is preserved in experiments/pilot_v1 and excluded from primary comparisons.

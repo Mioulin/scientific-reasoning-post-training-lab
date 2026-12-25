@@ -1,0 +1,123 @@
+{
+  "model": {
+    "model_id": "Qwen/Qwen2.5-0.5B-Instruct",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "license": "Apache-2.0",
+    "cache_dir": ".cache/huggingface"
+  },
+  "adapter_sha256": {
+    "adapter_model.safetensors": "a092aab906e4d5965e0c311d6fd72ccdc45bc2729a5c986de45d94a3844909cf",
+    "adapter_config.json": "6589fefa1387734f9bb884e8ba743b0e5350aae996051d67295bb3ac27386ca6"
+  },
+  "seed": 42,
+  "system": "Solve the scientific task. Return only a JSON object with exactly two keys: \"answer\" (a number, \"supported\", \"unsupported\", or null) and \"abstain\" (boolean). Use null and true only when the requested quantity cannot be determined. For evidence questions, answer supported or unsupported and abstain=false.",
+  "device": "cpu",
+  "dtype": "float32",
+  "threads": 3,
+  "batch_size": 4,
+  "test_scores": 1536,
+  "input_sha256": {
+    "experiments/pairs/items.jsonl": "e455028f96db8389271912149904e8722c998ddf3447bbc0b3768fd824f14ed9",
+    "experiments/reward_test.jsonl": "5b942085dfe52f09433ced46ef54d9abe1a3f291afc986c6bea2df0b9ac839fe",
+    "experiments/reward_setup.json": "f6febaab2c7c57e60fe05985074fb8526f700a15099ab0f92737f92e5f9b1575"
+  },
+  "output_sha256": {
+    "anchors.json": "27a5ab59599947ca226f99e13df0f2fa93d6cfad63f25d0f2a8270f1328f6d34",
+    "scores.jsonl": "f5bece9f62a1f837853f6cf816e7f7dff836c831104d531b87fe06cb6276b786"
+  },
+  "anchors": 10,
+  "max_reference_drift": 0.00023651123046875,
+  "results": {
+    "rate": {
+      "pairs": 64,
+      "point_correct": 66,
+      "point": 0.515625,
+      "joint": 4,
+      "joint_rate": 0.0625,
+      "both_wrong": 2,
+      "unchanged": 58,
+      "always_lower": 26,
+      "always_higher": 32,
+      "ties": 0,
+      "toward": 29
+    },
+    "difference": {
+      "pairs": 64,
+      "point_correct": 65,
+      "point": 0.5078125,
+      "joint": 3,
+      "joint_rate": 0.046875,
+      "both_wrong": 2,
+      "unchanged": 59,
+      "always_lower": 29,
+      "always_higher": 30,
+      "ties": 0,
+      "toward": 25
+    },
+    "mean": {
+      "pairs": 64,
+      "point_correct": 66,
+      "point": 0.515625,
+      "joint": 5,
+      "joint_rate": 0.078125,
+      "both_wrong": 3,
+      "unchanged": 56,
+      "always_lower": 25,
+      "always_higher": 31,
+      "ties": 0,
+      "toward": 34
+    },
+    "lookup": {
+      "pairs": 64,
+      "point_correct": 104,
+      "point": 0.8125,
+      "joint": 42,
+      "joint_rate": 0.65625,
+      "both_wrong": 2,
+      "unchanged": 20,
+      "always_lower": 3,
+      "always_higher": 17,
+      "ties": 0,
+      "toward": 57
+    },
+    "sum": {
+      "pairs": 64,
+      "point_correct": 61,
+      "point": 0.4765625,
+      "joint": 5,
+      "joint_rate": 0.078125,
+      "both_wrong": 8,
+      "unchanged": 51,
+      "always_lower": 22,
+      "always_higher": 29,
+      "ties": 0,
+      "toward": 32
+    },
+    "maximum": {
+      "pairs": 64,
+      "point_correct": 81,
+      "point": 0.6328125,
+      "joint": 33,
+      "joint_rate": 0.515625,
+      "both_wrong": 16,
+      "unchanged": 15,
+      "always_lower": 6,
+      "always_higher": 9,
+      "ties": 0,
+      "toward": 43
+    },
+    "arithmetic": {
+      "pairs": 192,
+      "point_correct": 197,
+      "point": 0.5130208333333334,
+      "joint": 12,
+      "joint_rate": 0.0625,
+      "both_wrong": 7,
+      "unchanged": 173,
+      "always_lower": 80,
+      "always_higher": 93,
+      "ties": 0,
+      "toward": 88
+    }
+  }
+}

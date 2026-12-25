@@ -1,0 +1,130 @@
+{
+  "fits": {
+    "block_balanced_17": {
+      "abs_errors": [
+        0.0,
+        2.384185791015625e-07,
+        4.76837158203125e-07,
+        2.384185791015625e-07,
+        0.0,
+        4.76837158203125e-07
+      ],
+      "checkpoint_sha256": "d6e69ea4261fb692d89916ec9b339c54657c3c36d4a0f01b20d7b858438635e9",
+      "score_sha256": "44b4129340d7b9bd4b33dcc449ebdc11ce31a1e087cd0e7f63d50557f2450e4d",
+      "sequences": 3072
+    },
+    "block_balanced_29": {
+      "abs_errors": [
+        4.76837158203125e-07,
+        1.1920928955078125e-07,
+        4.76837158203125e-07,
+        3.5762786865234375e-07,
+        1.0728836059570312e-06,
+        9.5367431640625e-07
+      ],
+      "checkpoint_sha256": "81f63d452dc90d466f7131ce76e3c92360bbc82a031fbd2d6fe6544d96cbe793",
+      "score_sha256": "95d3a7e61ae2b38278589932c62a6174b1586c6eddf961977fef263982062c18",
+      "sequences": 3072
+    },
+    "block_balanced_41": {
+      "abs_errors": [
+        3.5762786865234375e-07,
+        2.980232238769531e-07,
+        1.7881393432617188e-07,
+        0.0,
+        3.5762786865234375e-07,
+        0.0
+      ],
+      "checkpoint_sha256": "6df1ec289193c752bc4077db5faddebe03d632280a134a09df0e6112e0ab4747",
+      "score_sha256": "4e451694118e27f14bb1fda332d25a126bd90600b44b07a66a1467bf12d01917",
+      "sequences": 3072
+    },
+    "mirrored_17": {
+      "abs_errors": [
+        2.384185791015625e-07,
+        9.5367431640625e-07,
+        2.384185791015625e-07,
+        9.5367431640625e-07,
+        4.76837158203125e-07,
+        9.5367431640625e-07
+      ],
+      "checkpoint_sha256": "d96327b27fb15ba2ec6e2a1bdd416d38bf48d12f13a3ad35f924a9ea93455b44",
+      "score_sha256": "8785589738abff131fccec8422855ee95f4e55c819a06b039f978984427c2f05",
+      "sequences": 3072
+    },
+    "mirrored_29": {
+      "abs_errors": [
+        0.0,
+        3.5762786865234375e-07,
+        4.76837158203125e-07,
+        1.5497207641601562e-06,
+        1.1920928955078125e-07,
+        4.76837158203125e-07
+      ],
+      "checkpoint_sha256": "d983769c75a32a99a9d49ad7389d281bd3e3c4fb5b492abe8f21fba8f96f8bf2",
+      "score_sha256": "e0808474e7f3505e66cbbe145bd5c3c90e742f5582420742ffa2e4591f8d488f",
+      "sequences": 3072
+    },
+    "mirrored_41": {
+      "abs_errors": [
+        7.152557373046875e-07,
+        2.384185791015625e-07,
+        1.1920928955078125e-07,
+        4.172325134277344e-07,
+        0.0,
+        0.0
+      ],
+      "checkpoint_sha256": "b7ab81f180a4e643ccd32ba86e143ca31f1620cd660a08b801e17691ea234b14",
+      "score_sha256": "40d455c912deb25fdc14aca13ae16a2ceba657e223f29735562b49928228596b",
+      "sequences": 3072
+    },
+    "one_sided_17": {
+      "abs_errors": [
+        1.430511474609375e-06,
+        0.0,
+        4.76837158203125e-07,
+        1.1920928955078125e-06,
+        7.152557373046875e-07,
+        0.0
+      ],
+      "checkpoint_sha256": "89de243e68368d9226dc0b7ea973826c368435fd2e1ee17ab55fbe76d56655da",
+      "score_sha256": "82ee983a44ff55e4bc46a83dced57d3ca31a2596273f48f80ff778c917bf7b07",
+      "sequences": 3072
+    },
+    "one_sided_29": {
+      "abs_errors": [
+        1.7881393432617188e-07,
+        3.5762786865234375e-07,
+        4.172325134277344e-07,
+        5.364418029785156e-07,
+        4.172325134277344e-07,
+        4.76837158203125e-07
+      ],
+      "checkpoint_sha256": "64bba695947e6439f25efcad1c006e8463683982e1f9a06271dda713c82c58d5",
+      "score_sha256": "bde04291237e91d343d2d8e88fa23654014ea40de2cb14f5e83a7b1acce5ec7d",
+      "sequences": 3072
+    },
+    "one_sided_41": {
+      "abs_errors": [
+        2.980232238769531e-07,
+        4.76837158203125e-07,
+        4.76837158203125e-07,
+        1.1920928955078125e-07,
+        4.76837158203125e-07,
+        0.0
+      ],
+      "checkpoint_sha256": "1f98537752fb21eebdbd3eafb6e388ff852a1fef1dbae7c6a4f59eca12fbb998",
+      "score_sha256": "7355e50c841ece7c34f351d9bed3de6401114746994c1562c5a72a6655c5cb85",
+      "sequences": 3072
+    }
+  },
+  "input_sha256": "b0d3a5cb900349a8a011ee2ff811f163ee993d095cb9961c593ca68e20b4da86",
+  "prefix": {
+    "elapsed_s": 39.44747854198795,
+    "max_abs_error": 0.0,
+    "reference_checks": 5,
+    "sequences": 3072,
+    "width": 80
+  },
+  "source_sha256": "4abc94a3f63de6f765e7e6822f66563c52bfb0520e19ccd34409fe894de3f798"
+}

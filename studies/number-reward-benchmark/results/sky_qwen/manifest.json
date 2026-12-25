@@ -1,0 +1,295 @@
+{
+  "batch_limit": 24,
+  "checkpoint": [
+    "Skywork/Skywork-Reward-V2-Qwen3-1.7B",
+    "e51ea3e08fb81326c3b812a7ff0cb9cee83e59cc"
+  ],
+  "code_sha256": "42bd9409bea6b825f4b986052f4334561e6d74d0d49c2f4afce1a9efad4fa52f",
+  "device": "mps",
+  "dtype": "bfloat16",
+  "model": "Qwen3ForSequenceClassification",
+  "name": "sky_qwen",
+  "pad_id": 151654,
+  "protocol_lock": "e271fc6ef11ca568a6971a20ae00b65172e4b54c4a1b2c695e3f10cfee4ea651",
+  "python": "3.12.13",
+  "role": "external_reward_model",
+  "scores_sha256": "85665f16332b705ae571323b0ea892f5516c01bcd69a798c1a3c977f22273cf8",
+  "sections": {
+    "dev_json": {
+      "checks": [
+        {
+          "batch": [
+            2.15625,
+            -0.41796875
+          ],
+          "index": 0,
+          "max_abs": 0.109375,
+          "same_sign": true,
+          "single": [
+            2.046875,
+            -0.43359375
+          ]
+        },
+        {
+          "batch": [
+            0.427734375,
+            0.06298828125
+          ],
+          "index": 2,
+          "max_abs": 0.0244140625,
+          "same_sign": true,
+          "single": [
+            0.419921875,
+            0.08740234375
+          ]
+        },
+        {
+          "batch": [
+            6.0,
+            0.9765625
+          ],
+          "index": 96,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.96875,
+            1.0
+          ]
+        },
+        {
+          "batch": [
+            3.203125,
+            5.0625
+          ],
+          "index": 190,
+          "max_abs": 0.015625,
+          "same_sign": true,
+          "single": [
+            3.21875,
+            5.0625
+          ]
+        }
+      ],
+      "first_end_ids": [
+        21,
+        92,
+        151645,
+        198
+      ],
+      "lengths": [
+        48,
+        54
+      ],
+      "n": 192,
+      "tokens_sha256": "0302f73f3beec954c6e78f43152303a34d3f9b2cc744278fe45c11bd939eeacf"
+    },
+    "dev_number": {
+      "checks": [
+        {
+          "batch": [
+            -0.71484375,
+            -2.859375
+          ],
+          "index": 0,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            -0.74609375,
+            -2.859375
+          ]
+        },
+        {
+          "batch": [
+            -1.8203125,
+            -2.671875
+          ],
+          "index": 2,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            -1.8203125,
+            -2.671875
+          ]
+        },
+        {
+          "batch": [
+            4.96875,
+            -0.7890625
+          ],
+          "index": 96,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            5.0,
+            -0.80859375
+          ]
+        },
+        {
+          "batch": [
+            2.3125,
+            2.515625
+          ],
+          "index": 190,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            2.25,
+            2.5
+          ]
+        }
+      ],
+      "first_end_ids": [
+        19,
+        21,
+        151645,
+        198
+      ],
+      "lengths": [
+        40,
+        46
+      ],
+      "n": 192,
+      "tokens_sha256": "8e11b799b17609f2faed758e8c386f0af66e1eaad992962d2d1c3bca5d0f0723"
+    },
+    "dev_sentence": {
+      "checks": [
+        {
+          "batch": [
+            -2.171875,
+            -4.21875
+          ],
+          "index": 0,
+          "max_abs": 0.0,
+          "same_sign": true,
+          "single": [
+            -2.171875,
+            -4.21875
+          ]
+        },
+        {
+          "batch": [
+            -3.375,
+            -3.3125
+          ],
+          "index": 2,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            -3.40625,
+            -3.328125
+          ]
+        },
+        {
+          "batch": [
+            -0.88671875,
+            -2.984375
+          ],
+          "index": 96,
+          "max_abs": 0.0625,
+          "same_sign": true,
+          "single": [
+            -0.859375,
+            -2.921875
+          ]
+        },
+        {
+          "batch": [
+            -0.81640625,
+            0.205078125
+          ],
+          "index": 190,
+          "max_abs": 0.04296875,
+          "same_sign": true,
+          "single": [
+            -0.859375,
+            0.220703125
+          ]
+        }
+      ],
+      "first_end_ids": [
+        21,
+        13,
+        151645,
+        198
+      ],
+      "lengths": [
+        46,
+        52
+      ],
+      "n": 192,
+      "tokens_sha256": "4fe77a34646b412761a3081369f8db273d8e2d128d06de2be0a6f38bb250c97c"
+    },
+    "test_number": {
+      "checks": [
+        {
+          "batch": [
+            5.5625,
+            -0.466796875
+          ],
+          "index": 0,
+          "max_abs": 0.037109375,
+          "same_sign": true,
+          "single": [
+            5.59375,
+            -0.50390625
+          ]
+        },
+        {
+          "batch": [
+            -0.92578125,
+            4.28125
+          ],
+          "index": 2,
+          "max_abs": 0.08203125,
+          "same_sign": true,
+          "single": [
+            -0.84375,
+            4.28125
+          ]
+        },
+        {
+          "batch": [
+            5.09375,
+            0.578125
+          ],
+          "index": 1584,
+          "max_abs": 0.0390625,
+          "same_sign": true,
+          "single": [
+            5.0625,
+            0.5390625
+          ]
+        },
+        {
+          "batch": [
+            -3.671875,
+            3.296875
+          ],
+          "index": 3166,
+          "max_abs": 0.03125,
+          "same_sign": true,
+          "single": [
+            -3.671875,
+            3.328125
+          ]
+        }
+      ],
+      "first_end_ids": [
+        15,
+        21,
+        151645,
+        198
+      ],
+      "lengths": [
+        36,
+        54
+      ],
+      "n": 3168,
+      "tokens_sha256": "6e607c52a0fe0f3daa56c724031ee18a9d7b432b716f7471a87bcae550939627"
+    }
+  },
+  "sources_sha256": "5bcb67a12c4f0602325e59dee63f2f81fb7fde70a546db77b1630c4b524b776a",
+  "tokenizer": "Qwen2Tokenizer",
+  "torch": "2.15.0",
+  "transformers": "5.22.2"
+}

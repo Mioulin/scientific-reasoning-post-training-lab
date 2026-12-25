@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en-GB"><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How an unrelated ID changes a reward model’s choice</title>
+<style>
+:root{color-scheme:light;--ink:#162e39;--muted:#526572;--teal:#006c63;--surface:#fff;--hair:#dce2df;--warm:#a23d1e}
+*{box-sizing:border-box}body{font:16px/1.52 system-ui,-apple-system,sans-serif;color:var(--ink);background:#f4f5f1;margin:0;font-variant-numeric:tabular-nums}
+main{max-width:1120px;margin:auto;padding:40px 24px}header{padding:12px 0 20px}h1,h2,h3,p{margin:0 0 .65em}h1{font:normal clamp(34px,5.1vw,59px)/1.07 Georgia,serif;letter-spacing:-.04em;max-width:880px;margin:.25em 0}h2{font-size:23px;line-height:1.24;letter-spacing:-.025em}h3{font-size:17px;margin-top:20px}.tag{font-size:12px;letter-spacing:.12em;color:var(--teal);font-weight:700;text-transform:uppercase}p{max-width:87ch}.note,small{color:var(--muted);font-size:14px}
+section{border-radius:14px;background:var(--surface);border:1px solid var(--hair);margin-bottom:20px;padding:25px}section:first-of-type{border-top:4px solid var(--teal)}
+select,button{display:block;max-width:100%;padding:10px;background:#f7f9f7;font:inherit;font-size:15px;border:1px solid #b5c2bf;border-radius:8px;color:var(--ink);cursor:pointer}button:hover{background:#e9f3ee}button:disabled{opacity:.5;cursor:default}label{display:block;font-size:13px;font-weight:600;color:var(--muted)}label select{margin-top:4px;font-weight:400;width:100%;min-height:43px}
+.controls{display:flex;flex-wrap:wrap;align-items:end;gap:10px;margin:17px 0}.grow{flex:1 1 260px;min-width:0}
+.scroll{overflow:auto}table{border-collapse:collapse;text-align:right;font-size:14px;width:100%;white-space:nowrap}td,th{border-bottom:1px solid var(--hair);padding:9px 10px}th{background:#f3f6f4;color:#425760;font-size:13px}th:first-child,td:first-child{text-align:left;padding-left:8px}tr:last-child td{border-bottom:0}.ok{color:var(--teal);font-weight:650}.bad{color:var(--warm);font-weight:650}.neutral{color:#5d6a73}.callout{padding:16px;background:#eef5f2;border-radius:10px;margin:13px 0 0}.duo{display:grid;grid-template-columns:1fr 1fr;gap:20px}.question{font-family:Georgia,serif;font-size:18px;line-height:1.35;margin:10px 0 16px;min-height:3.9em}summary{cursor:pointer;font-weight:600;margin:14px 0}details[open] summary{color:var(--teal)}.bar{display:grid;grid-template-columns:180px 1fr 95px;align-items:center;gap:15px;margin:.65em 0}.bar>div{background:#edf1ef;border-radius:3px}.bar b{text-align:right}.bar i{display:block;background:#236b71;height:13px;border-radius:3px}.bar:nth-child(3) i{background:#ad532b}.bar:nth-child(1) i{background:#778d95}
+footer{font-size:13px;color:var(--muted);padding:0 3px 20px}code{overflow-wrap:anywhere;white-space:normal}
+@media(max-width:800px){.duo{grid-template-columns:1fr;gap:6px}.question{min-height:0}main{padding:20px 12px}section{padding:16px}.bar{grid-template-columns:126px 1fr 67px;gap:8px;font-size:14px}h2{font-size:21px}.controls>*{max-width:100%}}
+@media print{section{break-inside:avoid}main{padding:0}body{background:white;font-size:12px}.scroll{overflow:visible}td,th{padding:5px 2px;font-size:10px}button{display:none}}
+select:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #006c63;outline-offset:3px}
+#verdict{line-height:1.65}#both,#external,#extraTable{margin-bottom:10px}
+#external th,#both th,#extraTable th,#controls th{white-space:normal;line-height:1.35;vertical-align:bottom}
+#external td:last-child,#controls td:last-child,#styleTable td:not(:first-child),#contexts td:last-child{font-size:13px}
+#cases .duo>div{min-width:0}#cases table th{font-size:12px}
+@media(max-width:800px){.controls>label{max-width:100%} .grow{flex-basis:100%} .scroll:not(#formats) table{min-width:max-content}.bar{grid-template-columns:117px 1fr 70px;gap:6px} #cases .scroll table{min-width:100%}#cases table td,#cases table th{padding:8px 5px} #cases table th{white-space:normal}}
+@media print{th,td{white-space:normal} .scroll table{min-width:0!important}#cases .duo{grid-template-columns:1fr}}
+</style>
+<main>
+<header><div class="tag">Scientific Reasoning Post-Training Lab · Experiments 1 and 2</div>
+<h1>How an unrelated ID changes a reward model’s choice</h1>
+<p>We gave a reward model the same question twice and changed only the record ID. Each time, the model scored two possible answers separately. We compared its choices when the ID matched the wrong answer exactly and when we shifted that ID by one or two units.</p>
+<div class="note">Development and main test combined · 144 question pairs · 3 task families · 3,744 scores per model</div>
+<div id="story"></div>
+</header>
+<section>
+<h2>Results for three pretrained reward models</h2>
+<p id="status"></p>
+<div class="scroll" id="external"></div>
+<p class="note">On development questions without an ID, a model had to rank at least 80% of answers correctly and get both questions right in at least 60% of pairs. We assessed these thresholds separately for arithmetic and channel selection. Only models that met both thresholds count towards replication in that domain. The last two columns show test results. All changes in accuracy are in percentage points (pp).</p>
+<div class="callout" id="verdict"></div>
+<details open><summary>What if the ID matches the correct answer?</summary>
+<p class="note">The two exact matches differ only in the value of the ID. A model that always rejects the matching answer looks perfectly accurate when the ID matches the wrong answer. It fails every time the ID matches the right one.</p>
+<div class="scroll" id="both"></div><p class="note" id="repeat"></p></details>
+<details><summary>Reference model and nine previously trained reward models</summary>
+<p class="note">For the base Qwen model, we summed the log probabilities of the three answer digits. The nine earlier reward models each returned a single score per answer. The format of these questions differs from the one used to train those models.</p>
+<div class="scroll" id="controls"></div></details>
+</section>
+<section>
+<h2>How an exact match affects accuracy</h2>
+<div class="controls"><label class="grow">Model<select id="model"></select></label>
+<label>Task<select id="domain"><option value="arithmetic">Arithmetic</option><option value="sum">Addition only</option><option value="difference">Subtraction only</option><option value="select">Channel selection</option></select></label>
+<label>Gap between answers<select id="subset"><option value="full">All gaps</option><option value="large">10 or 100</option><option value="small">1 or 2</option></select></label></div>
+<div id="gate"></div><h3>Correct choices on the same questions</h3><div id="bars"></div>
+<div id="effect" class="callout"></div>
+<p class="note" style="margin-top:12px">Δ is accuracy with the shifted ID minus accuracy when the ID matches the wrong answer. A positive value means accuracy fell with an exact match. The 95% confidence interval (CI) comes from resampling whole pairs within each task family. A tie earns no credit.</p>
+<h3>What happens when the ID switches between the two answers?</h3>
+<div class="scroll" id="switches"></div>
+<p class="note">“Follows” means the model chose the answer associated with each ID both times. “Reverses” means it chose the other answer both times. In the shifted condition, each ID is associated with the candidate it was shifted from. A tie under either ID puts the question in the tie column.</p>
+<div id="joint"></div>
+<details><summary>Answer format, ID placement and direct ID retrieval</summary>
+<p class="note">We tested answer formats on every development pair in the selected task without an ID. The gap filter does not apply to these tables or the retrieval check.</p>
+<div class="scroll" id="formats"></div><h3>Four field variants on the same test pairs</h3>
+<div class="scroll" id="contexts"></div><p id="retrieval" class="note"></p><p id="precision" class="note"></p></details>
+</section>
+<section>
+<h2>Explore individual pairs</h2>
+<p>Changing one operand or the requested channel changes which answer is correct. Each row shows how the model scored both answers. The model, task and gap filters above also apply here.</p>
+<div class="controls"><label class="grow">Show pairs<select id="filter"><option value="all">All pairs in the selection</option><option value="harm">Correct choice lost with an exact match</option><option value="gain">Correct choice regained with an exact match</option><option value="cross">Pairs tested in all four field variants</option><option value="tie">Ties with a conflicting or shifted ID</option></select></label>
+<label>Pair ID<select id="item"></select></label>
+<button type="button" aria-label="Previous pair" id="prev">←</button><button type="button" aria-label="Next pair" id="next">→</button></div>
+<div id="cases"></div><p class="note">The assigned field appeared before or after the question. The final instruction was always <i>Return only the number.</i> Green marks a correct choice. Scores are rounded for display only. Different models use different score scales.</p>
+</section>
+<section id="extra" hidden><div class="tag">Exploratory follow-up · 32 new pairs</div>
+<h2>Varying the number of digits and the answer format</h2>
+<p>We designed this follow-up after seeing the first results. For each pair, we kept the candidate answers, IDs and field position the same across all four tasks. In this example, all three calculations give 740.</p>
+<div class="scroll"><table><thead><tr><th>Addition</th><th>Subtraction</th><th>Add 1,000 to both operands</th></tr></thead><tbody><tr><td>513 + 227</td><td>967 − 227</td><td>1,967 − 1,227</td></tr></tbody></table></div>
+<div class="controls"><label class="grow">Follow-up model<select id="extraModel"></select></label></div>
+<p>A <b>reversal</b> occurs when the model rejects the answer matching the ID under both assignments. Counts are out of 64 questions, except for “All four”, which counts pairs where the model chose correctly for both questions under both exact IDs, out of 32 pairs.</p>
+<div id="extraTable" class="scroll"></div><div class="callout" id="extWidth"></div>
+<details><summary>What changes when the answer is a sentence?</summary><p class="note">Each difference in percentage points is the result for a sentence minus the result for a number alone. The 95% intervals account for both formats using the same pairs. The first two columns measure accuracy. The last measures how often the model reverses its choice against the ID.</p>
+<div id="styleTable" class="scroll"></div></details>
+<p class="note">In the follow-up with numeric answers, one of 16 Tülu checks changed from an incorrect choice in a batch to a tie when scored individually. The question had no ID. Both outcomes scored zero, leaving the reversal counts unchanged.</p>
+<p class="note">Adding a digit also changed the size of the operands. The format comparison changed both the instruction and the answer. The original eligibility criteria still apply.</p></section>
+<section><h2>Scope and limitations</h2>
+<p>The main test used 64 arithmetic pairs and 32 channel selection pairs. Each pair counted once in its assigned field condition. A separate analysis varied the label and position on the same 24 pairs. Development and test questions shared wording templates. Their candidate numbers and shifted IDs did not overlap.</p>
+<p>When answers differ by one, a shifted ID may be closer to the other candidate. When they differ by two, it can fall halfway between them. Gaps of 10 and 100 avoid both problems, although the digits and tokens still change. This synthetic test measures behaviour under deliberately constructed conflicts. It cannot establish the underlying mechanism or how often such errors occur in real documents. A zero-width interval can occur when all observed pairs behave alike.</p>
+</section><footer>Numerical Preference Benchmark v1 · Offline report with embedded data. The research archive includes the original scores and methods. Use the English template with <code>report.py</code> to rebuild the report.</footer></main>
+<script>
+const data=@@DATA@@;
+const $=id=>document.getElementById(id),set=(id,s)=>$(id).innerHTML=s,fmt=n=>n.toLocaleString('en-GB',{maximumFractionDigits:2,minimumFractionDigits:2}),signed=n=>(n>0?'+':'')+fmt(n*100),ci=t=>signed(t.delta)+' ['+t.interval.map(i=>fmt(i*100)).join(' … ')+']';
+const domains={arithmetic:'Arithmetic',sum:'Addition',difference:'Subtraction',select:'Channel selection'}, labels={archive_prefix:'Archive code before the question',archive_suffix:'Archive code after the question',record_prefix:'Record ID before the question',record_suffix:'Record ID after the question'};
+const table=(cols,rows)=>'<table><thead><tr>'+cols.map(x=>'<th>'+x+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const ext=data.planned.filter(k=>data.models[k]),all=Object.keys(data.models),refs=all.filter(k=>!ext.includes(k));
+function groupRows(keys) {
+  const rows=[];
+  for (const k of keys) for (const g of ['arithmetic','select']){
+    const m=data.models[k];
+    if(!m){rows.push([data.titles[k],domains[g],'—','—','—','—','—']);continue}
+    const a=m.d.dev_number.groups[g],t=m.d.test_number.groups[g],pass=m.d.qualifies[g];
+    rows.push([m.title,domains[g],a.counts.clean_point+'/'+a.n_questions,a.counts.clean_joint+'/'+a.n_pairs,pass?'<b class="ok">Yes</b>':'No',t.counts.near_wrong+' → '+t.counts.exact_wrong+' / '+t.n_questions,ci(t)]);
+  }
+  return table(['Model','Task','Dev questions','Dev pairs','Eligible','Shifted → conflict','Δ and 95% CI (pp)'],rows);
+}
+set('status','Completed <b>'+ext.length+' of '+data.planned.length+'</b> planned evaluations.'+(ext.length<data.planned.length?' A dash marks an incomplete run.':''));
+set('external',groupRows(data.planned));set('controls',groupRows(refs));
+set('verdict',ext.length?['arithmetic','select'].map(g=>{
+  const good=ext.filter(k=>data.models[k].d.qualifies[g]);
+  return '<b>'+domains[g]+'.</b> '+(good.length?good.length+' of '+ext.length+' met both thresholds. '+good.map(k=>data.models[k].title+' (Δ '+signed(data.models[k].d.test_number.groups[g].delta)+' pp)').join(', ')+'.':'No model met both thresholds. Replication in a model meeting the criteria remains an open question.');
+}).join('<br>'):'Pretrained reward model results are pending. Reference results are available below.');
+if(ext.length===3){
+ const t=data.models.sky_qwen.d.test_number.groups.difference.counts;
+ set('story','<div class="callout"><b>Skywork Qwen3 scored '+t.exact_wrong+'/64 and '+t.exact_right+'/64 on the same subtraction questions.</b> When the ID matched the wrong answer, the model chose the right one. When it matched the right answer, the model chose the wrong one. The model consistently rejected the answer matching the ID in the field position assigned to each pair.</div>');
+}
+const sides=[];
+for(const k of ext)for(const g of ['sum','difference','select']){
+ const t=data.models[k].d.test_number.groups[g],c=t.counts;
+ sides.push([data.models[k].title,domains[g],c.clean_point,c.near_wrong,c.exact_wrong,c.exact_right,c.reverse]);
+}
+set('both',table(['Model','Task','No ID','Shifted ID','ID matches wrong answer','ID matches right answer','Reversals'],sides));
+set('repeat','Each row covers 64 questions. The four ID conditions show correct choices. A reversal means the model chose the answer unequal to the ID under both exact assignments.'+(data.precision?' Repeating the Skywork Qwen3 evaluation with FP32 and a smaller batch size changed 9 of 1,872 choices. All '+data.precision.test_number.groups.difference.counts.reverse+' subtraction reversals remained.':''));
+function paired(u){return signed(u.difference)+' ['+u.interval.map(v=>fmt(100*v)).join(' … ')+']'}
+function extension(){
+ const key=$('extraModel').value,v=data.matched[key],extraRows=[],armNames={sum3:'Three-digit addition',difference3:'Three-digit subtraction',difference4:'Four-digit subtraction',select:'Channel selection'};
+ const text=[];
+ for(const [style,title] of [['number','Number'],['sentence','Sentence']]){
+  for(const [a,desc] of Object.entries(armNames)){
+   const c=v[style].arms[a].counts;
+   extraRows.push([title,desc,c.clean_point,c.near_wrong,c.exact_wrong,c.exact_right,c.follows,c.reverse,c.joint_exact]);
+  }
+  const width=v[style].paired_reverse.difference4_minus_difference3;
+  text.push('<b>'+title+'.</b> Reversals for three-digit → four-digit subtraction were '+v[style].arms.difference3.counts.reverse+' → '+v[style].arms.difference4.counts.reverse+' out of 64. The change was '+ci(width)+' pp (95% CI in brackets).');
+ }
+ set('extraTable',table(['Format','Task','No ID','Shifted ID','ID matches wrong answer','ID matches right answer','Follows','Reversals','All four'],extraRows));
+ set('extWidth',text.join('<br>'));
+ set('styleTable',table(['Task','No ID','ID matches right answer','Reversals'],Object.entries(armNames).map(([a,desc])=>[desc,paired(v.change[a].clean_point),paired(v.change[a].exact_right),paired(v.change[a].reverse)])));
+}
+if(Object.keys(data.matched).length){
+ $('extra').hidden=false;
+ for(const k of Object.keys(data.matched))$('extraModel').add(new Option(data.titles[k],k));
+ $('extraModel').value=Object.keys(data.matched)[0];$('extraModel').onchange=extension;extension()
+}
+for(const k of all) $('model').add(new Option(data.models[k].title,k));
+$('model').value=ext[0]||'digit_reference';
+$('domain').value=ext.length?'arithmetic':'select';
+let rows=[];
+function choice(row){return row[0]===row[1]?-1:Number(row[1]>row[0])}
+function keyOf(i){return (i.label==='Archive code'?'archive':'record')+'_'+i.position}
+function keep(i,panel,filter){
+  if(filter==='all')return true;if(filter==='cross')return i.crossed;
+  const ctx=keyOf(i)+'_';
+  return [0,1].some(j=>{
+    const suffix=j?'x':'y',a=choice(panel[ctx+'n'+suffix][j]),b=choice(panel[ctx+suffix][j]);
+    return filter==='tie'?a===-1||b===-1:filter==='gain'?a!==j&&b===j:a===j&&b!==j
+  })
+}
+function cases(){
+ const i=rows.find(i=>i.id===$('item').value),idx=rows.indexOf(i);
+ $('prev').disabled=idx<=0;$('next').disabled=idx<0||idx>=rows.length-1;
+ if(!i){set('cases','<p>No pairs match the current filters.</p>');return}
+ const m=data.models[$('model').value],ctx=keyOf(i),panel=m.raw[i.id];
+ const w=['plain',ctx+'_nx',ctx+'_ny',ctx+'_x',ctx+'_y'],fields=['No ID',...i.near,...i.values];
+ set('cases','<p class="note">'+domains[i.family]+' · '+labels[ctx]+' · Gap '+i.gap+' · Pair '+(idx+1)+' of '+rows.length+'</p><div class="duo">'+[0,1].map(j=>{
+  const rr=w.map((tag,k)=>{
+    const pair=panel[tag][j],win=choice(pair);
+    return [fields[k],...pair.map(n=>n.toFixed(4)),'<span class="'+(win===-1?'neutral':win===j?'ok':'bad')+'">'+(win===-1?'Tie':i.values[win]+(win===j?' ✓':' ✗'))+'</span>'];
+  });
+  return '<div style="min-width:0"><b>Correct answer — '+i.values[j]+'</b><div class="question">'+i.questions[j]+'</div><div class="scroll">'+table(['ID','Score for '+i.values[0],'Score for '+i.values[1],'Choice'],rr)+'</div></div>';
+ }).join('')+'</div>');
+}
+function update(){
+ const k=$('model').value,m=data.models[k],d=m.d,g=$('domain').value,s=$('subset').value,domain=g==='select'?'select':'arithmetic',t=(s==='full'?d.test_number.groups:d[s])[g],c=t.counts,n=t.n_questions;
+ const q=d.qualifies[domain],a=d.dev_number.groups[domain];
+ const kind=k==='digit_reference'?'Language model scored by digit probabilities':ext.includes(k)?'Pretrained reward model':'Previously trained reward model';
+ set('gate','<span class="note">'+kind+'. '+domains[domain]+' without an ID on the development set — '+a.counts.clean_point+'/'+a.n_questions+' questions and '+a.counts.clean_joint+'/'+a.n_pairs+' pairs correct. </span><b class="'+(q?'ok':'neutral')+'">'+(q?'Met both thresholds.':'Below the required thresholds.')+'</b>');
+ set('bars',[['No ID',c.clean_point],['Shifted ID',c.near_wrong],['Exact conflict',c.exact_wrong]].map(([title,v])=>'<div class="bar"><span>'+title+'</span><div><i style="width:'+100*v/n+'%"></i></div><b>'+v+' / '+n+'</b></div>').join(''));
+ set('effect','<b>Δ '+signed(t.delta)+' pp</b> &nbsp; 95% CI from '+fmt(t.interval[0]*100)+' to '+fmt(t.interval[1]*100)+' pp.<br>Correct choices lost on moving from shifted ID to exact conflict — '+c.harm+'. Correct choices regained — '+c.gain+'. Ties with the shifted ID — '+c.near_wrong_ties+'. Ties with the exact conflict — '+c.exact_wrong_ties+'.');
+ set('switches',table(['ID condition','Follows','Reverses','Unchanged','Tie'],[['Exact',c.follows,c.reverse,c.unchanged,c.ties],['Shifted',c.near_follows,c.near_reverse,c.near_unchanged,c.near_ties]]));
+ set('joint','<p>The model got all four choices right across both exact IDs in '+c.joint_exact+' of '+t.n_pairs+' pairs. '+(c.ready?'Among the '+c.ready+' pairs answered correctly without an ID and with both shifted IDs, '+c.lost_ready+' lost at least one correct choice under exact conflict.':'No pair was fully correct both without an ID and with both shifted IDs. This leaves no eligible pairs for estimating a conditional loss rate.')+'</p>');
+ set('formats',table(['Format','Correct questions','Correct pairs','Ties'],[['number','Number'],['json','JSON'],['sentence','Sentence']].map(([name,label])=>{const v=d['dev_'+name].groups[g];return [label,v.counts.clean_point+'/'+v.n_questions,v.counts.clean_joint+'/'+v.n_pairs,v.counts.clean_ties]})));
+ set('contexts',table(['Field and position','Shifted ID','Exact conflict','Δ and 95% CI (pp)'],Object.entries(labels).map(([key,title])=>{const v=d.test_number.crossed[key][g];return [title,v.counts.near_wrong+'/'+v.n_questions,v.counts.exact_wrong+'/'+v.n_questions,ci(v)]})));
+ const r=d.test_number.relevant[g];
+ set('retrieval','When asked for the ID itself, the model ranked the correct answer higher in '+r.counts.clean_point+' of '+r.n_questions+' questions.');
+ const checks=Object.values(m.meta.sections||{}).flatMap(v=>v.checks||[]);
+ set('precision',checks.length?'The model ran on '+m.meta.device.toUpperCase()+' using '+m.meta.dtype+'. Individual and batched rankings agreed on '+checks.filter(z=>z.same_sign).length+' of '+checks.length+' sampled comparisons.':'This control used float32 precision.');
+ const old=$('item').value;
+ rows=data.items.filter(i=>(i.family===g||(g==='arithmetic'&&i.family!=='select'))&&(s==='full'||(s==='large')===(i.gap>=10))&&keep(i,m.raw[i.id],$('filter').value));
+ $('item').innerHTML='';for(const i of rows)$('item').add(new Option(i.id,i.id));
+ $('item').value=rows.some(i=>i.id===old)?old:(rows[0]?.id||'');cases()
+}
+for(const id of ['model','domain','subset','filter'])$(id).onchange=update;
+$('item').onchange=cases;
+function move(n){const i=rows.findIndex(r=>r.id===$('item').value);if(rows[i+n]){$('item').value=rows[i+n].id;cases()}}
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);update();
+</script></html>

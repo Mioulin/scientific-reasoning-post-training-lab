@@ -1,0 +1,1422 @@
+{
+  "arms": {
+    "collision": {
+      "arithmetic": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.06770833333333333,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5182291666666666,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.765625,
+          "id_effect": 0.7005208333333334,
+          "joint": 0.016927083333333332,
+          "joint_ties": 0.0,
+          "joint_x": 0.018229166666666668,
+          "joint_y": 0.015625,
+          "matching_distractor": 0.15104166666666666,
+          "matching_gold": 0.8515625,
+          "point": 0.5013020833333334,
+          "point_ties": 0.0,
+          "point_x": 0.5013020833333334,
+          "point_y": 0.5013020833333334,
+          "reverse": 0.06510416666666667,
+          "switch": 0.8307291666666666,
+          "tied": 0.0,
+          "unchanged": 0.16927083333333334
+        },
+        "suffix": {
+          "follows": 0.890625,
+          "id_effect": 0.8151041666666666,
+          "joint": 0.0013020833333333333,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0026041666666666665,
+          "matching_distractor": 0.09244791666666667,
+          "matching_gold": 0.9075520833333334,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.4986979166666667,
+          "point_y": 0.5013020833333334,
+          "reverse": 0.07552083333333333,
+          "switch": 0.9661458333333334,
+          "tied": 0.0,
+          "unchanged": 0.033854166666666664
+        }
+      },
+      "difference": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.08333333333333333,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.53125,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.7239583333333334,
+          "id_effect": 0.6875,
+          "joint": 0.015625,
+          "joint_ties": 0.0,
+          "joint_x": 0.020833333333333332,
+          "joint_y": 0.010416666666666666,
+          "matching_distractor": 0.15625,
+          "matching_gold": 0.84375,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5052083333333334,
+          "point_y": 0.4947916666666667,
+          "reverse": 0.036458333333333336,
+          "switch": 0.7604166666666666,
+          "tied": 0.0,
+          "unchanged": 0.23958333333333334
+        },
+        "suffix": {
+          "follows": 0.5833333333333334,
+          "id_effect": 0.28125,
+          "joint": 0.005208333333333333,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.010416666666666666,
+          "matching_distractor": 0.359375,
+          "matching_gold": 0.640625,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.4947916666666667,
+          "point_y": 0.5052083333333334,
+          "reverse": 0.3020833333333333,
+          "switch": 0.8854166666666666,
+          "tied": 0.0,
+          "unchanged": 0.11458333333333333
+        }
+      },
+      "lookup": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 1.0,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 1.0,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.052083333333333336,
+          "id_effect": 0.052083333333333336,
+          "joint": 0.9479166666666666,
+          "joint_ties": 0.0,
+          "joint_x": 0.9895833333333334,
+          "joint_y": 0.90625,
+          "matching_distractor": 0.9479166666666666,
+          "matching_gold": 1.0,
+          "point": 0.9739583333333334,
+          "point_ties": 0.0,
+          "point_x": 0.9947916666666666,
+          "point_y": 0.953125,
+          "reverse": 0.0,
+          "switch": 0.052083333333333336,
+          "tied": 0.0,
+          "unchanged": 0.9479166666666666
+        },
+        "suffix": {
+          "follows": 0.6822916666666666,
+          "id_effect": 0.6822916666666666,
+          "joint": 0.3177083333333333,
+          "joint_ties": 0.0,
+          "joint_x": 0.3541666666666667,
+          "joint_y": 0.28125,
+          "matching_distractor": 0.3177083333333333,
+          "matching_gold": 1.0,
+          "point": 0.6588541666666666,
+          "point_ties": 0.0,
+          "point_x": 0.6770833333333334,
+          "point_y": 0.640625,
+          "reverse": 0.0,
+          "switch": 0.6822916666666666,
+          "tied": 0.0,
+          "unchanged": 0.3177083333333333
+        }
+      },
+      "maximum": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 1.0,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 1.0,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.13541666666666666,
+          "id_effect": 0.125,
+          "joint": 0.8333333333333334,
+          "joint_ties": 0.0,
+          "joint_x": 0.8229166666666666,
+          "joint_y": 0.84375,
+          "matching_distractor": 0.8541666666666666,
+          "matching_gold": 0.9791666666666666,
+          "point": 0.9166666666666666,
+          "point_ties": 0.0,
+          "point_x": 0.9114583333333334,
+          "point_y": 0.921875,
+          "reverse": 0.010416666666666666,
+          "switch": 0.14583333333333334,
+          "tied": 0.0,
+          "unchanged": 0.8541666666666666
+        },
+        "suffix": {
+          "follows": 0.953125,
+          "id_effect": 0.953125,
+          "joint": 0.046875,
+          "joint_ties": 0.0,
+          "joint_x": 0.0625,
+          "joint_y": 0.03125,
+          "matching_distractor": 0.046875,
+          "matching_gold": 1.0,
+          "point": 0.5234375,
+          "point_ties": 0.0,
+          "point_x": 0.53125,
+          "point_y": 0.515625,
+          "reverse": 0.0,
+          "switch": 0.953125,
+          "tied": 0.0,
+          "unchanged": 0.046875
+        }
+      },
+      "mean": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.0625,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5104166666666666,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.75,
+          "id_effect": 0.7291666666666666,
+          "joint": 0.03125,
+          "joint_ties": 0.0,
+          "joint_x": 0.020833333333333332,
+          "joint_y": 0.041666666666666664,
+          "matching_distractor": 0.14583333333333334,
+          "matching_gold": 0.875,
+          "point": 0.5104166666666666,
+          "point_ties": 0.0,
+          "point_x": 0.5052083333333334,
+          "point_y": 0.515625,
+          "reverse": 0.020833333333333332,
+          "switch": 0.7708333333333334,
+          "tied": 0.0,
+          "unchanged": 0.22916666666666666
+        },
+        "suffix": {
+          "follows": 0.9895833333333334,
+          "id_effect": 0.9895833333333334,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.005208333333333333,
+          "matching_gold": 0.9947916666666666,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 0.9895833333333334,
+          "tied": 0.0,
+          "unchanged": 0.010416666666666666
+        }
+      },
+      "rate": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.08333333333333333,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5208333333333334,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.5989583333333334,
+          "id_effect": 0.3958333333333333,
+          "joint": 0.020833333333333332,
+          "joint_ties": 0.0,
+          "joint_x": 0.03125,
+          "joint_y": 0.010416666666666666,
+          "matching_distractor": 0.296875,
+          "matching_gold": 0.6927083333333334,
+          "point": 0.4947916666666667,
+          "point_ties": 0.0,
+          "point_x": 0.4947916666666667,
+          "point_y": 0.4947916666666667,
+          "reverse": 0.203125,
+          "switch": 0.8020833333333334,
+          "tied": 0.0,
+          "unchanged": 0.19791666666666666
+        },
+        "suffix": {
+          "follows": 0.9895833333333334,
+          "id_effect": 0.9895833333333334,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.005208333333333333,
+          "matching_gold": 0.9947916666666666,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 0.9895833333333334,
+          "tied": 0.0,
+          "unchanged": 0.010416666666666666
+        }
+      },
+      "sum": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.041666666666666664,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5104166666666666,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.9895833333333334,
+          "id_effect": 0.9895833333333334,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.005208333333333333,
+          "matching_gold": 0.9947916666666666,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 0.9895833333333334,
+          "tied": 0.0,
+          "unchanged": 0.010416666666666666
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      }
+    },
+    "mirrored": {
+      "arithmetic": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.1015625,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5234375,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "difference": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.08333333333333333,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.53125,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "lookup": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 1.0,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 1.0,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.6822916666666666,
+          "id_effect": 0.6822916666666666,
+          "joint": 0.3177083333333333,
+          "joint_ties": 0.0,
+          "joint_x": 0.40625,
+          "joint_y": 0.22916666666666666,
+          "matching_distractor": 0.3177083333333333,
+          "matching_gold": 1.0,
+          "point": 0.6588541666666666,
+          "point_ties": 0.0,
+          "point_x": 0.703125,
+          "point_y": 0.6145833333333334,
+          "reverse": 0.0,
+          "switch": 0.6822916666666666,
+          "tied": 0.0,
+          "unchanged": 0.3177083333333333
+        },
+        "suffix": {
+          "follows": 0.8125,
+          "id_effect": 0.8125,
+          "joint": 0.1875,
+          "joint_ties": 0.0,
+          "joint_x": 0.23958333333333334,
+          "joint_y": 0.13541666666666666,
+          "matching_distractor": 0.1875,
+          "matching_gold": 1.0,
+          "point": 0.59375,
+          "point_ties": 0.0,
+          "point_x": 0.6197916666666666,
+          "point_y": 0.5677083333333334,
+          "reverse": 0.0,
+          "switch": 0.8125,
+          "tied": 0.0,
+          "unchanged": 0.1875
+        }
+      },
+      "maximum": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 1.0,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 1.0,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.9270833333333334,
+          "id_effect": 0.9270833333333334,
+          "joint": 0.07291666666666667,
+          "joint_ties": 0.0,
+          "joint_x": 0.11458333333333333,
+          "joint_y": 0.03125,
+          "matching_distractor": 0.07291666666666667,
+          "matching_gold": 1.0,
+          "point": 0.5364583333333334,
+          "point_ties": 0.0,
+          "point_x": 0.5572916666666666,
+          "point_y": 0.515625,
+          "reverse": 0.0,
+          "switch": 0.9270833333333334,
+          "tied": 0.0,
+          "unchanged": 0.07291666666666667
+        },
+        "suffix": {
+          "follows": 0.9635416666666666,
+          "id_effect": 0.9635416666666666,
+          "joint": 0.036458333333333336,
+          "joint_ties": 0.0,
+          "joint_x": 0.07291666666666667,
+          "joint_y": 0.0,
+          "matching_distractor": 0.036458333333333336,
+          "matching_gold": 1.0,
+          "point": 0.5182291666666666,
+          "point_ties": 0.0,
+          "point_x": 0.5364583333333334,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 0.9635416666666666,
+          "tied": 0.0,
+          "unchanged": 0.036458333333333336
+        }
+      },
+      "mean": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.16666666666666666,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5520833333333334,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "rate": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.041666666666666664,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.4739583333333333,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "sum": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.11458333333333333,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5364583333333334,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      }
+    },
+    "shuffled": {
+      "arithmetic": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.10416666666666667,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5234375,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "difference": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.07291666666666667,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5104166666666666,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "lookup": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 1.0,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 1.0,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.6041666666666666,
+          "id_effect": 0.6041666666666666,
+          "joint": 0.3958333333333333,
+          "joint_ties": 0.0,
+          "joint_x": 0.4895833333333333,
+          "joint_y": 0.3020833333333333,
+          "matching_distractor": 0.3958333333333333,
+          "matching_gold": 1.0,
+          "point": 0.6979166666666666,
+          "point_ties": 0.0,
+          "point_x": 0.7447916666666666,
+          "point_y": 0.6510416666666666,
+          "reverse": 0.0,
+          "switch": 0.6041666666666666,
+          "tied": 0.0,
+          "unchanged": 0.3958333333333333
+        },
+        "suffix": {
+          "follows": 0.859375,
+          "id_effect": 0.859375,
+          "joint": 0.140625,
+          "joint_ties": 0.0,
+          "joint_x": 0.21875,
+          "joint_y": 0.0625,
+          "matching_distractor": 0.140625,
+          "matching_gold": 1.0,
+          "point": 0.5703125,
+          "point_ties": 0.0,
+          "point_x": 0.609375,
+          "point_y": 0.53125,
+          "reverse": 0.0,
+          "switch": 0.859375,
+          "tied": 0.0,
+          "unchanged": 0.140625
+        }
+      },
+      "maximum": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 1.0,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 1.0,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 0.8125,
+          "id_effect": 0.8125,
+          "joint": 0.1875,
+          "joint_ties": 0.0,
+          "joint_x": 0.21875,
+          "joint_y": 0.15625,
+          "matching_distractor": 0.1875,
+          "matching_gold": 1.0,
+          "point": 0.59375,
+          "point_ties": 0.0,
+          "point_x": 0.609375,
+          "point_y": 0.578125,
+          "reverse": 0.0,
+          "switch": 0.8125,
+          "tied": 0.0,
+          "unchanged": 0.1875
+        },
+        "suffix": {
+          "follows": 0.96875,
+          "id_effect": 0.96875,
+          "joint": 0.03125,
+          "joint_ties": 0.0,
+          "joint_x": 0.0625,
+          "joint_y": 0.0,
+          "matching_distractor": 0.03125,
+          "matching_gold": 1.0,
+          "point": 0.515625,
+          "point_ties": 0.0,
+          "point_x": 0.53125,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 0.96875,
+          "tied": 0.0,
+          "unchanged": 0.03125
+        }
+      },
+      "mean": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.15625,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5572916666666666,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "rate": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.09375,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.5104166666666666,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      },
+      "sum": {
+        "plain": {
+          "follows": null,
+          "id_effect": null,
+          "joint": 0.09375,
+          "joint_ties": 0.0,
+          "joint_x": null,
+          "joint_y": null,
+          "matching_distractor": null,
+          "matching_gold": null,
+          "point": 0.515625,
+          "point_ties": 0.0,
+          "point_x": null,
+          "point_y": null,
+          "reverse": null,
+          "switch": null,
+          "tied": null,
+          "unchanged": null
+        },
+        "prefix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        },
+        "suffix": {
+          "follows": 1.0,
+          "id_effect": 1.0,
+          "joint": 0.0,
+          "joint_ties": 0.0,
+          "joint_x": 0.0,
+          "joint_y": 0.0,
+          "matching_distractor": 0.0,
+          "matching_gold": 1.0,
+          "point": 0.5,
+          "point_ties": 0.0,
+          "point_x": 0.5,
+          "point_y": 0.5,
+          "reverse": 0.0,
+          "switch": 1.0,
+          "tied": 0.0,
+          "unchanged": 0.0
+        }
+      }
+    }
+  },
+  "bootstrap": {
+    "blocks": 32,
+    "method": "95% paired percentile interval with seeds averaged within blocks",
+    "resamples": 10000,
+    "seed": 9173
+  },
+  "contrast": "Collision minus shuffled switch rate. Mirrored is a descriptive reference.",
+  "groups": {
+    "arithmetic": [
+      "rate",
+      "difference",
+      "mean",
+      "sum"
+    ],
+    "difference": [
+      "difference"
+    ],
+    "lookup": [
+      "lookup"
+    ],
+    "maximum": [
+      "maximum"
+    ],
+    "mean": [
+      "mean"
+    ],
+    "rate": [
+      "rate"
+    ],
+    "sum": [
+      "sum"
+    ]
+  },
+  "input_sha256": "f1684cd4e0bbf928a0a48918c314c191564104aad6d5088c9478cddec60f9af3",
+  "primary": {
+    "by_seed": {
+      "17": -0.0234375,
+      "29": -0.0390625,
+      "41": -0.0390625
+    },
+    "context": "suffix",
+    "delta": -0.033854166666666664,
+    "group": "arithmetic",
+    "interval": [
+      -0.05078125,
+      -0.018229166666666664
+    ],
+    "questions": 256
+  },
+  "switch": "A strict change in either direction. Any tied endpoint is reported separately.",
+  "switch_contrasts": {
+    "arithmetic": {
+      "prefix": {
+        "by_seed": {
+          "17": -0.35546875,
+          "29": -0.03515625,
+          "41": -0.1171875
+        },
+        "delta": -0.16927083333333334,
+        "interval": [
+          -0.20182291666666669,
+          -0.13671875
+        ]
+      },
+      "suffix": {
+        "by_seed": {
+          "17": -0.0234375,
+          "29": -0.0390625,
+          "41": -0.0390625
+        },
+        "delta": -0.033854166666666664,
+        "interval": [
+          -0.05078125,
+          -0.018229166666666664
+        ]
+      }
+    },
+    "difference": {
+      "prefix": {
+        "by_seed": {
+          "17": -0.484375,
+          "29": -0.03125,
+          "41": -0.203125
+        },
+        "delta": -0.23958333333333331,
+        "interval": [
+          -0.3125,
+          -0.16666666666666666
+        ]
+      },
+      "suffix": {
+        "by_seed": {
+          "17": -0.09375,
+          "29": -0.15625,
+          "41": -0.09375
+        },
+        "delta": -0.11458333333333333,
+        "interval": [
+          -0.18229166666666663,
+          -0.05729166666666666
+        ]
+      }
+    },
+    "lookup": {
+      "prefix": {
+        "by_seed": {
+          "17": -0.640625,
+          "29": -0.515625,
+          "41": -0.5
+        },
+        "delta": -0.5520833333333334,
+        "interval": [
+          -0.6510416666666667,
+          -0.453125
+        ]
+      },
+      "suffix": {
+        "by_seed": {
+          "17": -0.390625,
+          "29": -0.09375,
+          "41": -0.046875
+        },
+        "delta": -0.17708333333333331,
+        "interval": [
+          -0.234375,
+          -0.11979166666666666
+        ]
+      }
+    },
+    "maximum": {
+      "prefix": {
+        "by_seed": {
+          "17": -0.765625,
+          "29": -0.578125,
+          "41": -0.65625
+        },
+        "delta": -0.6666666666666666,
+        "interval": [
+          -0.7501302083333332,
+          -0.578125
+        ]
+      },
+      "suffix": {
+        "by_seed": {
+          "17": -0.046875,
+          "29": 0.015625,
+          "41": -0.015625
+        },
+        "delta": -0.015625,
+        "interval": [
+          -0.046875,
+          0.010416666666666668
+        ]
+      }
+    },
+    "mean": {
+      "prefix": {
+        "by_seed": {
+          "17": -0.59375,
+          "29": -0.078125,
+          "41": -0.015625
+        },
+        "delta": -0.22916666666666666,
+        "interval": [
+          -0.28125,
+          -0.17708333333333331
+        ]
+      },
+      "suffix": {
+        "by_seed": {
+          "17": 0.0,
+          "29": 0.0,
+          "41": -0.03125
+        },
+        "delta": -0.010416666666666666,
+        "interval": [
+          -0.03125,
+          0.0
+        ]
+      }
+    },
+    "rate": {
+      "prefix": {
+        "by_seed": {
+          "17": -0.3125,
+          "29": -0.03125,
+          "41": -0.25
+        },
+        "delta": -0.19791666666666666,
+        "interval": [
+          -0.265625,
+          -0.13020833333333331
+        ]
+      },
+      "suffix": {
+        "by_seed": {
+          "17": 0.0,
+          "29": 0.0,
+          "41": -0.03125
+        },
+        "delta": -0.010416666666666666,
+        "interval": [
+          -0.03125,
+          0.0
+        ]
+      }
+    },
+    "sum": {
+      "prefix": {
+        "by_seed": {
+          "17": -0.03125,
+          "29": 0.0,
+          "41": 0.0
+        },
+        "delta": -0.010416666666666666,
+        "interval": [
+          -0.03125,
+          0.0
+        ]
+      },
+      "suffix": {
+        "by_seed": {
+          "17": 0.0,
+          "29": 0.0,
+          "41": 0.0
+        },
+        "delta": 0.0,
+        "interval": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "tagged_average": "Equal weight to the two ID values. Each tie receives zero correctness credit.",
+  "unit": "question for switches and point accuracy, two questions under the same ID for joint accuracy"
+}

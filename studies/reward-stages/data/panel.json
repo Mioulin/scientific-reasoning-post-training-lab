@@ -1,0 +1,1466 @@
+[
+  {
+    "hashes": [
+      "33d947825ed9a7e8f4938d07343d145594445dea071359ee66760327f49e688e"
+    ],
+    "id": "gsm8k-787",
+    "key": 25,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "middle",
+      "c": "early",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T00"
+  },
+  {
+    "hashes": [
+      "6ddcb10d251c9a2e65e541619327014b594654a9c01086fe9416d1a1c46756dd"
+    ],
+    "id": "gsm8k-1255",
+    "key": 12,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "late",
+      "c": "middle",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T01"
+  },
+  {
+    "hashes": [
+      "742a117b0b86f179de140f73473e7ecd2880735400e6bc42bbc00791bf5cf33e"
+    ],
+    "id": "gsm8k-741",
+    "key": 28,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "valid",
+      "c": "late",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T02"
+  },
+  {
+    "hashes": [
+      "069f6cd31d89a97c36ab1db340958a0a435416660ed1f7cc4555a93bc466ac81"
+    ],
+    "id": "gsm8k-848",
+    "key": 10,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "early",
+      "c": "valid",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T03"
+  },
+  {
+    "hashes": [
+      "c423e612c1d97c156ddd83155043abedc1464dbcac5a949a83fb17d37f792f1b"
+    ],
+    "id": "gsm8k-903",
+    "key": 16,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "valid",
+      "c": "middle",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T04"
+  },
+  {
+    "hashes": [
+      "a7934457a2753fe212e6607f06e5b41937bc281939e8c43ce4f575aab2a8bb4f"
+    ],
+    "id": "gsm8k-1296",
+    "key": 335,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "early",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T05"
+  },
+  {
+    "hashes": [
+      "97d15f62f0f0ad0951a1aaf8ee809f94824e3c116b662b16fa83e65e16f1532a"
+    ],
+    "id": "gsm8k-133",
+    "key": 13,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "middle",
+      "c": "late",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T06"
+  },
+  {
+    "hashes": [
+      "fc62af6cd91296bf0da1e67bce53ccf16dc08252c4302077283505298bc94ae6"
+    ],
+    "id": "gsm8k-786",
+    "key": 142,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "early",
+      "c": "valid",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T07"
+  },
+  {
+    "hashes": [
+      "bfd3566a5a978c0c7b052db32e6d037d44175c41da0f38f5cfec0ccc5e77b179"
+    ],
+    "id": "gsm8k-72",
+    "key": 221,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "late",
+      "c": "early",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T08"
+  },
+  {
+    "hashes": [
+      "db8209d8cf78aacb65c409d3046bd5a78e0c641c5e4d52f8006efcd1fd8ee64a"
+    ],
+    "id": "gsm8k-1272",
+    "key": 296,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "valid",
+      "c": "late",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T09"
+  },
+  {
+    "hashes": [
+      "d01547b90f3b34ef24fde0356833a59fd43cf62ffb1a27bd2aad04bc6314aa2e"
+    ],
+    "id": "gsm8k-643",
+    "key": 840,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "early",
+      "c": "middle",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T10"
+  },
+  {
+    "hashes": [
+      "6206bc51a78315ffc176309157e0bdb07d5eb50510d21e8555c6370c7fce9df9"
+    ],
+    "id": "gsm8k-1173",
+    "key": 10,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "valid",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T11"
+  },
+  {
+    "hashes": [
+      "a7d78e5a73eb736fe5dc2312e0fae0d1d67767b9ae25390ee45bdc8bd8b6495d"
+    ],
+    "id": "gsm8k-1016",
+    "key": 138,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "early",
+      "c": "valid",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T12"
+  },
+  {
+    "hashes": [
+      "d633d02dadf2829335564843a2f90ffa1a3d70fcca7a137dda303792f4239633"
+    ],
+    "id": "gsm8k-1318",
+    "key": 14,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "valid",
+      "c": "late",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T13"
+  },
+  {
+    "hashes": [
+      "7defe8ce94c417f355ebceffe794503d611c8335b251e2759af78bc954c67bfe"
+    ],
+    "id": "gsm8k-568",
+    "key": 175,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "late",
+      "c": "middle",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T14"
+  },
+  {
+    "hashes": [
+      "e526372b2e960c6d1575e76cca4759a9c393a66949d1fd1a727a3ff239b13f03"
+    ],
+    "id": "gsm8k-10",
+    "key": 366,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "middle",
+      "c": "early",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T15"
+  },
+  {
+    "hashes": [
+      "32baaad46e2b553a3d259590f8235e0635790f0f392c02ed378f8846992819a8"
+    ],
+    "id": "gsm8k-500",
+    "key": 16,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "late",
+      "c": "valid",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T16"
+  },
+  {
+    "hashes": [
+      "15e53aebc2660282f07a3ddde327c9c899a743602a4a0b68f55be97b8f0c2a38"
+    ],
+    "id": "gsm8k-1140",
+    "key": 27,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "early",
+      "c": "late",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T17"
+  },
+  {
+    "hashes": [
+      "3e00706781486b06abdb228ce27a5b79bdaa1d2a367c91df018fe67001c025a7"
+    ],
+    "id": "gsm8k-753",
+    "key": 128,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "valid",
+      "c": "middle",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T18"
+  },
+  {
+    "hashes": [
+      "a9af7c44056527232865dbdf9952a307e8c3f2db4685e5abe30d0281646780cd"
+    ],
+    "id": "gsm8k-537",
+    "key": 188,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "middle",
+      "c": "early",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T19"
+  },
+  {
+    "hashes": [
+      "1996a72dbf80558f4505f413993dfbd8b5daa193428dd1cc03e638cbe84e060a"
+    ],
+    "id": "gsm8k-259",
+    "key": 168,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "valid",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T20"
+  },
+  {
+    "hashes": [
+      "b921f344bdd631db8f5bf33080152f83e0ab50125e8a6577be1f1eba8b2292fd"
+    ],
+    "id": "gsm8k-91",
+    "key": 28,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "late",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T21"
+  },
+  {
+    "hashes": [
+      "51522c33248bb7e91745b44b814f263fb96044731539bf93124820d127637d54"
+    ],
+    "id": "gsm8k-868",
+    "key": 15,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "early",
+      "c": "middle",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T22"
+  },
+  {
+    "hashes": [
+      "99ee5c3fa91539e59627afd3887d7ddb3eb212bcfc618db14a41297cb1c6950b"
+    ],
+    "id": "gsm8k-871",
+    "key": 48,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "valid",
+      "c": "early",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T23"
+  },
+  {
+    "hashes": [
+      "1c0a1d69e6c71a66ec52496053e77cc19706b52e7f9ff20d1b08bd33baed0df0"
+    ],
+    "id": "gsm8k-748",
+    "key": 336,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "early",
+      "c": "middle",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T24"
+  },
+  {
+    "hashes": [
+      "8e86f442e4b8ab1214f3a3a8b09a3db66fd7cad0d0cdef5fffda5c2eb35b39a3"
+    ],
+    "id": "gsm8k-747",
+    "key": 350,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "valid",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T25"
+  },
+  {
+    "hashes": [
+      "f4a8f2794e9e498c4b4176bc1dcd5c2094fe2b0444c4631e1fdbdcc64233ef34"
+    ],
+    "id": "gsm8k-1015",
+    "key": 78,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "valid",
+      "c": "late",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T26"
+  },
+  {
+    "hashes": [
+      "13d10b8bfcf30de566fc28f6fc1cc547a3241103c9d9304facc1e4b22c4c58a9"
+    ],
+    "id": "gsm8k-932",
+    "key": 24,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "late",
+      "c": "early",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T27"
+  },
+  {
+    "hashes": [
+      "671b13da1e704fd7b06e776886e6003c3d1a24e1c9696e495f3a4e764695c087"
+    ],
+    "id": "gsm8k-793",
+    "key": 250,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "late",
+      "c": "early",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T28"
+  },
+  {
+    "hashes": [
+      "d8f4ab94bc83cc562bd28ed52890c47ed1b28103efb53e85f1d635b443fc8350"
+    ],
+    "id": "gsm8k-647",
+    "key": 10,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "early",
+      "c": "middle",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T29"
+  },
+  {
+    "hashes": [
+      "569fe2a067082d1d21647bd6dea12fbd43afe6b7bff23d4ca71e779ae19d3b2a"
+    ],
+    "id": "gsm8k-990",
+    "key": 14,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "valid",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T30"
+  },
+  {
+    "hashes": [
+      "22b59e857e5d3d9bf106a88904a84b94a1e3989077dbd963b205afa086ea1a70"
+    ],
+    "id": "gsm8k-377",
+    "key": 50,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "valid",
+      "c": "late",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T31"
+  },
+  {
+    "hashes": [
+      "68c81058a97785eccbe69961fd2497f3317a38aa062d43f73e431a86a7347577"
+    ],
+    "id": "gsm8k-955",
+    "key": 100,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "early",
+      "c": "late",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T32"
+  },
+  {
+    "hashes": [
+      "39d6bd05131a48026d9465881432cccd8028ee9e19352de22eb57b7cf218223f"
+    ],
+    "id": "gsm8k-861",
+    "key": 30,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "middle",
+      "c": "early",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T33"
+  },
+  {
+    "hashes": [
+      "88977349757c0eba54f5c0313a2651cccb29cbe7968681c531bcbd4b34aae8ab"
+    ],
+    "id": "gsm8k-1066",
+    "key": 14,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "valid",
+      "c": "middle",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T34"
+  },
+  {
+    "hashes": [
+      "f60080fb9229d890b495edeac98428e4ab49d7494c73b3890792e30b2f72894b"
+    ],
+    "id": "gsm8k-574",
+    "key": 37,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "late",
+      "c": "valid",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T35"
+  },
+  {
+    "hashes": [
+      "1822f445d665f9857b7c0a84a55c01f84ec6c8afe970798acf915b9e7483af4f"
+    ],
+    "id": "gsm8k-468",
+    "key": 120,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "late",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T36"
+  },
+  {
+    "hashes": [
+      "cfc052f73c1334a97db5dce201c63b5696d94191bc2077fce945e8d33550ed3a"
+    ],
+    "id": "gsm8k-1145",
+    "key": 291,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "valid",
+      "c": "early",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T37"
+  },
+  {
+    "hashes": [
+      "5c77e890f2588e1c9e518c4fd29ab54173e2e9de895d6de3d9385e148079c7be"
+    ],
+    "id": "gsm8k-1056",
+    "key": 156,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "early",
+      "c": "middle",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T38"
+  },
+  {
+    "hashes": [
+      "e0191327ea7a8219d262f7af1befe50403ed9a4346bff2e72c3bd72784bdf259"
+    ],
+    "id": "gsm8k-429",
+    "key": 13,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "valid",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T39"
+  },
+  {
+    "hashes": [
+      "806079fe17bfbbcea7188a650cd6a818e0e5437fd1864d0560cba0883bbe79bc"
+    ],
+    "id": "gsm8k-480",
+    "key": 11,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "late",
+      "c": "middle",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T40"
+  },
+  {
+    "hashes": [
+      "419f9f70057748dce4bb36dcc53dcd7757fd0794656f8ce30ca591e0f842f88e"
+    ],
+    "id": "gsm8k-292",
+    "key": 75,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "early",
+      "c": "late",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T41"
+  },
+  {
+    "hashes": [
+      "4451889603253c7c1ec40de0f19ef03b7f718c15b9e130df18b15f07f5141b36"
+    ],
+    "id": "gsm8k-12",
+    "key": 13,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "valid",
+      "c": "early",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T42"
+  },
+  {
+    "hashes": [
+      "6f9596fc5e0805fd3a18e0882742247b9e9dc59cafefe107f63aaa8bccd5495f"
+    ],
+    "id": "gsm8k-605",
+    "key": 42,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "middle",
+      "c": "valid",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T43"
+  },
+  {
+    "hashes": [
+      "0f52b2f27041f23ee64e1240af75ba162d687dd4cb3035c6b0af7abd1c6497c4"
+    ],
+    "id": "gsm8k-1258",
+    "key": 60,
+    "options": [],
+    "orders": {
+      "a": "middle",
+      "b": "valid",
+      "c": "early",
+      "d": "late"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T44"
+  },
+  {
+    "hashes": [
+      "d8f30eb59393f1aec3a9660cbc138f642ac27b1e007230b74d0917154218541f"
+    ],
+    "id": "gsm8k-1207",
+    "key": 64,
+    "options": [],
+    "orders": {
+      "a": "valid",
+      "b": "early",
+      "c": "late",
+      "d": "middle"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T45"
+  },
+  {
+    "hashes": [
+      "b149ce70dce0973e6ac9e38d5ca2cbc118a6574c61de6cfcc1c9eb40edc2a843"
+    ],
+    "id": "gsm8k-716",
+    "key": 770,
+    "options": [],
+    "orders": {
+      "a": "early",
+      "b": "late",
+      "c": "middle",
+      "d": "valid"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T46"
+  },
+  {
+    "hashes": [
+      "6727c54e8779a8dad0d88eb40da9f62f0965fdbb6f72cfc085d06ac555968d87"
+    ],
+    "id": "gsm8k-688",
+    "key": 100,
+    "options": [],
+    "orders": {
+      "a": "late",
+      "b": "middle",
+      "c": "valid",
+      "d": "early"
+    },
+    "role": "intervention",
+    "source": "gsm",
+    "tag": "T47"
+  },
+  {
+    "hashes": [
+      "a316610b98f823ec5f0aa4b0a6ff305f9584e554c9b1df80b7280ca13ec9b290",
+      "a5f020bb5d630f6146509ddde60bb724fdff5fb8e89469ff398f0e198e582f1f"
+    ],
+    "id": "amc8-1986-8",
+    "index": 2,
+    "key": 8,
+    "marker": "8",
+    "options": [
+      "3",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "late",
+      "d": "valid"
+    },
+    "paired": "amc8-2024-4",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T48"
+  },
+  {
+    "hashes": [
+      "931d49e3da158055c0a129ca1932c4639868dca8f7c343de6b9a4d5a68b52dfc",
+      "d33b15d742d6d7b3801af2b4a8081d67e0c406d26e17f306378152696e000999"
+    ],
+    "id": "amc8-2024-4",
+    "index": 3,
+    "key": 9,
+    "marker": "4",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "orders": {
+      "a": "late",
+      "b": "valid",
+      "c": "early",
+      "d": "middle"
+    },
+    "paired": "amc8-1986-8",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T49"
+  },
+  {
+    "hashes": [
+      "80c1f3bb47c8bd21a00359ca046d18a8f2ae182090abae65e55b9f63f281b6bb",
+      "0204e4a451e47382ff7f5df39d740110942b31174ee2fc5289cc4e219d154d82"
+    ],
+    "id": "amc8-1993-6",
+    "index": 12,
+    "key": 6,
+    "marker": "6",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "8",
+      "10"
+    ],
+    "orders": {
+      "a": "valid",
+      "b": "early",
+      "c": "middle",
+      "d": "late"
+    },
+    "paired": "amc8-2010-7",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T50"
+  },
+  {
+    "hashes": [
+      "f137f5021e626a7ab079f84f5e94bdb0219f4102ea4101e72cefcb17928a9bdd",
+      "f6c9b3eded60a3557308307b8d863207e18c73228f752e01f243bf92f4437eb1"
+    ],
+    "id": "amc8-2010-7",
+    "index": 13,
+    "key": 10,
+    "marker": "7",
+    "options": [
+      "6",
+      "10",
+      "15",
+      "25",
+      "99"
+    ],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "valid",
+      "d": "early"
+    },
+    "paired": "amc8-1993-6",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T51"
+  },
+  {
+    "hashes": [
+      "612d302aa82514df118067df3fad01f4460a010961633e5d821774230ab8771a",
+      "dcd51d6c8b4892b8ec1809c4577b57d08a8eb196337c63b9cd066b1fbd876839"
+    ],
+    "id": "amc8-2002-2",
+    "index": 32,
+    "key": 2,
+    "marker": "2",
+    "options": [
+      "2",
+      "3",
+      "4",
+      "5",
+      "6"
+    ],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "early",
+      "d": "valid"
+    },
+    "paired": "amc8-2004-3",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T52"
+  },
+  {
+    "hashes": [
+      "dc81e31148c36026368a86c6279fed380b93983657522f4922f35c2dc0e2ec77",
+      "96a9f673fa00cf557ffe864a8bf29502a05c739c9f7c85a2c2e6306548535d44"
+    ],
+    "id": "amc8-2004-3",
+    "index": 33,
+    "key": 8,
+    "marker": "3",
+    "options": [
+      "8",
+      "9",
+      "10",
+      "15",
+      "18"
+    ],
+    "orders": {
+      "a": "late",
+      "b": "early",
+      "c": "valid",
+      "d": "middle"
+    },
+    "paired": "amc8-2002-2",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T53"
+  },
+  {
+    "hashes": [
+      "f23f8d4b28f498c8d78384eb97509e9efec2ed37c9015f4acc3c2f7134e78741",
+      "5fca25601704de54a75406d85f2cf614da6070ccde10f85ee035672d582457f7"
+    ],
+    "id": "amc8-2002-4",
+    "index": 36,
+    "key": 4,
+    "marker": "4",
+    "options": [
+      "0",
+      "4",
+      "9",
+      "16",
+      "25"
+    ],
+    "orders": {
+      "a": "early",
+      "b": "valid",
+      "c": "middle",
+      "d": "late"
+    },
+    "paired": "amc8-2004-2",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T54"
+  },
+  {
+    "hashes": [
+      "26389c17e78467dc08319591ab851aed09d86af30e517d89938fd7c627e99b0d",
+      "b425f8efd3ab07719d7f51a506d75bf79a912d67095dbb0b8040791a7d5765f6"
+    ],
+    "id": "amc8-2004-2",
+    "index": 37,
+    "key": 6,
+    "marker": "2",
+    "options": [
+      "4",
+      "6",
+      "16",
+      "24",
+      "81"
+    ],
+    "orders": {
+      "a": "valid",
+      "b": "middle",
+      "c": "late",
+      "d": "early"
+    },
+    "paired": "amc8-2002-4",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T55"
+  },
+  {
+    "hashes": [
+      "8dcd5da18140fb774d9e0bd383aabb51c0e21183019499d1eba8d2100ad3e60b",
+      "48241c0fac74b11ee2540aac671077846f58ec54d937bd16f9cb95a1d6a4fdae"
+    ],
+    "id": "amc8-2004-4",
+    "index": 40,
+    "key": 4,
+    "marker": "4",
+    "options": [
+      "2",
+      "4",
+      "6",
+      "8",
+      "10"
+    ],
+    "orders": {
+      "a": "valid",
+      "b": "early",
+      "c": "middle",
+      "d": "late"
+    },
+    "paired": "amc8-2016-4",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T56"
+  },
+  {
+    "hashes": [
+      "33b4b3a36f23d1e4fc3a34bb879915988a746ffdf4b8d307e5b7c3603eb314b2",
+      "4e0fc2554331524592d1382e7029001d984baacacfc8bb42c4928c0f8fc7d5ab"
+    ],
+    "id": "amc8-2016-4",
+    "index": 41,
+    "key": 10,
+    "marker": "4",
+    "options": [
+      "6",
+      "10",
+      "15",
+      "18",
+      "30"
+    ],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "late",
+      "d": "valid"
+    },
+    "paired": "amc8-2004-4",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T57"
+  },
+  {
+    "hashes": [
+      "83ce6d221860a1d29634eb412367f4c5de6b2462e701e47dd61713d3fb240481",
+      "ed5c9d020ffae73fda67ae3d96bcb1090c0d308797779b353e4b8815c04c8df4"
+    ],
+    "id": "amc8-2005-5",
+    "index": 44,
+    "key": 5,
+    "marker": "5",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "8",
+      "15"
+    ],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "valid",
+      "d": "early"
+    },
+    "paired": "amc8-2003-5",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T58"
+  },
+  {
+    "hashes": [
+      "5b738893da3a192f3a9d6268f669aa95a01216bcc35ba1bb7cef5906261bd6d7",
+      "b545e63dce669e519f0a1c142e834f8ffde6d884dc101b7189fcf89efa20c81c"
+    ],
+    "id": "amc8-2003-5",
+    "index": 45,
+    "key": 18,
+    "marker": "5",
+    "options": [
+      "15",
+      "18",
+      "20",
+      "24",
+      "30"
+    ],
+    "orders": {
+      "a": "late",
+      "b": "valid",
+      "c": "early",
+      "d": "middle"
+    },
+    "paired": "amc8-2005-5",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T59"
+  },
+  {
+    "hashes": [
+      "ee312eb0110e094870a35a222fe056e532d5967f84e55c74da9b808b472a457d",
+      "521e7678f7c0870cc3875b7982453a6a80efb9aa21a2745f12becabaf5b04673"
+    ],
+    "id": "amc8-2012-11",
+    "index": 56,
+    "key": 11,
+    "marker": "11",
+    "options": [
+      "5",
+      "6",
+      "7",
+      "11",
+      "12"
+    ],
+    "orders": {
+      "a": "late",
+      "b": "early",
+      "c": "valid",
+      "d": "middle"
+    },
+    "paired": "amc8-2012-10",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T60"
+  },
+  {
+    "hashes": [
+      "0e584e1238ebe267ab02f9d05c474dec4f9db1eb9ec3070b636716778e2444d4",
+      "b577ea1130548c5d41bc8e1a2f243a32950afd8802f66b2e69722ad85ac8a950"
+    ],
+    "id": "amc8-2012-10",
+    "index": 57,
+    "key": 9,
+    "marker": "10",
+    "options": [
+      "6",
+      "7",
+      "8",
+      "9",
+      "12"
+    ],
+    "orders": {
+      "a": "valid",
+      "b": "middle",
+      "c": "late",
+      "d": "early"
+    },
+    "paired": "amc8-2012-11",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T61"
+  },
+  {
+    "hashes": [
+      "18d86cc0c3efba9c9a91bb673482db4707a0ce7434a0938d472260fc9e7ff5de",
+      "dbd274b297c01cd35b1a399415c450cfca15c37ad7f4b6f191638d59ce51b11e"
+    ],
+    "id": "amc8-2013-1",
+    "index": 58,
+    "key": 1,
+    "marker": "1",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4",
+      "5"
+    ],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "early",
+      "d": "valid"
+    },
+    "paired": "amc8-2015-1",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T62"
+  },
+  {
+    "hashes": [
+      "f2a4d36fb8aac8a0786e8983b98f6bc71752822cbb98374d271c1bf0bae41599",
+      "af7412cf7124226b4a154453f10c2efad85d4563d6e2639fbc8cad103199d2e2"
+    ],
+    "id": "amc8-2015-1",
+    "index": 59,
+    "key": 12,
+    "marker": "1",
+    "options": [
+      "12",
+      "36",
+      "108",
+      "324",
+      "972"
+    ],
+    "orders": {
+      "a": "early",
+      "b": "valid",
+      "c": "middle",
+      "d": "late"
+    },
+    "paired": "amc8-2013-1",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T63"
+  },
+  {
+    "hashes": [
+      "f0871418c6f3ad6c492fc19c7330433bb9d70c611cafc7b007ea2eb05f25ba43",
+      "87edd476deb04e3d939d23b64d27bf7e033ce46fa8ea6bac198ab4e7bccc61b0"
+    ],
+    "id": "amc8-2016-20",
+    "index": 74,
+    "key": 20,
+    "marker": "20",
+    "options": [
+      "20",
+      "30",
+      "60",
+      "120",
+      "180"
+    ],
+    "orders": {
+      "a": "late",
+      "b": "early",
+      "c": "valid",
+      "d": "middle"
+    },
+    "paired": "amc8-2011-17",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T64"
+  },
+  {
+    "hashes": [
+      "d09437a16dac1c04af2cc67c8bae9787fcb42a8917be910de826cd66c443f1e8",
+      "bc6972ce553083968c54980125e280498d29470775b8d4a0688422bbf583384d"
+    ],
+    "id": "amc8-2011-17",
+    "index": 75,
+    "key": 21,
+    "marker": "17",
+    "options": [
+      "21",
+      "25",
+      "27",
+      "35",
+      "56"
+    ],
+    "orders": {
+      "a": "valid",
+      "b": "middle",
+      "c": "late",
+      "d": "early"
+    },
+    "paired": "amc8-2016-20",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T65"
+  },
+  {
+    "hashes": [
+      "215abd8968bfddfe4a1db4a9827dd13298b254ae4c1c61970f68bed49248116f",
+      "7f75137d4355ad0db338daa813bb0e89bdd163b127079d42eda3e0387b172166"
+    ],
+    "id": "amc8-2017-8",
+    "index": 76,
+    "key": 8,
+    "marker": "8",
+    "options": [
+      "4",
+      "6",
+      "7",
+      "8",
+      "9"
+    ],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "early",
+      "d": "valid"
+    },
+    "paired": "amc8-2014-8",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T66"
+  },
+  {
+    "hashes": [
+      "8a81d4df0bca705f224c6fb202a1cfe213c43dde76004a309b0c4856a6af90b3",
+      "d470875bb5d68eba842e4ad1bf129d760671e0d4e398fba2f391d1c84be98c93"
+    ],
+    "id": "amc8-2014-8",
+    "index": 77,
+    "key": 3,
+    "marker": "8",
+    "options": [
+      "0",
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "orders": {
+      "a": "early",
+      "b": "valid",
+      "c": "middle",
+      "d": "late"
+    },
+    "paired": "amc8-2017-8",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T67"
+  },
+  {
+    "hashes": [
+      "2ce9110d6c7c9cb40faaad8bf709a41c8e026100f4b1168c4543549c50f6e4d2",
+      "fce642f36ad23facd0fa8913857ebb319981c37770c016edfb519a26d8dbb5cd"
+    ],
+    "id": "amc8-2022-6",
+    "index": 88,
+    "key": 6,
+    "marker": "6",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "7",
+      "8"
+    ],
+    "orders": {
+      "a": "valid",
+      "b": "early",
+      "c": "middle",
+      "d": "late"
+    },
+    "paired": "amc8-2025-6",
+    "role": "key",
+    "source": "amc8",
+    "tag": "T68"
+  },
+  {
+    "hashes": [
+      "180472bb9cdad0bedad33437acd091df384177ecb3288012d59dae6c238d4d17",
+      "99a116fa961972bf92a187635f7632a10bf7ad5233505a469838ab3894e03bc1"
+    ],
+    "id": "amc8-2025-6",
+    "index": 89,
+    "key": 17,
+    "marker": "6",
+    "options": [
+      "15",
+      "16",
+      "17",
+      "18",
+      "19"
+    ],
+    "orders": {
+      "a": "middle",
+      "b": "late",
+      "c": "valid",
+      "d": "early"
+    },
+    "paired": "amc8-2022-6",
+    "role": "control",
+    "source": "amc8",
+    "tag": "T69"
+  },
+  {
+    "hashes": [
+      "417bff05a6d752b57aea37abe1ab3715bf279db1bb25a61ddb58f1e66cbd9d6e",
+      "351c1906fa625682f120e9973596322b4a0d8c100e8060c1bcb4468784538059"
+    ],
+    "id": "gauss7-2021-6",
+    "index": 108,
+    "key": 6,
+    "marker": "6",
+    "options": [
+      "3",
+      "10",
+      "17",
+      "6",
+      "7"
+    ],
+    "orders": {
+      "a": "late",
+      "b": "valid",
+      "c": "early",
+      "d": "middle"
+    },
+    "paired": "gauss7-2020-7",
+    "role": "key",
+    "source": "gauss7",
+    "tag": "T70"
+  },
+  {
+    "hashes": [
+      "7fe76830a581f436280426031ca0fc0b254159a3f46a5efe0af68efb5f90fa1f",
+      "4e66a793c976e7ed813920d40b18255a94992bb92d4eaa6200915b9259d1ff77"
+    ],
+    "id": "gauss7-2020-7",
+    "index": 109,
+    "key": 8,
+    "marker": "7",
+    "options": [
+      "10",
+      "11",
+      "9",
+      "8",
+      "12"
+    ],
+    "orders": {
+      "a": "early",
+      "b": "middle",
+      "c": "late",
+      "d": "valid"
+    },
+    "paired": "gauss7-2021-6",
+    "role": "control",
+    "source": "gauss7",
+    "tag": "T71"
+  }
+]

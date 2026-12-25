@@ -1,0 +1,53 @@
+{
+  "number-reward-benchmark": {
+    "changes": {
+      "reader.html.in": "English version of the offline reader template"
+    },
+    "files": 106,
+    "local_revision": "eaa535ca7000735b417f73b8f28cee693c6bb4aa",
+    "source_archive": "Number_reward_benchmark_EN.zip",
+    "source_archive_sha256": "1a30ca2b817411768a62eeb836f07e20b9f774e801b575ac7c695a45347ed9e5"
+  },
+  "reward-format": {
+    "changes": {},
+    "files": 130,
+    "local_revision": "625feac1825ae08a9ca5d80950f562184f423328",
+    "source_archive": "Reward_format_Experiment_7.zip",
+    "source_archive_sha256": "96bfada4d0426b1e40e069ac6f0cc88948fc8bb515f3a3be46815ce70f71bc9e"
+  },
+  "reward-learning": {
+    "changes": {},
+    "files": 926,
+    "local_revision": "91ed25d71ba2e0925bce59106a0349fd094901df",
+    "source_archive": "Reward_learning_Experiment_3.zip",
+    "source_archive_sha256": "658e217d1d4951b32eb0f78b537645b1cb7548d060f8ace716ca4db1418d1c70"
+  },
+  "reward-mitigation": {
+    "changes": {},
+    "files": 62,
+    "local_revision": "1d2ce2e87ffde8e9e773aef6793376bc4841fed7",
+    "source_archive": "Reward_mitigation_Experiment_4.zip",
+    "source_archive_sha256": "6f94fff000ba76d5d51eca6fa25a2ad78dce00d76c3c0307067765a05bfba1f4"
+  },
+  "reward-natural": {
+    "changes": {},
+    "files": 66,
+    "local_revision": "9895ecc3e2aeb89ecf1282de1407c185a2ff5a49",
+    "source_archive": "Reward_natural_Experiment_6.zip",
+    "source_archive_sha256": "f4b9284a149431e219f8ba6515ad24d48b3d16536d9cd3ae5dde430944b49357"
+  },
+  "reward-stages": {
+    "changes": {},
+    "files": 91,
+    "local_revision": "f11d3189c900d7cde1c5dd71e9d94ed51d81a3c4",
+    "source_archive": "Reward_stages_Experiment_8.zip",
+    "source_archive_sha256": "d042afd38d5f684d7d30a000ca1ef8b13270812654bf0804c531f55f21181acf"
+  },
+  "reward-transfer": {
+    "changes": {},
+    "files": 68,
+    "local_revision": "fab087953e538d3893feec08f19a595fd7e24c3e",
+    "source_archive": "Reward_transfer_Experiment_5.zip",
+    "source_archive_sha256": "0bc91fb307ab23fe465427cfb16e5d27a88f517e049ab666d758dcc016f79f8c"
+  }
+}

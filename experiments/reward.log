@@ -11,7 +11,7 @@ Notes:
 Filtering train >256 tokens:   0%|          | 0/288 [00:00<?, ? examples/s]Filtering train >256 tokens: 100%|██████████| 288/288 [00:00<00:00, 80627.39 examples/s]
 Tokenizing eval dataset:   0%|          | 0/48 [00:00<?, ? examples/s]Tokenizing eval dataset: 100%|██████████| 48/48 [00:00<00:00, 1679.67 examples/s]
 Filtering eval >256 tokens:   0%|          | 0/48 [00:00<?, ? examples/s]Filtering eval >256 tokens: 100%|██████████| 48/48 [00:00<00:00, 34256.69 examples/s]
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
 {'loss': '0.8168', 'grad_norm': '23.31', 'learning_rate': '0.0001', 'num_tokens': '1906', 'min_reward': '0.8388', 'mean_reward': '1.042', 'max_reward': '1.245', 'accuracy': '0.625', 'margin': '0.2306', 'epoch': '0.02778'}
 {'loss': '0.9207', 'grad_norm': '26.53', 'learning_rate': '9.861e-05', 'num_tokens': '3815', 'min_reward': '-1.379', 'mean_reward': '-1.281', 'max_reward': '-1.182', 'accuracy': '0.25', 'margin': '-0.08168', 'epoch': '0.05556'}
@@ -48,9 +48,9 @@ Notes:
 {'loss': '0.26', 'grad_norm': '25.78', 'learning_rate': '5.694e-05', 'num_tokens': '6.11e+04', 'min_reward': '-0.3234', 'mean_reward': '1.176', 'max_reward': '2.675', 'accuracy': '1', 'margin': '2.998', 'epoch': '0.8889'}
 {'loss': '0.2313', 'grad_norm': '14.76', 'learning_rate': '5.556e-05', 'num_tokens': '6.304e+04', 'min_reward': '-0.3566', 'mean_reward': '0.6632', 'max_reward': '1.683', 'accuracy': '1', 'margin': '2.04', 'epoch': '0.9167'}
 {'loss': '0.3415', 'grad_norm': '6.818', 'learning_rate': '5.417e-05', 'num_tokens': '6.495e+04', 'min_reward': '-0.6219', 'mean_reward': '0.2447', 'max_reward': '1.111', 'accuracy': '0.875', 'margin': '1.701', 'epoch': '0.9444'}
-{'loss': '0.602', 'grad_norm': '8.528', 'learning_rate': '5.278e-05', 'num_tokens': '6.686e+04', 'min_reward': '-1.107', 'mean_reward': '-0.2945', 'max_reward': '0.5184', 'accuracy': '0.625', 'margin': '1.129', 'epoch': '0.9722'}/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+{'loss': '0.602', 'grad_norm': '8.528', 'learning_rate': '5.278e-05', 'num_tokens': '6.686e+04', 'min_reward': '-1.107', 'mean_reward': '-0.2945', 'max_reward': '0.5184', 'accuracy': '0.625', 'margin': '1.129', 'epoch': '0.9722'}./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
 
 {'loss': '0.2341', 'grad_norm': '11.64', 'learning_rate': '5.139e-05', 'num_tokens': '6.879e+04', 'min_reward': '-1.5', 'mean_reward': '-0.5002', 'max_reward': '0.4992', 'accuracy': '0.875', 'margin': '1.969', 'epoch': '1'}
@@ -88,9 +88,9 @@ Notes:
 {'loss': '0.2939', 'grad_norm': '13.67', 'learning_rate': '9.722e-06', 'num_tokens': '1.261e+05', 'min_reward': '-2.201', 'mean_reward': '-0.6115', 'max_reward': '0.9781', 'accuracy': '0.875', 'margin': '2.95', 'epoch': '1.833'}
 {'loss': '0.1831', 'grad_norm': '13.67', 'learning_rate': '8.333e-06', 'num_tokens': '1.28e+05', 'min_reward': '-2.143', 'mean_reward': '-0.5432', 'max_reward': '1.057', 'accuracy': '1', 'margin': '3.2', 'epoch': '1.861'}
 {'loss': '0.4941', 'grad_norm': '21.29', 'learning_rate': '6.944e-06', 'num_tokens': '1.3e+05', 'min_reward': '-1.795', 'mean_reward': '-0.9734', 'max_reward': '-0.1514', 'accuracy': '0.75', 'margin': '1.337', 'epoch': '1.889'}
-{'loss': '0.1238', 'grad_norm': '7.524', 'learning_rate': '5.556e-06', 'num_tokens': '1.319e+05', 'min_reward': '-1.869', 'mean_reward': '-0.2704', 'max_reward': '1.328', 'accuracy': '1', 'margin': '3.196', 'epoch': '1.917'}/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+{'loss': '0.1238', 'grad_norm': '7.524', 'learning_rate': '5.556e-06', 'num_tokens': '1.319e+05', 'min_reward': '-1.869', 'mean_reward': '-0.2704', 'max_reward': '1.328', 'accuracy': '1', 'margin': '3.196', 'epoch': '1.917'}./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
 
 {'loss': '0.5416', 'grad_norm': '7.633', 'learning_rate': '4.167e-06', 'num_tokens': '1.338e+05', 'min_reward': '-1.234', 'mean_reward': '-0.09948', 'max_reward': '1.035', 'accuracy': '0.625', 'margin': '1.606', 'epoch': '1.944'}

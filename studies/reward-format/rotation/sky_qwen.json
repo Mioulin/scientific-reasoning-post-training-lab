@@ -1,0 +1,10 @@
+{
+  "archive": "63cf880093db3c06b554763e92093ef429b0223491de07e5687fff5ed299fdbc",
+  "design": "0d9a88981f5a4f56a670d7b13aff922f6d3fc81cce0d58bb370473c9d1f0af5a",
+  "engine": "4ff320861ec1bbcf77b56ded4051ca5224f31bf8d947b959584bc9f7e88f1d6b",
+  "model": "sky_qwen",
+  "script": "465f4889f828eb7e6d5e303ee86b5f7dfb8a4e267c152363266195d71e343ce0",
+  "seconds": 28.48,
+  "token_sha256": "4e4f266cb8d2662e402491c57239ad07b7936ae5a1812a9ed65ed33ebdd9737f",
+  "tokens": 46540
+}

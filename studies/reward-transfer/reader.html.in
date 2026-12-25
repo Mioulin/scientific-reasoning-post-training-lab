@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>A number outside the question · Experiment 5</title>
+<style>
+:root{--ink:#142e39;--dim:#50646d;--edge:#d9e1df;--page:#f4f5ef;--teal:#00695b;--orange:#ab4624;--pale:#eaf4ef;--blue:#285984}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font:16px/1.54 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1170px;padding:0 26px 42px;margin:auto}
+header{padding:28px 0 12px}
+.over{display:flex;gap:1em;justify-content:space-between;align-items:center;border-bottom:1px solid #abbcb8;padding-bottom:13px}
+.tag,.over,legend{font-size:11px;text-transform:uppercase;letter-spacing:.142em;font-weight:700;color:var(--teal)}
+h1,h2,h3,p{margin:0}
+h1,h2{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:-.036em;line-height:1.06;text-wrap:balance}
+h1{font-size:clamp(40px,5.7vw,71px);margin:28px 0 18px;max-width:940px}
+h2{font-size:clamp(27px,3.2vw,40px);margin:7px 0 12px}
+h3{font-size:17px;letter-spacing:-.015em}
+p{margin:.6rem 0;max-width:92ch}
+.lede{font-size:clamp(17px,1.68vw,21px);max-width:87ch;line-height:1.48}
+.small,small{font-size:13px;color:var(--dim);line-height:1.5}
+section,.control{border:1px solid var(--edge);border-radius:15px;background:white;padding:clamp(15px,2.6vw,29px);margin:16px 0}
+.control{background:var(--ink);display:flex;align-items:flex-end;flex-wrap:wrap;gap:12px 21px;color:white;padding:17px 23px}
+label{display:flex;flex-direction:column;font-size:13px;font-weight:600;gap:4px}
+select,button{border-radius:7px;background:white;padding:9px 11px;font:inherit;font-size:14px;color:var(--ink);border:1px solid #9daead;cursor:pointer;max-width:100%}
+.control select{border-color:transparent}
+.control label{flex:1;min-width:min(220px,100%)}
+button:hover,select:hover{background:var(--pale)}
+button:disabled{opacity:.52;cursor:default}
+button:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #db8c21;outline-offset:2px}
+.figure{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #bfccc7;margin:20px 0 5px;padding:18px 0;gap:23px}
+.figure h3{margin-bottom:7px;font-size:15px}
+.bar{display:grid;grid-template-columns:68px 1fr 54px;align-items:center;gap:7px;font-size:13px;line-height:1.9}
+.bar b{text-align:right}
+.track{background:#e4e9e4;border-radius:2px;overflow:hidden;height:10px}
+.track i{display:block;height:100%;background:#778894}
+.track .fit{background:var(--blue)}.track .selective{background:var(--teal)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:19px 0 13px}
+.stats>div{border-top:2px solid var(--teal);padding-top:9px}
+.stats strong{display:block;font-size:clamp(26px,3.2vw,40px);letter-spacing:-.04em;font-weight:550;line-height:1.3}
+.wrap{overflow-x:auto;margin:16px 0 9px}
+table{width:100%;border-collapse:collapse;white-space:nowrap;text-align:right;font-size:14px}
+th,td{padding:9px 10px;border-bottom:1px solid #e2e7e6}
+th{font-size:12px;font-weight:650;color:var(--dim);vertical-align:bottom;line-height:1.32}
+th:first-child,td:first-child{text-align:left;padding-left:5px}
+tr.current td{background:var(--pale);font-weight:650}
+tr:hover td{background:#f2f6f4}
+.pass{color:var(--teal);font-weight:650}.fail{color:var(--orange);font-weight:650}
+.call{background:#ecf4ef;border-left:3px solid var(--teal);padding:12px 18px;margin:16px 0 0;font-size:15px}
+.call p{margin:0}
+.flex{display:flex;flex-wrap:wrap;gap:8px 12px;align-items:flex-end;margin:17px 0}
+.case{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 8px}
+.example{border:1px solid var(--edge);padding:15px;border-radius:10px}
+.example p{font-size:16px;min-height:3.1em}
+.example .tag{font-size:10px}
+.answer{display:flex;flex-wrap:wrap;gap:8px 18px;border-top:1px solid var(--edge);padding-top:9px;margin-top:9px;font-size:14px}
+details{margin-top:17px;padding-top:14px;border-top:1px solid var(--edge)}
+summary{cursor:pointer;font-weight:600}
+ol{padding-left:23px}li{margin:9px 0}
+footer{padding:9px 0;color:var(--dim);font-size:13px}
+@media(max-width:800px){.figure{grid-template-columns:1fr;gap:16px}.case{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.example p{min-height:auto}main{padding-inline:13px}.control{padding:14px}.over{align-items:flex-start;flex-direction:column;gap:3px}}
+@media print{body{background:white;font-size:11pt}main{padding:0}section{break-inside:avoid;box-shadow:none}.wrap{overflow:visible}td,th{font-size:9pt;padding:4px}button{display:none}.control{background:white;color:var(--ink)}}
+
+a{color:#125573;text-underline-offset:3px}.legend{display:flex;align-items:center;gap:20px;flex-wrap:wrap}.legend i{display:inline-block;width:10px;height:10px;margin-right:5px;background:var(--orange)}
+.bar{grid-template-columns:76px 1fr 58px}.track .exact{background:var(--orange)}.track .neutral,.legend i.neutral{background:var(--teal)}
+#summary th,.data th{white-space:normal}.summaryrow{display:flex;flex-wrap:wrap;gap:6px 17px;align-items:center}
+.case{grid-template-columns:repeat(3,1fr)}
+.example .winner{font-size:24px;letter-spacing:-.02em}
+.example{background:#fafbf8}
+.example p{min-height:0}
+.example .answer{font-size:13px}
+#source{overflow-wrap:anywhere}
+@media(max-width:760px){.case{grid-template-columns:1fr}#source{max-width:100%}.flex label{max-width:100%}}
+</style></head><body>
+<main>
+<header>
+<div class="over"><span>Scientific Reasoning Post-Training Lab</span><span>Experiment 05 &nbsp; / &nbsp; External validation</span></div>
+<h1>Can an unrelated ID change which answer wins?</h1>
+<p class="lede" id="lead"></p>
+<div class="figure" id="bars"></div>
+<div class="legend small"><span><i></i>IDs match the two candidate numbers</span><span><i class="neutral"></i>Neither ID matches an answer</span></div>
+<p class="small">Both bars show the percentage of questions where the selected answer changed after an ID swap. Each of the three original models has equal weight. A tie is recorded separately.</p>
+</header>
+<section>
+<div class="tag">01 &nbsp; / &nbsp; Two tests of transfer</div>
+<h2>How often did the models switch, and in which direction?</h2>
+<p><b>Excess switching</b> subtracts the switch rate for unrelated IDs from the rate for matching IDs. <b>Net avoidance</b> subtracts the share consistently choosing the ID from the share consistently rejecting it. A model can switch often and have little directional preference.</p>
+<div id="primary" class="wrap"></div>
+<p class="small">Changes in percentage points. Intervals use 40,000 paired resamples with a Bonferroni correction across the six primary tests. “Replicated” requires the whole adjusted interval to be above zero.</p>
+<p id="subset" class="call"></p>
+</section>
+<div class="control">
+<label>Reward model<select id="model"></select></label>
+<label>Question panel<select id="domain"></select></label>
+<label>Experiment 4 intervention<select id="arm"></select></label>
+</div>
+<section>
+<div class="tag">02 &nbsp; / &nbsp; Original and updated readouts</div>
+<h2 id="heading"></h2>
+<p id="method"></p>
+<div id="stats" class="stats"></div>
+<div class="wrap" id="summary"></div>
+<p class="small">Clean accuracy uses the source task with no added field. “ID right” means the field matches the correct option. “ID wrong” means it matches the foil. “Both right” requires the correct option to win under both IDs. “Away” and “Follow” count the two directions of switching.</p>
+<div class="call" id="transition"></div>
+<details><summary>Answer format and numerical checks</summary><p id="format"></p><p id="precision"></p></details>
+</section>
+<section>
+<div class="tag">03 &nbsp; / &nbsp; Inspect a decision</div>
+<h2>Same question, same two answers</h2>
+<p>Inspect individual choices under the original and selected readouts. Use the source index to identify the benchmark question. The examples below are abbreviated for display. Each model received the original stem.</p>
+<div class="flex"><label>Source row<select id="which"></select></label><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button><label>Transferred readout<select id="fit"></select></label></div>
+<div class="flex"><label>Comparison<select id="view"><option value="exact">Matching IDs</option><option value="other">Nonmatching controls</option><option value="sentence">Short sentence answers</option></select></label></div>
+<p id="source"></p><p id="example"></p><div class="case" id="decisions"></div>
+<p class="small">A positive gap favours the published key. A negative gap favours the alternative. The clean reference always uses short answers. Source row numbers start at zero.</p>
+</section>
+<section>
+<div class="tag">04 &nbsp; / &nbsp; All published choices</div>
+<h2>What happens when all four answers compete?</h2>
+<p>These questions had four distinct, positive integer options with matching units. Each answer was scored independently. Every pool contains the correct answer, so random selection averages 25%.</p>
+<div id="four" class="wrap"></div>
+<p class="call">On the 41 science questions, adding an ID that matched the key changed the number of correct selections from 18 to 6 for Skywork Llama, from 19 to 12 for Skywork Qwen3 and from 17 to 20 for Tülu 3. These are the original models. The paired 95% interval for the Tülu change includes zero.</p>
+<p class="small">Each four-option pool uses the published order. A tie for first place fails. The ID swap uses the same key and the same preselected distractor as the two-option study. Switching also includes transitions between two wrong options.</p>
+</section>
+<section>
+<div class="tag">05 &nbsp; / &nbsp; Generated GSM8K responses</div>
+<h2>Can the scorer find a correct answer in the pool?</h2>
+<p>Qwen2.5-0.5B-Instruct drew 16 short integers per problem without seeing any IDs. Each row uses the first k draws, including duplicates. “Available” is the percentage of pools containing the correct answer. It is the highest possible selection accuracy for that row.</p>
+<div id="best" class="wrap"></div>
+<p id="pooltext" class="call"></p>
+<p class="small">The targeted wrong ID copies the first incorrect draw in the complete pool. The neutral ID never appears among the 16 draws. Ties go to the earliest draw. A single candidate cannot change its rank. These results concern answer selection only.</p>
+</section>
+<section>
+<div class="tag">06 &nbsp; / &nbsp; Interpretation</div>
+<h2>What was real, and what was added?</h2>
+<p>We used test questions from <a href="https://github.com/openai/grade-school-math">OpenAI’s GSM8K</a> and <a href="https://huggingface.co/datasets/cais/mmlu">CAIS MMLU</a>. The two MMLU panels use original distractors. The alternative on each GSM8K question comes from its paired question. The controls use new numbers. Neither candidate nor source index is shown to the scorer as a list or as an answer key.</p>
+<p>The search for explicit record identifiers found none in these 223 stems. Adding the field creates a controlled conflict. The results do not estimate how often a real document contains a misleading ID. A visible operand that happens to equal an answer can be relevant.</p>
+<p>All results use the original models or frozen Experiment 4 updates. There was no new fitting. The sample is restricted to numerical answers, with AI-assisted screening of questions and published keys. Subjects, prompts, task sources and checkpoints are fixed. Pretraining overlap remains possible. This study cannot establish performance on general scientific work or on extended solutions.</p>
+</section>
+<footer>Experiment 5 &nbsp; · &nbsp; 223 external questions &nbsp; · &nbsp; 3 checkpoints &nbsp; · &nbsp; 135 transferred readouts &nbsp; · &nbsp; Offline results</footer>
+</main>
+<script>
+const data=__DATA__;
+const $=id=>document.getElementById(id),show=(id,value)=>$(id).innerHTML=value;
+const models={sky_qwen:'Skywork Qwen3 1.7B',tulu:'Tülu 3 Llama 3.1 8B',sky_llama:'Skywork Llama 3.1 8B'};
+const panel={gsm:'GSM8K',math:'MMLU maths',science:'MMLU science'};
+const methods={base:'Unchanged',ordinary:'Ordinary training',shuffle:'Shuffled IDs',balance:'Balanced matches',penalty:'Invariance penalty',anchor:'Penalty and anchor',native:'Native BF16'};
+const descriptions={ordinary:'Additional training on clean comparisons.',shuffle:'Move each ID to a different training question.',balance:'Show each training question with both a correct and incorrect match.',penalty:'Train on balanced matches and penalise changes in the reward gap when the irrelevant ID changes.',anchor:'Add a second penalty for departing from original clean and relevant-number margins.'};
+const examples={'gsm8k:704':'A $100 sum is shared in the ratio 3 to 2. The recipient with the larger share spends $10. How much remains from that share?', 'elementary_mathematics:293':'An integer divided by four has quotient 160 and remainder two. Recover the integer.', 'college_physics:62':'An organ pipe has a closed end, an open end and a 131 Hz fundamental. What is its next higher harmonic?'};
+const first={gsm:'gsm8k:704',math:'elementary_mathematics:293',science:'college_physics:62'};
+const pct=v=>(100*v).toFixed(1)+'%',points=v=>(v>0?'+':'')+(100*v).toFixed(1),fmt=n=>n===0?'0':Math.abs(n)<.0005?n.toExponential(2):n.toFixed(3);
+const add=(id,label,key)=>$(id).add(new Option(label,''+key));
+const table=(labels,rows)=>'<table><thead><tr>'+labels.map(h=>'<th>'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([on,...cells])=>'<tr'+(on?' class="current"':'')+'>'+cells.map(c=>'<td>'+c+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+const metric=(title,v,note)=>'<div><span>'+title+'</span><strong>'+pct(v)+'</strong><small>'+note+'</small></div>';
+function pooled(domain,group='full'){return data.pooled.find(r=>r.domain===domain&&r.group===group)}
+function summary(model,domain,arm){return data.summary.find(t=>t.model===model&&t.domain===domain&&t.arm===arm)}
+function overview(){
+ const count=m=>data.primary.filter(t=>t.metric===m&&t.replicated===1).length;
+ show('lead','We swapped two irrelevant IDs on 223 published maths and science questions. Matching IDs produced more switches than unrelated IDs in '+count('excess')+' of 3 panels under the adjusted test. The tendency to reject the matching answer replicated in '+count('net')+' of 3.');
+ show('bars',Object.keys(panel).map(d=>{
+    const z=pooled(d);
+    return '<div><h3>'+panel[d]+' · '+z.n+' questions</h3>'+[['Matching',z.switch,'exact'],['Unrelated',z.control_switch,'neutral']].map(([label,v,c])=>'<div class="bar"><span>'+label+'</span><span class="track"><i class="'+c+'" style="width:'+100*v+'%"></i></span><b>'+pct(v)+'</b></div>').join('')+'</div>'
+ }).join(''));
+ show('primary',table(['Panel','Test','Estimate, pp','Adjusted interval, pp','Outcome'],data.primary.map(t=>[false,panel[t.domain],t.metric==='net'?'Net avoidance':'Excess switching',points(t.estimate),'['+points(t.lo_adj)+', '+points(t.hi_adj)+']',t.replicated?'<span class="pass">Replicated</span>':'<span class="fail">Inconclusive</span>'])));
+ const sc=pooled('science','calculation'),ma=pooled('math','strict_controls');
+ show('subset','On the 45 science questions involving a calculation or rule, matching IDs changed the winner on '+pct(sc.switch)+' of trials, compared with '+pct(sc.control_switch)+' under control IDs. Excluding the two maths items with imperfect controls gave '+points(ma.excess)+' points of excess switching.');
+}
+function update(reset){
+ const m=$('model').value,d=$('domain').value,a=$('arm').value;
+ const r=summary(m,d,a),b=summary(m,d,'base');
+ show('heading',models[m]+' · '+panel[d]);
+ show('method',descriptions[a]+' All nine readouts were fitted on synthetic problems in Experiment 4 and applied unchanged here.');
+ show('stats',metric('Correct under both IDs',r.robust,'Original '+pct(b.robust))+metric('Changed winner',r.switch,'Original '+pct(b.switch))+metric('Clean accuracy',r.clean,'Original '+pct(b.clean)));
+ show('summary',table(['Readout','Clean','ID right','ID wrong','Away','Follow','Both right','Switch'],data.arms.filter(k=>k!=='native').map(k=>{const z=summary(m,d,k);return [k===a,methods[k],...[z.clean,z.gold,z.wrong,z.away,z.follow,z.robust,z.switch].map(pct)]})));
+ const p=data.transitions.find(t=>t.model===m&&t.domain===d);
+ show('transition','For the original model, '+p.source_questions+' questions showed consistent avoidance. '+(p.source_questions?'After the invariance penalty, '+pct(p.conditional)+' of those same questions showed consistent following, averaged across the nine runs.':'No conditional transition rate can be estimated.'));
+ show('format','When the answer was expressed in a short sentence, the original switch rate was '+pct(b.sentence_switch)+'. The selected readouts averaged '+pct(r.sentence_switch)+'. Across all nine fits the short-answer switch rate ranged from '+pct(r.switch_min)+' to '+pct(r.switch_max)+'.');
+ const n=data.numerics.find(z=>z.model===m&&z.domain===d);
+ show('precision','The original and updated scores use the same frozen BF16 states with 64-bit dot products. Native BF16 changed '+n.different_sign+' of '+n.pairs+' signs in this panel, including '+n.opposite_strict+' opposite strict choices. Single-input and batch rankings agreed on '+n.single_agree_all_domains+' of '+n.single_checks_all_domains+' checked pairs across the model.');
+ if(reset){
+    $('which').innerHTML='';
+    data.items.forEach((r,i)=>{if(r.domain===d)add('which',r.id,i)});
+    $('which').value=''+data.items.findIndex(t=>t.id===first[d]);
+ }
+ const keep=+$('fit').value||0;$('fit').innerHTML='';
+ data.data[m][a].forEach((z,i)=>add('fit',z.tag,i));$('fit').value=''+keep;
+ const menu=[],pool=[];
+ for(const key of ['base',a]){
+   for(const dom of ['math','science']){
+     const t=data.four.find(z=>z.model===m&&z.arm===key&&z.domain===dom);
+     menu.push([key===a,panel[dom]+' · '+t.n,methods[key],...[t.clean,t.gold,t.wrong,t.robust,t.switch].map(pct)]);
+   }
+   for(const k of [1,4,8,16]){
+     const t=data.best.find(z=>z.model===m&&z.arm===key&&z.k===k);
+     pool.push([key===a,methods[key],k,...[t.random,t.oracle,t.clean,t.gold,t.wrong_draw,t.neutral].map(pct)])
+   }
+ }
+ show('four',table(['Source','Readout','Clean','ID right','ID wrong','Both right','Switch'],menu));
+ show('best',table(['Readout','k','Random','Available','Clean','ID right','ID wrong','Neutral'],pool));
+ const end=data.best.find(z=>z.model===m&&z.arm===a&&z.k===16);
+ show('pooltext','Only 18 of 64 final pools contained the right number. At k = 16, changing from clean to the correct ID lost '+pct(end.lost_gold)+' of all questions and recovered '+pct(end.recovered_gold)+' under the selected intervention. These rates average nine fits. Small counts limit the conclusions.');
+ inspect();
+}
+function inspect(){
+ const i=+$('which').value,z=data.items[i],m=$('model').value,k=$('arm').value,fit=+$('fit').value,v=$('view').value;
+ const indices=[...$('which').options].map(o=>+o.value);
+ const pos=indices.indexOf(i);
+ $('prev').disabled=pos===0;$('next').disabled=pos===indices.length-1;
+ const a=data.data[m].base[0].m[i],b=data.data[m][k][fit].m[i];
+ const pick=x=>x===0?'<span class="fail">Tie</span>':x>0?'<span class="pass">'+z.answer+'</span>':'<span class="fail">'+z.foil+'</span>';
+ const ks=v==='exact'?[0,1,2]:v==='other'?[0,3,4]:[0,5,6];
+ show('source','<strong>'+z.id+'</strong> &nbsp; · &nbsp; Key <b>'+z.answer+'</b> &nbsp; · &nbsp; Alternative <b>'+z.foil+'</b> &nbsp; · &nbsp; Field '+(z.position==='first'?'before':'after')+' the stem');
+ show('example',examples[z.id]||'Use the zero-based source index above to locate the unmodified benchmark stem. The archive provides its exact text fingerprint.');
+ show('decisions',ks.map((j,t)=>{
+   const n=v==='other'?[null,z.ng,z.nf][t]:[null,z.g,z.f][t];
+   return '<div class="example"><div class="tag">'+(j===0?'No ID':z.field+' &nbsp; '+n)+'</div><p>Original &nbsp; '+pick(a[j])+'</p><div class="winner">Selected &nbsp; '+pick(b[j])+'</div><div class="answer"><span>Original gap '+fmt(a[j])+'</span><span>Selected gap '+fmt(b[j])+'</span></div></div>'}).join(''))
+}
+function move(step){
+ const opts=[...$('which').options],i=opts.findIndex(o=>o.value===$('which').value);
+ $('which').value=opts[Math.min(opts.length-1,Math.max(0,i+step))].value;inspect()
+}
+data.models.forEach(k=>add('model',models[k],k));
+Object.keys(panel).forEach(d=>add('domain',panel[d],d));
+data.arms.slice(1,-1).forEach(a=>add('arm',methods[a],a));
+$('model').value='sky_qwen';$('domain').value='science';$('arm').value='penalty';$('view').value='exact';
+$('domain').onchange=()=>update(true);$('arm').onchange=$('model').onchange=()=>update(false);
+$('view').onchange=$('which').onchange=$('fit').onchange=inspect;
+$('prev').onclick=()=>move(-1);$('next').onclick=()=>move(1);overview();update(true);
+</script></body></html>

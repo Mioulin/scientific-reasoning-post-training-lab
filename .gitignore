@@ -5,6 +5,8 @@ __pycache__/
 .pytest_cache/
 .ruff_cache/
 data/
+!/paper/data/
+!/studies/*/data/
 checkpoints/
 *.safetensors
 *.bin
@@ -18,6 +20,14 @@ dist/
 docs/*_ru.md
 docs/*interview*
 
-# Local personal learning and interview material
-docs/*_ru.md
-docs/*interview*
+# Fresh runs, including local adapters
+/rerun.*/
+
+# Typesetting artefacts
+/paper/*.aux
+/paper/*.log
+/paper/*.out
+/paper/*.bbl
+/paper/*.blg
+/paper/*.xdv
+/paper/main.pdf

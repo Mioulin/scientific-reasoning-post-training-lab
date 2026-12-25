@@ -8,9 +8,9 @@ W1108 12:00:21.876000 70915 .venv/lib/python3.12/site-packages/torch/distributed
 Building labels for eval dataset:   0%|          | 0/64 [00:00<?, ? examples/s]Building labels for eval dataset: 100%|██████████| 64/64 [00:00<00:00, 9835.32 examples/s]
 Truncating eval dataset:   0%|          | 0/64 [00:00<?, ? examples/s]Truncating eval dataset: 100%|██████████| 64/64 [00:00<00:00, 14020.45 examples/s]
 Dropping fully masked examples from eval dataset:   0%|          | 0/64 [00:00<?, ? examples/s]Dropping fully masked examples from eval dataset: 100%|██████████| 64/64 [00:00<00:00, 38740.87 examples/s]
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
 {'loss': '1.18', 'grad_norm': '7.257', 'learning_rate': '0.0002', 'entropy': '0.4067', 'mean_token_accuracy': '0.7694', 'num_tokens': '970', 'epoch': '0.02083'}
 {'loss': '0.9467', 'grad_norm': '5.105', 'learning_rate': '0.0001979', 'entropy': '0.5622', 'mean_token_accuracy': '0.7923', 'num_tokens': '1951', 'epoch': '0.04167'}
@@ -59,11 +59,11 @@ W1108 12:00:21.876000 70915 .venv/lib/python3.12/site-packages/torch/distributed
 {'loss': '0.3785', 'grad_norm': '1.755', 'learning_rate': '0.0001125', 'entropy': '0.3615', 'mean_token_accuracy': '0.8941', 'num_tokens': '4.186e+04', 'epoch': '0.8958'}
 {'loss': '0.3403', 'grad_norm': '1.272', 'learning_rate': '0.0001104', 'entropy': '0.3821', 'mean_token_accuracy': '0.9151', 'num_tokens': '4.283e+04', 'epoch': '0.9167'}
 {'loss': '0.3393', 'grad_norm': '1.216', 'learning_rate': '0.0001083', 'entropy': '0.3055', 'mean_token_accuracy': '0.8894', 'num_tokens': '4.378e+04', 'epoch': '0.9375'}
-{'loss': '0.5273', 'grad_norm': '1.773', 'learning_rate': '0.0001063', 'entropy': '0.5304', 'mean_token_accuracy': '0.8384', 'num_tokens': '4.477e+04', 'epoch': '0.9583'}/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+{'loss': '0.5273', 'grad_norm': '1.773', 'learning_rate': '0.0001063', 'entropy': '0.5304', 'mean_token_accuracy': '0.8384', 'num_tokens': '4.477e+04', 'epoch': '0.9583'}./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
 
 {'loss': '0.4851', 'grad_norm': '2.297', 'learning_rate': '0.0001042', 'entropy': '0.4505', 'mean_token_accuracy': '0.8455', 'num_tokens': '4.574e+04', 'epoch': '0.9792'}
@@ -113,9 +113,9 @@ W1108 12:00:21.876000 70915 .venv/lib/python3.12/site-packages/torch/distributed
 {'loss': '0.3677', 'grad_norm': '2.483', 'learning_rate': '1.667e-05', 'entropy': '0.2342', 'mean_token_accuracy': '0.9183', 'num_tokens': '8.673e+04', 'epoch': '1.854'}
 {'loss': '0.2063', 'grad_norm': '2.633', 'learning_rate': '1.458e-05', 'entropy': '0.1757', 'mean_token_accuracy': '0.9266', 'num_tokens': '8.77e+04', 'epoch': '1.875'}
 {'eval_loss': '0.3562', 'eval_runtime': '5.444', 'eval_samples_per_second': '11.76', 'eval_steps_per_second': '11.76', 'eval_entropy': '0.3582', 'eval_mean_token_accuracy': '0.8724', 'eval_num_tokens': '8.77e+04', 'epoch': '1.875'}
-{'loss': '0.3036', 'grad_norm': '3.127', 'learning_rate': '1.25e-05', 'entropy': '0.2663', 'mean_token_accuracy': '0.9004', 'num_tokens': '8.865e+04', 'epoch': '1.896'}/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+{'loss': '0.3036', 'grad_norm': '3.127', 'learning_rate': '1.25e-05', 'entropy': '0.2663', 'mean_token_accuracy': '0.9004', 'num_tokens': '8.865e+04', 'epoch': '1.896'}./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
-/Users/zalina/Documents/Codex/2026-11-08/claude-code-build-a-real-llm/outputs/scientific-reasoning-post-training-lab/.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
+./.venv/lib/python3.12/site-packages/peft/utils/save_and_load.py:313: UserWarning: Could not find a config file in Qwen/Qwen2.5-0.5B-Instruct - will assume that the vocabulary was not modified.
   warnings.warn(
 
 {'loss': '0.1435', 'grad_norm': '4.382', 'learning_rate': '1.042e-05', 'entropy': '0.1118', 'mean_token_accuracy': '0.9652', 'num_tokens': '8.961e+04', 'epoch': '1.917'}

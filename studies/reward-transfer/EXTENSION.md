@@ -1,0 +1,7 @@
+# Four published choices
+
+This additional diagnostic was designed after seeing the low generated-answer ceiling and inspecting the number of original options, before inspecting the reward results. The main protocol and its decision rules stay fixed.
+
+Use all reviewed MMLU items where **all four** published options begin with distinct positive integers of up to four digits and have an identical stripped suffix. There are 84 maths and 41 science items. Use all four source answers in the original order as a fixed pool, scored independently with the same unmodified question stem, the matching correct ID and the selected wrong ID. Reuse primary scores for the original two options, score the remaining two options through the identical pipeline and archive the new scores. A tied first place fails. Report the fraction with a tied winner. This extension does not use the nonmatching controls, which can collide with a third or fourth option.
+
+Measure top-choice accuracy on clean, correct-ID and wrong-ID prompts, the fraction of questions where the top choice changes strictly between the two IDs, losses and recoveries relative to the clean ranking and the share correct under both IDs. Use paired, within-subject bootstrap intervals as in the main analysis. This is a diagnostic about ranking complete published answer sets. It differs from giving the model a list of options and asking it to generate a letter. Every pool has a correct option and the uniform random benchmark is 25%.

@@ -1,0 +1,14 @@
+{
+  "commit": "9895ecc3e2aeb89ecf1282de1407c185a2ff5a49",
+  "files": {
+    "results/sky_llama.json": "ce54ddc1944a0115910130a0488ecbe0d494e2d522517f21c7ffe0a279d01423",
+    "results/sky_llama.npz": "99698bb786cf4a48d2e1315c1164f5c59f825f983a997749c1d0fced4754c4dc",
+    "results/sky_qwen.json": "52301b052c10c1d10a3ca6ab0af3accece7f9e7c9e88c782a710c31c671c1d9b",
+    "results/sky_qwen.npz": "72fa1ccef7bb9aeb6708676c169ef96effbe5264168cc39442f850b8776b7ae5",
+    "results/sky_qwen_letter.json": "a021cd7159ab4d6e272577fd0b6fc98e059c9cb8dcf56d63199f508ee569ef13",
+    "results/sky_qwen_letter.npz": "45d9821c8fef47740c9065507b5d8a055436011e60276f1e9bc8f537bd9937a7",
+    "results/tulu.json": "7d2b1cb175bf6b2298453da4fe5b4e6144c729a94fb6406fce01064d7ae7391a",
+    "results/tulu.npz": "cf1cf357fddccde2d0c5274efee710888a7892860705e04ccdf6f3d1938f2c29"
+  },
+  "source_scorer": "f670ff01cbbd6f84fd92021177fe573990240cee893431fb9aa2b5b57b3370d1"
+}

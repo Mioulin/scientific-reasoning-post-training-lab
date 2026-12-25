@@ -1,0 +1,186 @@
+{
+  "code_sha256": "d54592b5dc0cdc4203c04b0c788364eae3d48e48ecff7409aca2409457e77648",
+  "prefix": {
+    "elapsed_s": 31.01869058306329,
+    "max_abs_error": 0.0,
+    "reference_checks": 4,
+    "sequences": 2592,
+    "width": 73
+  },
+  "provenance": {
+    "base_sha256": "fdf756fa7fcbe7404d5c60e26bff1a0c8b8aa1f72ced49e7dd0210fe288fb7fe",
+    "config_sha256": "1df35caddaa37a118781f06d335b4770e2e93f15db1d71337cbf03a8f4770165",
+    "data_sha256": "e455028f96db8389271912149904e8722c998ddf3447bbc0b3768fd824f14ed9",
+    "device": "mps",
+    "machine": "arm64",
+    "model": "Qwen/Qwen2.5-0.5B-Instruct",
+    "python": "3.12.13",
+    "revision": "7ae557604adf67be50417f59c2c2f167def9a775",
+    "source": {
+      "data.py": "ecda14055d0c8eaa0c52a0ba83ea3a412da82dc9f8f730470081a2aba81d7911",
+      "pair_design.py": "de640ab5d62fb4a5f9c2996795f69db833d5725c0b605f367e63f775cda2a2a6",
+      "pair_model.py": "30ccfcf9d37ccc03492cea4680ab6d089ccf1a4e8c49cf8907cd647ef123268c",
+      "pairs.py": "9a67103557889f36a11b6be283aa471d2bba944d35ff8d10b4924eb40286cfc0"
+    },
+    "torch": "2.15.0",
+    "transformers": "5.22.2"
+  },
+  "runs": {
+    "block_balanced_17": {
+      "abs_errors": [
+        0.0,
+        4.76837158203125e-07,
+        7.152557373046875e-07,
+        2.384185791015625e-07,
+        7.152557373046875e-07,
+        0.0
+      ],
+      "fingerprint": "da57d2546d56d1b151b61d03b48e76d9e261ce19c8c328aabf58a78d97efc4cf",
+      "scores_sha256": "a8d7a2278651c4f788b5536ff4c113a3300daf078396a168c06ee4e93597e3b9",
+      "sequences": 768
+    },
+    "block_balanced_29": {
+      "abs_errors": [
+        5.960464477539062e-07,
+        2.980232238769531e-07,
+        1.7881393432617188e-07,
+        5.960464477539063e-08,
+        5.364418029785156e-07,
+        2.384185791015625e-07
+      ],
+      "fingerprint": "f87616ea0a0b044a2574f6ce6e136a2efa1df37c0f8be01f31d3ce432fc23458",
+      "scores_sha256": "272b11a71282ab6b795629b5956528fdaa64b29f214e31f00a2187ee02b8fe3b",
+      "sequences": 768
+    },
+    "block_balanced_41": {
+      "abs_errors": [
+        4.76837158203125e-07,
+        3.5762786865234375e-07,
+        3.8743019104003906e-07,
+        3.2782554626464844e-07,
+        2.086162567138672e-07,
+        4.76837158203125e-07
+      ],
+      "fingerprint": "eead4549fdd5bdb19d6e6d2744bc1380b8bae9ebab2163460e1dfcd3f6f5c5eb",
+      "scores_sha256": "6a23b4bc24f5407297e68ef2d513d1b665fcd24ca6e6932fd7cacf77a15d776c",
+      "sequences": 768
+    },
+    "initial_17": {
+      "abs_errors": [
+        4.76837158203125e-07,
+        4.76837158203125e-07,
+        7.152557373046875e-07,
+        9.5367431640625e-07,
+        4.76837158203125e-07,
+        7.152557373046875e-07
+      ],
+      "fingerprint": "660d9d8abfd7342367c75af9b02c94735ac656280ecb5fa88a436a2f8f4ed250",
+      "scores_sha256": "5ce81f959bd1710c25363d01157271db296939cf642a6d901e8dc67fc6857bec",
+      "sequences": 2592
+    },
+    "initial_29": {
+      "abs_errors": [
+        2.384185791015625e-07,
+        7.152557373046875e-07,
+        1.0728836059570312e-06,
+        4.76837158203125e-07,
+        5.960464477539062e-07,
+        7.152557373046875e-07
+      ],
+      "fingerprint": "8f113703578d9d365809c5a30aa4b00769e8422162e542930f7c1a0e83733dff",
+      "scores_sha256": "8e2e4e588f16da6342758920f4699ef82e1214825d4d40c93f4b3340aca160cf",
+      "sequences": 2592
+    },
+    "initial_41": {
+      "abs_errors": [
+        0.0,
+        4.76837158203125e-07,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fingerprint": "a9857f03621ab4239ab50790fc7e6c3f111e12c2b51544e02a2fdb59b298ba62",
+      "scores_sha256": "89ec8f7278cbd2dbad21ef9d46ef6146fd79184789850aeb079cc96a559c9e62",
+      "sequences": 2592
+    },
+    "mirrored_17": {
+      "abs_errors": [
+        9.5367431640625e-07,
+        9.5367431640625e-07,
+        4.76837158203125e-07,
+        2.384185791015625e-07,
+        2.384185791015625e-07,
+        2.384185791015625e-07
+      ],
+      "fingerprint": "e2cf78ec1ea7e8e3d3e70a284f5d18608dbeb0cc87d4fc63b2e9850370e5d097",
+      "scores_sha256": "3e8ddea6d469369df623bb31f052413157344b7a902a616cb0a48f9192b51d2c",
+      "sequences": 768
+    },
+    "mirrored_29": {
+      "abs_errors": [
+        3.5762786865234375e-07,
+        8.344650268554688e-07,
+        3.5762786865234375e-07,
+        4.76837158203125e-07,
+        4.76837158203125e-07,
+        4.76837158203125e-07
+      ],
+      "fingerprint": "e11951f1cf92964dc33a4f84d3616fdfa3dc559184fab530e68123bfe2e15bcb",
+      "scores_sha256": "55b08e0c19b5b3b2b77738fe9ff88bd801caf06a86d4bb266fd5850ce2d7ab5e",
+      "sequences": 768
+    },
+    "mirrored_41": {
+      "abs_errors": [
+        5.960464477539062e-07,
+        7.152557373046875e-07,
+        5.364418029785156e-07,
+        4.76837158203125e-07,
+        1.1920928955078125e-07,
+        7.152557373046875e-07
+      ],
+      "fingerprint": "257b348492d38db69f6ed4c477097bba44ebfdc9beeb248eddfcbe4638e0fb2b",
+      "scores_sha256": "bc8b6495d777e72d2d6fc7393f36019ec4194e1f44848d38221292de5d57faea",
+      "sequences": 768
+    },
+    "one_sided_17": {
+      "abs_errors": [
+        4.76837158203125e-07,
+        0.0,
+        7.152557373046875e-07,
+        7.152557373046875e-07,
+        9.5367431640625e-07,
+        0.0
+      ],
+      "fingerprint": "690f4ff24c690659fe378d79416de492584c1f00c328e4daa0da65b197020cff",
+      "scores_sha256": "3eb510bfa3fb38ff91eb9fd25a9ffc0bb50a5b2ffef43cd8a53ef21fba220bef",
+      "sequences": 768
+    },
+    "one_sided_29": {
+      "abs_errors": [
+        4.172325134277344e-07,
+        8.940696716308594e-07,
+        1.1324882507324219e-06,
+        1.0728836059570312e-06,
+        6.556510925292969e-07,
+        9.5367431640625e-07
+      ],
+      "fingerprint": "6dc88858b5693a693b14023d33f727b16f8e6fdd5bc9cdb7f04c06d5270a37a3",
+      "scores_sha256": "f010d119f96a66801e2c7d1b567fdb476dc8dc2af59fe796ecc8807ffaba3c7c",
+      "sequences": 768
+    },
+    "one_sided_41": {
+      "abs_errors": [
+        6.556510925292969e-07,
+        1.0728836059570312e-06,
+        3.5762786865234375e-07,
+        4.76837158203125e-07,
+        5.960464477539063e-08,
+        3.5762786865234375e-07
+      ],
+      "fingerprint": "b1af3d2e3f59b444767b5df06fb0011618953625114e82f3103316d6a8114168",
+      "scores_sha256": "89e3457f987aa440ca581afe12e80ba1898f3bde478a06ce773aaec23944aaad",
+      "sequences": 768
+    }
+  }
+}
